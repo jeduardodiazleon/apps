@@ -176,8 +176,33 @@ def ficha(norma: dict) -> None:
 
 
 # ---------------------------------------------------------------- 4. PDF → texto
+MAX_MB_PDF = 40            # PDFs más grandes se omiten
+MAX_SEG_LECTURA = 150      # tiempo máximo para leer un PDF
+MAX_MEMORIA_LECTURA = 1536  # MB de memoria máximos para leer un PDF
+
+# La lectura de cada PDF corre en un proceso aparte con límite de tiempo y de memoria:
+# si un PDF está dañado o es gigantesco, se omite ese PDF y el resto sigue.
+LECTOR = r"""
+import sys, resource, re
+lim = int(sys.argv[3]) * 1024 * 1024
+resource.setrlimit(resource.RLIMIT_AS, (lim, lim))
+from pypdf import PdfReader
+lector = PdfReader(sys.argv[1])
+partes = []
+for i, p in enumerate(lector.pages):
+    if i >= 400:
+        break
+    try:
+        partes.append(p.extract_text() or "")
+    except Exception:
+        pass
+open(sys.argv[2], "w", encoding="utf-8").write("\n".join(partes))
+"""
+
+
 def texto_pdf(norma: dict) -> str:
     if not norma.get("_pdf"):
+        log("    (sin PDF en la ficha)")
         return ""
     CACHE.mkdir(exist_ok=True)
     version = re.sub(r"[^\w.]", "", norma.get("version", "v"))
@@ -185,21 +210,51 @@ def texto_pdf(norma: dict) -> str:
     if archivo_txt.exists():
         return archivo_txt.read_text(encoding="utf-8")
 
-    r = pedir("GET", norma["_pdf"])
-    if not r.content.startswith(b"%PDF"):
-        log(f"  ! {norma['norma']}: la descarga no es un PDF ({r.headers.get('content-type')})")
-        return ""
-    from pypdf import PdfReader
+    archivo_pdf = CACHE / f"{norma['id']}.pdf"
+    log("    descargando PDF…")
     try:
-        lector = PdfReader(io.BytesIO(r.content))
-        paginas = [(p.extract_text() or "") for p in lector.pages]
-    except Exception as e:  # PDF dañado o escaneado
-        log(f"  ! {norma['norma']}: no se pudo leer el PDF ({e})")
+        with sesion.get(norma["_pdf"], timeout=(30, 120), stream=True) as r:
+            r.raise_for_status()
+            total = 0
+            with open(archivo_pdf, "wb") as f:
+                for trozo in r.iter_content(256 * 1024):
+                    total += len(trozo)
+                    if total > MAX_MB_PDF * 1024 * 1024:
+                        raise ValueError(f"PDF de más de {MAX_MB_PDF} MB")
+                    f.write(trozo)
+        time.sleep(PAUSA)
+    except Exception as e:
+        log(f"    ! no se pudo descargar el PDF: {e}")
+        archivo_pdf.unlink(missing_ok=True)
         return ""
-    texto = "\n".join(paginas)
+    if not archivo_pdf.read_bytes()[:5].startswith(b"%PDF"):
+        log("    ! la descarga no es un PDF (posible página de error o documento Word)")
+        archivo_pdf.unlink(missing_ok=True)
+        return ""
+
+    log(f"    leyendo PDF ({archivo_pdf.stat().st_size // 1024} KB)…")
+    import subprocess
+    salida = CACHE / f"{norma['id']}.tmp"
+    try:
+        subprocess.run([sys.executable, "-c", LECTOR, str(archivo_pdf), str(salida), str(MAX_MEMORIA_LECTURA)],
+                       timeout=MAX_SEG_LECTURA, check=True, capture_output=True)
+        texto = salida.read_text(encoding="utf-8")
+    except subprocess.TimeoutExpired:
+        log(f"    ! se omitió: la lectura tardó más de {MAX_SEG_LECTURA} s")
+        return ""
+    except Exception as e:
+        log(f"    ! se omitió: no se pudo leer el PDF ({type(e).__name__})")
+        return ""
+    finally:
+        salida.unlink(missing_ok=True)
+        archivo_pdf.unlink(missing_ok=True)
+
     texto = re.sub(r"[ \t]+", " ", texto)
     texto = re.sub(r"\n{3,}", "\n\n", texto).strip()
+    if len(texto) < 200:
+        log("    ! el PDF no tiene texto extraíble (posiblemente escaneado)")
     archivo_txt.write_text(texto, encoding="utf-8")
+    log(f"    {len(texto):,} caracteres extraídos")
     return texto
 
 
