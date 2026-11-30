@@ -292,9 +292,12 @@ def fragmentar(texto: str) -> list[tuple[str, str]]:
             res.append((buf_et, buf))
         buf_et, buf = et, sec
         while len(buf) > TAM_FRAGMENTO * 1.5:
-            corte = buf.rfind(". ", 0, TAM_FRAGMENTO) + 1 or TAM_FRAGMENTO
+            # Se corta en el último punto antes del tamaño objetivo; si no hay uno razonable, se corta en seco.
+            corte = buf.rfind(". ", TAM_FRAGMENTO // 2, TAM_FRAGMENTO) + 1
+            if corte <= SOLAPE * 2:
+                corte = TAM_FRAGMENTO
             res.append((buf_et, buf[:corte].strip()))
-            buf = buf[max(0, corte - SOLAPE):]
+            buf = buf[corte - SOLAPE:]   # siempre avanza al menos TAM_FRAGMENTO/2 - SOLAPE caracteres
     if buf:
         res.append((buf_et, buf))
     return [(et, limpiar(t)) for et, t in res if len(t) > 80]
