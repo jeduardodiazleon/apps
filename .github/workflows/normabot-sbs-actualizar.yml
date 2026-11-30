@@ -34,9 +34,9 @@ jobs:
       run:
         working-directory: normabot-sbs
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -52,13 +52,15 @@ jobs:
 
       - name: Comprobar acceso a la web de la SBS
         run: |
-          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 \
+          res=$(curl -sL -o /dev/null -w "%{http_code} %{url_effective}" --max-time 90 \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36" \
+            -c /tmp/cookies.txt -b /tmp/cookies.txt \
             "https://www.sbs.gob.pe/app/pp/INT_CN/Paginas/Busqueda/BusquedaCompendio.aspx" || true)
-          echo "Respuesta de la SBS: $code"
-          if [ "$code" != "200" ]; then
-            echo "::error::No se pudo acceder al Compendio de la SBS desde GitHub (código $code). No se modificó nada."
-            exit 1
-          fi
+          echo "Respuesta de la SBS (código y dirección final): $res"
+          case "$res" in
+            200*) echo "Acceso correcto." ;;
+            *) echo "::error::La SBS no permitió el acceso desde GitHub ($res). No se modificó nada."; exit 1 ;;
+          esac
 
       - name: Descargar e indexar el Compendio SBS
         env:
