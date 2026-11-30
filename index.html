@@ -52,6 +52,14 @@
     <a href="https://github.com/jeduardodiazleon" target="_blank" rel="noopener">github.com/jeduardodiazleon</a>
   </footer>
 
+  <dialog id="reproductor" class="reproductor" aria-labelledby="reproductor-titulo">
+    <div class="reproductor-cabecera">
+      <h2 id="reproductor-titulo"></h2>
+      <button type="button" class="cerrar" aria-label="Cerrar video">×</button>
+    </div>
+    <div class="marco"><iframe src="about:blank" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  </dialog>
+
   <noscript><p class="vacio">Activa JavaScript para ver las apps.</p></noscript>
   <script src="assets/hub.js"></script>
 </body>

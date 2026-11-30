@@ -1,28 +1,75 @@
 {
-  "_ayuda": "Registro de apps de la portada. Para añadir una app: crea su carpeta y agrega un bloque en 'apps'. 'categoria' debe ser una clave de 'categorias'. 'estado': activa, beta o en_desarrollo. 'destacada': true para mostrarla en grande arriba (si ninguna lo está, se destaca la última). 'imagen' es opcional.",
-
+  "_ayuda": "Registro de apps de la portada. Para añadir una app: crea su carpeta y agrega un bloque en 'apps'. 'categoria' debe ser una clave de 'categorias'. 'estado': activa, beta o en_desarrollo. 'destacada': true para mostrarla en grande arriba (si ninguna lo está, se destaca la última). 'imagen' es opcional. Campos opcionales: 'video' (enlace de YouTube; si no hay 'imagen', se usa su miniatura) y 'descarga' (enlace al APK; los enlaces 'blob' de GitHub se convierten en descarga directa). 'ruta' es opcional si la app no se abre en la web.",
   "categorias": {
-    "finanzas":      { "nombre": "Finanzas y regulación", "color": "#46E07F" },
-    "ia":            { "nombre": "Asistentes con IA",     "color": "#8B5CFF" },
-    "datos":         { "nombre": "Datos y análisis",      "color": "#FFB547" },
-    "productividad": { "nombre": "Productividad",         "color": "#FF6FB5" },
-    "herramientas":  { "nombre": "Herramientas",          "color": "#4FC3FF" }
+    "finanzas": {
+      "nombre": "Finanzas y regulación",
+      "color": "#46E07F"
+    },
+    "ia": {
+      "nombre": "Asistentes con IA",
+      "color": "#8B5CFF"
+    },
+    "datos": {
+      "nombre": "Datos y análisis",
+      "color": "#FFB547"
+    },
+    "productividad": {
+      "nombre": "Productividad",
+      "color": "#FF6FB5"
+    },
+    "herramientas": {
+      "nombre": "Herramientas",
+      "color": "#4FC3FF"
+    },
+    "android": {
+      "nombre": "Apps Android",
+      "color": "#4FC3FF"
+    }
   },
-
   "mostrar_proxima": true,
-
   "apps": [
     {
       "orden": 1,
       "nombre": "NormaBot SBS",
       "resumen": "Responde tus consultas sobre normativa SBS del sistema financiero peruano y te dice en qué resolución se basa.",
       "categoria": "finanzas",
-      "etiquetas": ["Chatbot", "IA", "SBS", "Regulación"],
+      "etiquetas": [
+        "Chatbot",
+        "IA",
+        "SBS",
+        "Regulación"
+      ],
       "estado": "activa",
       "destacada": true,
       "imagen": "normabot-sbs/assets/portada.webp",
       "ruta": "normabot-sbs/",
       "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/normabot-sbs"
+    },
+    {
+      "orden": 2,
+      "nombre": "RutaSimulada",
+      "resumen": "App para Android. Mira la demostración en video y descarga el instalador.",
+      "categoria": "android",
+      "etiquetas": [
+        "Android",
+        "APK"
+      ],
+      "estado": "activa",
+      "video": "https://www.youtube.com/watch?v=sKfMiBVOInc&list=PLdo8GFFnfReU",
+      "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/RutaSimulada.apk"
+    },
+    {
+      "orden": 3,
+      "nombre": "StreamTalogo",
+      "resumen": "App para Android. Mira la demostración en video y descarga el instalador.",
+      "categoria": "android",
+      "etiquetas": [
+        "Android",
+        "APK"
+      ],
+      "estado": "activa",
+      "video": "https://www.youtube.com/watch?v=_hbLt-EDv88&list=PLdo8GFFnfReU&index=3",
+      "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/StreamTalogo.apk"
     }
   ]
 }

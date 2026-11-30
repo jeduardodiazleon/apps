@@ -11,7 +11,8 @@ apps/
 ├── index.html              ← portada
 ├── apps.json               ← registro de apps (lo único que editas para añadir una)
 ├── assets/                 ← estilos, script y tipografías de la portada
-├── normabot-sbs/           ← app 1: NormaBot SBS
+├── normabot-sbs/           ← app web: NormaBot SBS
+├── apks/                   ← instaladores de las apps Android
 ├── .github/workflows/      ← acciones (p. ej. actualizar la normativa de NormaBot)
 └── .nojekyll
 ```
@@ -46,6 +47,9 @@ Cada app vive en **su propia carpeta** con todo lo que necesita, así que una ap
 - `estado`: `activa`, `beta` o `en_desarrollo`.
 - `destacada`: `true` para mostrarla en grande arriba (solo una). Si ninguna lo está, se destaca la última.
 - `imagen`: opcional; sin imagen la tarjeta muestra la inicial de la app.
+- `video`: enlace de YouTube. Añade un botón "Ver video" que lo reproduce dentro de la página y, si no hay `imagen`, usa la miniatura del video.
+- `descarga`: enlace al APK (por ejemplo `https://github.com/jeduardodiazleon/apps/blob/main/apks/MiApp.apk`); se convierte solo en descarga directa. Sube los APK a la carpeta `apks/`.
+- `ruta`: opcional si la app no se abre en la web (apps Android).
 - `mostrar_proxima`: muestra u oculta la tarjeta "Próxima app".
 
 Las categorías aparecen en los filtros cuando tienen al menos una app.
@@ -54,3 +58,5 @@ Las categorías aparecen en los filtros cuando tienen al menos una app.
 | # | App | Carpeta |
 |---|---|---|
 | 1 | NormaBot SBS: consultas de normativa SBS con cita de la resolución | [`normabot-sbs/`](normabot-sbs/) |
+| 2 | RutaSimulada (Android) | [`apks/RutaSimulada.apk`](apks/) |
+| 3 | StreamTalogo (Android) | [`apks/StreamTalogo.apk`](apks/) |
