@@ -1,5 +1,8 @@
 name: "NormaBot SBS: actualizar normativa"
 
+# Solo se ejecuta cuando el dueño del sitio lo pide:
+# GitHub → pestaña "Actions" → "NormaBot SBS: actualizar normativa" → botón "Run workflow".
+# (También funciona desde la app de GitHub en el celular.)
 on:
   workflow_dispatch:
     inputs:
@@ -10,6 +13,10 @@ on:
         options:
           - "completo (catálogo + texto de los PDFs)"
           - "solo catálogo (rápido, sin PDFs)"
+      recorrer_compendio:
+        description: "Buscar normas nuevas recorriendo todo el Compendio (la SBS puede bloquearlo)"
+        type: boolean
+        default: false
       sistemas:
         description: "Compendios a incluir (separados por espacio). SF = Sistema Financiero"
         type: string
@@ -40,7 +47,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Caché de PDFs ya procesados
+      - name: Caché de PDFs ya procesados (acelera las siguientes actualizaciones)
         uses: actions/cache@v4
         with:
           path: normabot-sbs/.cache_pdfs
@@ -67,10 +74,13 @@ jobs:
           MODO: ${{ inputs.modo }}
           SISTEMAS: ${{ inputs.sistemas }}
           NO_VIGENTES: ${{ inputs.incluir_no_vigentes }}
+          RECORRER: ${{ inputs.recorrer_compendio }}
         run: |
           args="--sistemas $SISTEMAS"
           case "$MODO" in solo*) args="$args --solo-catalogo";; esac
           [ "$NO_VIGENTES" = "true" ] && args="$args --incluir-no-vigentes"
+          [ "$RECORRER" = "true" ] && args="$args --recorrer-compendio"
+          echo "python scripts/actualizar_normativa.py $args"
           python scripts/actualizar_normativa.py $args
 
       - name: Publicar la nueva data
@@ -81,4 +91,5 @@ jobs:
           fecha=$(python -c "import json;print(json.load(open('data/meta.json'))['fecha_corte'])")
           git commit -m "NormaBot SBS: normativa actualizada al $fecha" || echo "Sin cambios en los datos"
           git push
-          echo "### Normativa actualizada al $fecha" >> "$GITHUB_STEP_SUMMARY"
+          echo "### ✅ Normativa actualizada al $fecha" >> "$GITHUB_STEP_SUMMARY"
+          python -c "import json;m=json.load(open('data/meta.json'));print(f\"- Normas: {m['normas']}\n- Normas con texto: {m['normas_con_texto']}\n- Fragmentos: {m['fragmentos']}\")" >> "$GITHUB_STEP_SUMMARY"
