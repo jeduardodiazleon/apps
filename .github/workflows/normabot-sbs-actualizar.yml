@@ -1,0 +1,82 @@
+name: "NormaBot SBS: actualizar normativa"
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "Qué actualizar"
+        type: choice
+        default: "completo (catálogo + texto de los PDFs)"
+        options:
+          - "completo (catálogo + texto de los PDFs)"
+          - "solo catálogo (rápido, sin PDFs)"
+      sistemas:
+        description: "Compendios a incluir (separados por espacio). SF = Sistema Financiero"
+        type: string
+        default: "SF"
+      incluir_no_vigentes:
+        description: "Indexar también el texto de normas derogadas"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: normabot-sbs-actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    defaults:
+      run:
+        working-directory: normabot-sbs
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Caché de PDFs ya procesados
+        uses: actions/cache@v4
+        with:
+          path: normabot-sbs/.cache_pdfs
+          key: pdfs-${{ github.run_id }}
+          restore-keys: pdfs-
+
+      - name: Instalar dependencias
+        run: pip install -r scripts/requirements.txt
+
+      - name: Comprobar acceso a la web de la SBS
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 \
+            "https://www.sbs.gob.pe/app/pp/INT_CN/Paginas/Busqueda/BusquedaCompendio.aspx" || true)
+          echo "Respuesta de la SBS: $code"
+          if [ "$code" != "200" ]; then
+            echo "::error::No se pudo acceder al Compendio de la SBS desde GitHub (código $code). No se modificó nada."
+            exit 1
+          fi
+
+      - name: Descargar e indexar el Compendio SBS
+        env:
+          MODO: ${{ inputs.modo }}
+          SISTEMAS: ${{ inputs.sistemas }}
+          NO_VIGENTES: ${{ inputs.incluir_no_vigentes }}
+        run: |
+          args="--sistemas $SISTEMAS"
+          case "$MODO" in solo*) args="$args --solo-catalogo";; esac
+          [ "$NO_VIGENTES" = "true" ] && args="$args --incluir-no-vigentes"
+          python scripts/actualizar_normativa.py $args
+
+      - name: Publicar la nueva data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          fecha=$(python -c "import json;print(json.load(open('data/meta.json'))['fecha_corte'])")
+          git commit -m "NormaBot SBS: normativa actualizada al $fecha" || echo "Sin cambios en los datos"
+          git push
+          echo "### Normativa actualizada al $fecha" >> "$GITHUB_STEP_SUMMARY"
