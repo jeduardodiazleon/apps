@@ -65,7 +65,7 @@ SOLAPE = 200
 
 sesion = requests.Session()
 sesion.headers.update({
-    "User-Agent": "Mozilla/5.0 (NormaBot SBS; actualizacion del compendio)",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
     "Accept-Language": "es-PE,es;q=0.9",
 })
 
