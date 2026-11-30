@@ -59,6 +59,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 DATA = RAIZ / "data"
 CACHE = RAIZ / ".cache_pdfs"
 
+PAUSA = 1.5                     # segundos entre consultas a la SBS (evita el bloqueo anti-robots)
 MAX_BYTES_ARCHIVO = 20_000_000  # ~20 MB por archivo de fragmentos
 TAM_FRAGMENTO = 1800   # caracteres aprox. por fragmento
 SOLAPE = 200
@@ -74,14 +75,17 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
-def pedir(metodo: str, url: str, reintentos: int = 4, **kw) -> requests.Response:
+def pedir(metodo: str, url: str, reintentos: int = 5, **kw) -> requests.Response:
     for i in range(reintentos):
         try:
-            r = sesion.request(metodo, url, timeout=60, **kw)
+            r = sesion.request(metodo, url, timeout=90, **kw)
             r.raise_for_status()
+            time.sleep(PAUSA)
             return r
         except requests.RequestException as e:
-            espera = 3 * (i + 1)
+            codigo = getattr(getattr(e, "response", None), "status_code", None)
+            # 403/429 = la protección anti-robots de la SBS pide bajar el ritmo: se espera bastante más
+            espera = (45 * (i + 1)) if codigo in (403, 429) else 5 * (i + 1)
             log(f"  ! {e} — reintento en {espera}s")
             time.sleep(espera)
     raise RuntimeError(f"No se pudo acceder a {url}")
@@ -140,7 +144,6 @@ def normas_de_sistema(clave: str) -> dict[str, dict]:
                 reg["sistemas_compendio"].append(clave)
             cuenta += 1
         log(f"  {n:3}/{len(temas)} {tema}: {cuenta}")
-        time.sleep(0.3)
     return normas
 
 
@@ -255,29 +258,43 @@ def main():
     ap.add_argument("--solo-catalogo", action="store_true", help="No descarga PDFs")
     ap.add_argument("--incluir-no-vigentes", action="store_true", help="Indexa también el texto de normas no vigentes")
     ap.add_argument("--limite", type=int, default=0, help="Procesar solo N normas (pruebas)")
+    ap.add_argument("--recorrer-compendio", action="store_true",
+                    help="Vuelve a recorrer todos los temas del Compendio para descubrir normas nuevas "
+                         "(más consultas; la SBS puede bloquearlo). Por defecto se usa data/catalogo.json.")
     args = ap.parse_args()
 
     DATA.mkdir(exist_ok=True)
     catalogo: dict[str, dict] = {}
-    for s in args.sistemas:
-        for nid, n in normas_de_sistema(s).items():
-            if nid in catalogo:
-                for k in ("temas", "sistemas_compendio"):
-                    catalogo[nid][k] = sorted(set(catalogo[nid][k]) | set(n[k]))
-            else:
-                catalogo[nid] = n
+    archivo_cat = DATA / "catalogo.json"
+    if archivo_cat.exists() and not args.recorrer_compendio:
+        log("Usando el catálogo existente (data/catalogo.json); no se recorren los temas del Compendio.")
+        for n in json.loads(archivo_cat.read_text(encoding="utf-8")):
+            n.pop("paginas_indexadas", None)
+            catalogo[n["id"]] = n
+    else:
+        for s in args.sistemas:
+            for nid, n in normas_de_sistema(s).items():
+                if nid in catalogo:
+                    for k in ("temas", "sistemas_compendio"):
+                        catalogo[nid][k] = sorted(set(catalogo[nid][k]) | set(n[k]))
+                else:
+                    catalogo[nid] = n
     ids = list(catalogo)[: args.limite or None]
     log(f"Total normas únicas: {len(catalogo)}")
     if len(catalogo) < 20:
         sys.exit("ERROR: el Compendio devolvió muy pocas normas (¿cambió la web de la SBS?). No se modificó la data.")
 
     fragmentos = []
+    fallidas = 0
     for i, nid in enumerate(ids, 1):
         n = catalogo[nid]
         try:
             ficha(n)
         except Exception as e:
             log(f"  ! ficha {nid}: {e}")
+            fallidas += 1
+            if fallidas >= 15 and fallidas > 0.5 * i:
+                sys.exit("ERROR: la SBS está rechazando la mayoría de consultas (bloqueo anti-robots). No se modificó la data.")
             continue
         log(f"[{i}/{len(ids)}] {n['norma']} — {n.get('estado')}")
         if args.solo_catalogo or not (args.incluir_no_vigentes or es_vigente(n)):
@@ -290,7 +307,6 @@ def main():
         n["paginas_indexadas"] = bool(txt)
         for j, (et, t) in enumerate(fragmentar(txt)):
             fragmentos.append({"id": f"{nid}-{j}", "n": nid, "s": et, "t": t})
-        time.sleep(0.2)
 
     for n in catalogo.values():
         n.pop("_pdf", None)
