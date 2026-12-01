@@ -12,6 +12,7 @@
     config: null, reglas: "", meta: null,
     normas: new Map(),      // id -> norma
     docs: [],               // unidades de búsqueda (fichas + fragmentos)
+    porFragmento: new Map(), // "normaId-orden" -> índice en docs (para traer los trozos vecinos)
     indice: null,
     historial: [],          // [{role, content}]
     ocupado: false,
@@ -92,7 +93,9 @@
   // Pares de palabras consecutivas de la consulta ("riesgo operacional", "plazo reclamo"...)
   const pares = (tk) => tk.slice(1).map((t, i) => tk[i] + " " + t);
 
-  function buscar(consulta) {
+  // Ranking de trozos para una consulta. opciones.minCobertura permite una búsqueda más laxa
+  // (se usa con las palabras clave que sugiere la IA, que son muchas).
+  function rankear(consulta, opciones = {}) {
     const cfg = estado.config.busqueda;
     const { largo, invertido, prom } = estado.indice;
     const k1 = 1.4, b = 0.75;
@@ -101,13 +104,18 @@
     const nums = numerosNorma(consulta);
     if (!terminos.length && !nums.length) return [];
 
-    const pesoTotal = terminos.reduce((a, t) => a + idfDe(t), 0) || 1;
-    const bm25 = new Map(), cubierto = new Map();
+    // Las palabras de la pregunta que no aparecen en ninguna norma también cuentan (con el peso máximo):
+    // así "receta de ceviche peruano" no coincide con una norma solo por la palabra "peruana".
+    const todos = [...new Set(tkConsulta)];
+    const pesoMax = Math.log(1 + estado.indice.N);
+    const pesoTotal = todos.reduce((a, t) => a + (invertido.has(t) ? idfDe(t) : pesoMax), 0) || 1;
+    const bm25 = new Map(), cubierto = new Map(), aciertos = new Map();
     for (const t of terminos) {
       const idf = idfDe(t);
       for (const [i, f] of invertido.get(t)) {
         bm25.set(i, (bm25.get(i) || 0) + idf * (f * (k1 + 1)) / (f + k1 * (1 - b + b * largo[i] / prom)));
         cubierto.set(i, (cubierto.get(i) || 0) + idf);
+        aciertos.set(i, (aciertos.get(i) || 0) + 1);
       }
     }
 
@@ -119,14 +127,27 @@
       else estado.docs.forEach((d, i) => { if (soloNormas.has(d.nid) && !bm25.has(i)) { bm25.set(i, 0.1); cubierto.set(i, 0); } });
     }
 
-    const minCobertura = terminos.length <= 1 ? 1 : terminos.length === 2 ? 0.75 : cfg.cobertura_minima;
     const paresConsulta = pares(tkConsulta);
+    // Primero se exige que coincida la mayoría de los términos importantes; si nada lo cumple,
+    // se acepta lo que coincida en al menos dos términos (p. ej. "clasificación" + "deudor").
+    const estricto = opciones.minCobertura ?? (todos.length <= 1 ? 1 : todos.length === 2 ? 0.75 : cfg.cobertura_minima);
+    // El término más específico de la pregunta (el más raro en la normativa) debe aparecer,
+    // salvo que el trozo cubra casi toda la pregunta: evita resultados que solo comparten palabras comunes.
+    const clave = opciones.minCobertura ? null : terminos.reduce((m, t) => (!m || idfDe(t) > idfDe(m) ? t : m), null);
+    const tieneClave = (i) => !clave || todos.length < 3 || invertido.get(clave).some(([j]) => j === i);
+    const pasa = (i, min) => {
+      const cob = (cubierto.get(i) || 0) / pesoTotal;
+      if (min === "flexible") return (aciertos.get(i) || 0) >= 2 && cob >= 0.3;
+      return cob >= min && (cob >= 0.85 || tieneClave(i));
+    };
+    let nivel = estricto;
+    if (!soloNormas && !opciones.minCobertura && todos.length >= 3 && ![...bm25.keys()].some((i) => pasa(i, estricto))) nivel = "flexible";
     let res = [];
     for (const [i, base] of bm25) {
       const d = estado.docs[i], n = estado.normas.get(d.nid);
       if (soloNormas && !soloNormas.has(d.nid)) continue;
       const cobertura = (cubierto.get(i) || 0) / pesoTotal;
-      if (!soloNormas && cobertura < minCobertura) continue;   // deben coincidir la mayoría de los términos importantes
+      if (!soloNormas && !pasa(i, nivel)) continue;
       let s = base * (0.2 + 0.8 * cobertura * cobertura);
       if (soloNormas) s += 20;
       if (cfg.priorizar_vigentes && !esVigente(n)) s *= cfg.factor_no_vigente;
@@ -137,6 +158,10 @@
       }
       res.push({ d, n, s, i, cobertura });
     }
+    // Los trozos de una norma cuyo título coincide bien con la pregunta suben (suele ser la norma principal del tema)
+    const coberturaTitulo = new Map();
+    for (const r of res) if (r.d.tipo === "ficha") coberturaTitulo.set(r.d.nid, r.cobertura);
+    for (const r of res) if (r.d.tipo === "texto") r.s *= 1 + 0.8 * (coberturaTitulo.get(r.d.nid) || 0) * (r.n._principal ? 1.25 : 1);
     res.sort((a, b) => b.s - a.s);
 
     // Bonificación por frases: los pares de palabras que aparecen juntos pesan mucho más
@@ -150,6 +175,12 @@
       res.sort((a, b) => b.s - a.s);
     }
 
+    return res;
+  }
+
+  function seleccionar(res) {
+    const cfg = estado.config.busqueda;
+    res = [...res].sort((a, b) => b.s - a.s);
     if (!res.length || res[0].s < cfg.puntaje_minimo) return [];
     const corte = res[0].s * cfg.relativo_al_mejor;          // se descarta lo que queda muy por debajo del mejor
     const porNorma = new Map(), elegidos = [];
@@ -161,7 +192,56 @@
       elegidos.push(r);
       if (elegidos.length >= cfg.fragmentos_por_consulta) break;
     }
-    return elegidos;
+    return ampliarContexto(elegidos);
+  }
+
+  const buscar = (consulta) => seleccionar(rankear(consulta));
+
+  // Une el ranking de la pregunta original con el de las palabras clave sugeridas por la IA
+  function buscarAmpliado(pregunta, palabras) {
+    const mejor = new Map();
+    for (const r of rankear(pregunta)) mejor.set(r.i, r);
+    if (palabras) {
+      for (const r of rankear(palabras, { minCobertura: 0.2 })) {
+        r.s *= 0.85;
+        const previo = mejor.get(r.i);
+        if (!previo) mejor.set(r.i, r); else previo.s = Math.max(previo.s, r.s) + 0.25 * Math.min(previo.s, r.s);
+      }
+    }
+    return seleccionar([...mejor.values()]);
+  }
+
+  // Un artículo suele quedar repartido en varios trozos: a los mejores resultados se les suman
+  // los trozos anterior y siguiente del mismo documento, para que la IA lea la sección completa.
+  function ampliarContexto(elegidos) {
+    const cfg = estado.config.busqueda;
+    const vecinos = cfg.trozos_vecinos ?? 1;
+    const maxCar = cfg.max_caracteres_contexto ?? 30000;
+    const vistos = new Set(elegidos.map((r) => estado.docs.indexOf(r.d)));
+    const salida = [...elegidos];
+    elegidos.filter((r) => r.d.tipo === "texto").slice(0, cfg.ampliar_mejores ?? 4).forEach((r, pos) => {
+      const radio = pos === 0 ? vecinos + 1 : vecinos;          // al mejor resultado se le da más contexto
+      for (let k = -radio; k <= radio; k++) {
+        if (!k) continue;
+        const i = estado.porFragmento.get(`${r.d.nid}-${r.d.orden + k}`);
+        if (i === undefined || vistos.has(i)) continue;
+        vistos.add(i);
+        salida.push({ d: estado.docs[i], n: r.n, s: r.s * 0.5, vecino: true });
+      }
+    });
+    // Orden final: por norma (según relevancia de su mejor trozo) y, dentro de cada norma, en el orden del documento
+    const rango = new Map();
+    elegidos.forEach((r, k) => { if (!rango.has(r.d.nid)) rango.set(r.d.nid, k); });
+    salida.sort((a, b) => (rango.get(a.d.nid) - rango.get(b.d.nid)) ||
+      ((a.d.tipo === "ficha") - (b.d.tipo === "ficha")) || ((a.d.orden ?? 0) - (b.d.orden ?? 0)));
+    // Límite de tamaño para no exceder la cuota gratuita de la IA
+    let total = 0;
+    return salida.filter((r) => {
+      const largo = (r.d.texto || r.n.sumilla || "").length;
+      if (total + largo > maxCar && total > 0) return false;
+      total += largo;
+      return true;
+    });
   }
 
   // ------------------------------------------------------------------ IA
@@ -195,32 +275,69 @@
       `PREGUNTA DEL USUARIO:\n${pregunta}`;
     const mensajes = [...estado.historial.slice(-ia.turnos_de_historial * 2).map(({ role, content }) => ({ role, content })),
       { role: "user", content: contenido }];
-    const modo = modoIA();
+    // Si el modelo está saturado (alta demanda / límite por minuto), se reintenta y luego se usa el modelo de respaldo
+    const modelos = [ia.modelo, ia.modelo, ia.modelo_respaldo].filter(Boolean);
+    let ultimoError;
+    for (let k = 0; k < modelos.length; k++) {
+      try {
+        return await llamarModelo(modelos[k], mensajes);
+      } catch (e) {
+        ultimoError = e;
+        if (!e.temporal) break;
+        await new Promise((r) => setTimeout(r, 1500 * (k + 1)));
+      }
+    }
+    throw ultimoError;
+  }
 
-    if (modo === "worker") {
+  async function llamarModelo(modelo, mensajes, sistema = estado.reglas) {
+    const ia = estado.config.ia;
+    const errorDe = (status, msg) => Object.assign(new Error(msg),
+      { temporal: [429, 500, 502, 503, 504].includes(status) || /demand|overload|unavailable|quota|rate/i.test(msg || "") });
+    if (modoIA() === "worker") {
       const r = await fetch(ia.worker_url, {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ system: estado.reglas, messages: mensajes, model: ia.modelo,
+        body: JSON.stringify({ system: sistema, messages: mensajes, model: modelo,
           temperature: ia.temperatura, max_tokens: ia.max_tokens_respuesta }),
       });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok) throw new Error(j.error || `Error del servidor (${r.status})`);
+      if (!r.ok) throw errorDe(r.status, j.error || `Error del servidor (${r.status})`);
       return j.text;
     }
     // clave_propia: llamada directa a la API de Gemini desde el navegador
     const clave = localStorage.getItem("normabot_gemini_key");
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(ia.modelo)}:generateContent`, {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent`, {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-goog-api-key": clave },
       body: JSON.stringify({
-        systemInstruction: { parts: [{ text: estado.reglas }] },
+        systemInstruction: { parts: [{ text: sistema }] },
         contents: mensajes.map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] })),
         generationConfig: configGeneracion(ia),
       }),
     });
     const j = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(j.error?.message || `Error de Gemini (${r.status})`);
+    if (!r.ok) throw errorDe(r.status, j.error?.message || `Error de Gemini (${r.status})`);
     return (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
+  }
+
+  // Antes de buscar, la IA traduce la pregunta a los términos que usa la normativa
+  // (p. ej. "cuánto tiempo tienen para responder un reclamo" → "plazo atención reclamos usuarios días hábiles").
+  const SISTEMA_PALABRAS = "Eres un experto en normativa de la SBS del Perú. Convierte la pregunta del usuario en " +
+    "una lista de 8 a 15 palabras clave y frases cortas tal como aparecerían en el texto de las resoluciones SBS " +
+    "(términos técnicos, sinónimos, nombre probable del reglamento). Responde SOLO con las palabras separadas por comas.";
+
+  async function palabrasClave(pregunta, contextoPrevio = "") {
+    const ia = estado.config.ia;
+    if (ia.expandir_consulta === false) return null;
+    const texto = (contextoPrevio ? `Contexto de la conversación: ${contextoPrevio}\n` : "") + `Pregunta: ${pregunta}`;
+    const intento = llamarModelo(ia.modelo_respaldo || ia.modelo, [{ role: "user", content: texto }], SISTEMA_PALABRAS);
+    const limite = new Promise((_, rechazar) => setTimeout(() => rechazar(new Error("tiempo")), 9000));
+    try {
+      const r = await Promise.race([intento, limite]);
+      return (r || "").replace(/\n/g, ", ").slice(0, 400);
+    } catch {
+      return null;   // si falla, se busca solo con la pregunta original
+    }
   }
 
   // ------------------------------------------------------------------ render
@@ -339,13 +456,20 @@
     try {
       // Para preguntas de seguimiento cortas, se suma la pregunta anterior a la búsqueda
       const anterior = estado.historial.filter((m) => m.role === "user").slice(-1)[0]?.pregunta || "";
-      const esSeguimiento = /^\s*¿?\s*(y|e|pero|entonces|en ese caso|tambi[eé]n|sobre eso|de eso|eso|esa|ese|dicha|dicho|cu[aá]l(es)? (es|son) (el|la|los|las) (plazo|requisito|sanci[oó]n))\b/i.test(pregunta)
-        || /\b(esa norma|esta norma|dicha norma|esa resoluci[oó]n|lo anterior)\b/i.test(pregunta);
-      let resultados = buscar(pregunta);
-      if (anterior && esSeguimiento && !numerosNorma(pregunta).length) {
-        const combinados = buscar(anterior + " " + pregunta);
-        if (combinados.length) resultados = combinados;
+      // Es seguimiento si remite a lo anterior ("esa norma", "lo anterior") o si es una pregunta muy corta
+      // que empieza con un conector ("¿y el plazo?", "¿y para microempresas?")
+      const esSeguimiento = /\b(esa norma|esta norma|dicha norma|esa resoluci[oó]n|dicha resoluci[oó]n|lo anterior|ese art[ií]culo|ese caso)\b/i.test(pregunta)
+        || (/^\s*¿?\s*(y|e|pero|entonces|en ese caso|tambi[eé]n|sobre eso|de eso)\b/i.test(pregunta) && tokens(pregunta).length <= 4);
+      const usarIA = modoIA() !== "sin_ia";
+      const consulta = anterior && esSeguimiento && !numerosNorma(pregunta).length ? anterior + " " + pregunta : pregunta;
+      let palabras = null;
+      if (usarIA) {
+        pensando.innerHTML = '<p class="pensando">Entendiendo la pregunta…</p>';
+        palabras = await palabrasClave(pregunta, consulta !== pregunta ? anterior : "");
+        pensando.innerHTML = '<p class="pensando">Buscando en la normativa SBS…</p>';
       }
+      let resultados = buscarAmpliado(consulta, palabras);
+      if (!resultados.length && consulta !== pregunta) resultados = buscarAmpliado(pregunta, palabras);
 
       if (!resultados.length) {
         pensando.innerHTML = `<p>${escapar(estado.config.citas.mensaje_sin_resultados)}</p>` + sello();
@@ -375,7 +499,10 @@
       estado.historial.push({ role: "user", content: pregunta, pregunta },
         { role: "assistant", content: texto.replace(/\[F[\dF,;\s]+\]/g, "") });
     } catch (e) {
-      pensando.innerHTML = `<p class="error">No pude completar la consulta: ${escapar(e.message)}</p>`;
+      const msg = e.temporal
+        ? "La IA está saturada en este momento (límite gratuito o alta demanda). Espera un minuto y vuelve a preguntar."
+        : `No pude completar la consulta: ${e.message}`;
+      pensando.innerHTML = `<p class="error">${escapar(msg)}</p>`;
     } finally {
       estado.ocupado = false;
       $("#enviar").disabled = false;
@@ -395,7 +522,9 @@
     for (const f of fragmentos) {
       const n = estado.normas.get(f.n);
       if (!n) continue;
-      estado.docs.push({ tipo: "texto", nid: f.n, seccion: f.s, texto: f.t,
+      const orden = parseInt(String(f.id).split("-").pop(), 10) || 0;
+      estado.porFragmento.set(`${f.n}-${orden}`, estado.docs.length);
+      estado.docs.push({ tipo: "texto", nid: f.n, orden, seccion: f.s, texto: f.t,
         busqueda: `${n.sumilla} ${f.s} ${f.t}` });
     }
   }
