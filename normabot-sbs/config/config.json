@@ -1,5 +1,5 @@
 {
-  "_ayuda": "Ajustes técnicos del bot. Las reglas de comportamiento están en config/reglas.md. Modo 'worker' = usa tu Cloudflare Worker (recomendado para publicar). Modo 'clave_propia' = cada visitante pega su propia clave gratuita de Gemini. Modo 'sin_ia' = solo muestra los fragmentos encontrados, sin IA. 'temperatura' en null = no se envía (los modelos Gemini recientes ya no la aceptan); pon un número (0 a 1) solo si tu modelo la admite.",
+  "_ayuda": "Ajustes técnicos del bot. Las reglas de comportamiento están en config/reglas.md. Modo 'worker' = usa tu Cloudflare Worker (recomendado para publicar). Modo 'clave_propia' = cada visitante pega su propia clave gratuita de Gemini. Modo 'sin_ia' = solo muestra los fragmentos encontrados, sin IA. 'temperatura' en null = no se envía (los modelos Gemini recientes ya no la aceptan); pon un número (0 a 1) solo si tu modelo la admite. 'expandir_consulta': antes de buscar, la IA convierte la pregunta en términos de la normativa (usa una consulta extra al modelo de respaldo).",
   "interfaz": {
     "titulo": "NormaBot SBS",
     "subtitulo": "Consultas sobre normativa SBS del sistema financiero peruano",
@@ -18,17 +18,22 @@
     "modelo": "gemini-flash-latest",
     "temperatura": null,
     "max_tokens_respuesta": 4096,
-    "turnos_de_historial": 4
+    "turnos_de_historial": 4,
+    "modelo_respaldo": "gemini-flash-lite-latest",
+    "expandir_consulta": true
   },
   "busqueda": {
-    "fragmentos_por_consulta": 6,
-    "max_fragmentos_por_norma": 2,
+    "fragmentos_por_consulta": 10,
+    "max_fragmentos_por_norma": 4,
     "puntaje_minimo": 1.5,
     "cobertura_minima": 0.6,
     "relativo_al_mejor": 0.45,
     "priorizar_vigentes": true,
     "factor_no_vigente": 0.5,
-    "_ayuda": "cobertura_minima: parte de los términos importantes de la pregunta que debe contener un fragmento (0-1). relativo_al_mejor: solo se usan fragmentos con al menos ese porcentaje del puntaje del mejor resultado."
+    "_ayuda": "cobertura_minima: parte de los términos importantes de la pregunta que debe contener un fragmento (0-1). relativo_al_mejor: solo se usan fragmentos con al menos ese porcentaje del puntaje del mejor resultado. trozos_vecinos: cuántos trozos antes y después de cada resultado se agregan para que la IA lea la sección completa. max_caracteres_contexto: tamaño máximo del texto enviado a la IA.",
+    "trozos_vecinos": 1,
+    "ampliar_mejores": 4,
+    "max_caracteres_contexto": 30000
   },
   "citas": {
     "forzar_lista_de_fuentes": true,
