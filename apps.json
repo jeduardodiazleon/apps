@@ -55,6 +55,7 @@
         "APK"
       ],
       "estado": "activa",
+      "destacada": false,
       "video": "https://www.youtube.com/watch?v=sKfMiBVOInc&list=PLdo8GFFnfReU",
       "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/RutaSimulada.apk"
     },
@@ -68,6 +69,7 @@
         "APK"
       ],
       "estado": "activa",
+      "destacada": false,
       "video": "https://www.youtube.com/watch?v=_hbLt-EDv88&list=PLdo8GFFnfReU&index=3",
       "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/StreamTalogo.apk"
     }
