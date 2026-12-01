@@ -1,0 +1,61 @@
+name: "NormaBot SBS: reintentar pendientes"
+
+# Reintenta solo las normas que quedaron sin cargar (normabot-sbs/data/pendientes.json).
+# Ejecútalo las veces que haga falta: cada vez trabaja únicamente con lo que sigue pendiente.
+on:
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: "Incluir también las marcadas como no reintentables (escaneadas, sin PDF)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: normabot-sbs-actualizar
+  cancel-in-progress: false
+
+jobs:
+  reintentar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: normabot-sbs
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Caché de PDFs ya procesados
+        uses: actions/cache@v4
+        with:
+          path: normabot-sbs/.cache_pdfs
+          key: pdfs-${{ github.run_id }}
+          restore-keys: pdfs-
+
+      - name: Instalar dependencias
+        run: pip install -r scripts/requirements.txt
+
+      - name: Reintentar normas pendientes
+        env:
+          TODAS: ${{ inputs.todas }}
+        run: |
+          if [ "$TODAS" = "true" ]; then
+            python scripts/reintentar_pendientes.py --todas
+          else
+            python scripts/reintentar_pendientes.py
+          fi
+
+      - name: Publicar la nueva data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          quedan=$(python -c "import json;print(json.load(open('data/pendientes.json'))['total'])")
+          git commit -m "NormaBot SBS: reintento de pendientes (quedan $quedan)" || echo "Sin cambios en los datos"
+          git push
