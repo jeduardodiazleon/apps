@@ -150,13 +150,20 @@ def normas_de_sistema(clave: str) -> dict[str, dict]:
 # ---------------------------------------------------------------- 3. Ficha
 def ficha(norma: dict) -> None:
     url = URL_DETALLE.format(id=norma["id"])
-    soup = BeautifulSoup(pedir("GET", url).text, "lxml")
-    filas = [tr for tr in soup.find_all("tr")
-             if len(tr.find_all("td", recursive=False)) == 14
-             and limpiar(tr.find_all("td", recursive=False)[1].get_text())]
+    filas = []
+    for intento in range(3):
+        soup = BeautifulSoup(pedir("GET", url).text, "lxml")
+        filas = [tr for tr in soup.find_all("tr")
+                 if len(tr.find_all("td", recursive=False)) == 14
+                 and limpiar(tr.find_all("td", recursive=False)[1].get_text())]
+        if filas:
+            break
+        # Página sin la tabla de la norma: suele ser la protección anti-robots; se espera y se reintenta
+        espera = 45 * (intento + 1)
+        log(f"    ! ficha sin datos — reintento en {espera}s")
+        time.sleep(espera)
     if not filas:
-        norma["estado"] = "Desconocido"
-        return
+        raise RuntimeError("la ficha de la norma no tiene datos (se conserva su estado anterior)")
     fila = next((f for f in filas if limpiar(f.find_all("td", recursive=False)[1].get_text()) == norma["norma"]),
                 filas[0])
     td = fila.find_all("td", recursive=False)
@@ -203,6 +210,7 @@ open(sys.argv[2], "w", encoding="utf-8").write("\n".join(partes))
 def texto_pdf(norma: dict) -> str:
     if not norma.get("_pdf"):
         log("    (sin PDF en la ficha)")
+        norma["_motivo"] = "La ficha de la SBS no tiene enlace a PDF"
         return ""
     CACHE.mkdir(exist_ok=True)
     version = re.sub(r"[^\w.]", "", norma.get("version", "v"))
@@ -212,23 +220,46 @@ def texto_pdf(norma: dict) -> str:
 
     archivo_pdf = CACHE / f"{norma['id']}.pdf"
     log("    descargando PDF…")
-    try:
-        with sesion.get(norma["_pdf"], timeout=(30, 120), stream=True) as r:
-            r.raise_for_status()
-            total = 0
-            with open(archivo_pdf, "wb") as f:
-                for trozo in r.iter_content(256 * 1024):
-                    total += len(trozo)
-                    if total > MAX_MB_PDF * 1024 * 1024:
-                        raise ValueError(f"PDF de más de {MAX_MB_PDF} MB")
-                    f.write(trozo)
-        time.sleep(PAUSA)
-    except Exception as e:
-        log(f"    ! no se pudo descargar el PDF: {e}")
+    descargado = False
+    for intento in range(5):
+        try:
+            with sesion.get(norma["_pdf"], timeout=(30, 120), stream=True) as r:
+                r.raise_for_status()
+                total = 0
+                with open(archivo_pdf, "wb") as f:
+                    for trozo in r.iter_content(256 * 1024):
+                        total += len(trozo)
+                        if total > MAX_MB_PDF * 1024 * 1024:
+                            raise ValueError(f"PDF de más de {MAX_MB_PDF} MB")
+                        f.write(trozo)
+            time.sleep(PAUSA)
+            descargado = True
+            break
+        except requests.HTTPError as e:
+            codigo = e.response.status_code if e.response is not None else None
+            if codigo in (403, 429, 500, 502, 503) and intento < 4:
+                espera = 45 * (intento + 1)
+                log(f"    ! descarga rechazada ({codigo}) — reintento en {espera}s")
+                time.sleep(espera)
+                continue
+            log(f"    ! no se pudo descargar el PDF: {e}")
+            norma["_motivo"] = f"No se pudo descargar el PDF ({codigo or 'error'})"
+            break
+        except Exception as e:
+            if intento < 2 and not isinstance(e, ValueError):
+                log(f"    ! error de descarga ({type(e).__name__}) — reintento en 20s")
+                time.sleep(20)
+                continue
+            log(f"    ! no se pudo descargar el PDF: {e}")
+            norma["_motivo"] = f"No se pudo descargar el PDF ({type(e).__name__})"
+            break
+    if not descargado:
+        norma.setdefault("_motivo", "La SBS siguió rechazando la descarga del PDF (403)")
         archivo_pdf.unlink(missing_ok=True)
         return ""
     if not archivo_pdf.read_bytes()[:5].startswith(b"%PDF"):
         log("    ! la descarga no es un PDF (posible página de error o documento Word)")
+        norma["_motivo"] = "La descarga no es un PDF (puede ser un Word o una página de error)"
         archivo_pdf.unlink(missing_ok=True)
         return ""
 
@@ -241,9 +272,11 @@ def texto_pdf(norma: dict) -> str:
         texto = salida.read_text(encoding="utf-8")
     except subprocess.TimeoutExpired:
         log(f"    ! se omitió: la lectura tardó más de {MAX_SEG_LECTURA} s")
+        norma["_motivo"] = "El PDF tardó demasiado en leerse"
         return ""
     except Exception as e:
         log(f"    ! se omitió: no se pudo leer el PDF ({type(e).__name__})")
+        norma["_motivo"] = "El PDF está dañado o no se pudo leer"
         return ""
     finally:
         salida.unlink(missing_ok=True)
@@ -253,6 +286,8 @@ def texto_pdf(norma: dict) -> str:
     texto = re.sub(r"\n{3,}", "\n\n", texto).strip()
     if len(texto) < 200:
         log("    ! el PDF no tiene texto extraíble (posiblemente escaneado)")
+        norma["_motivo"] = "El PDF parece escaneado (imagen sin texto)"
+        return ""
     archivo_txt.write_text(texto, encoding="utf-8")
     log(f"    {len(texto):,} caracteres extraídos")
     return texto
@@ -303,6 +338,81 @@ def fragmentar(texto: str) -> list[tuple[str, str]]:
     return [(et, limpiar(t)) for et, t in res if len(t) > 80]
 
 
+
+# ---------------------------------------------------------------- utilidades compartidas
+# (también las usa scripts/reintentar_pendientes.py)
+def guardar_fragmentos(fragmentos: list) -> list:
+    """Escribe los fragmentos en uno o varios archivos (máx. ~20 MB c/u) y devuelve sus nombres."""
+    for viejo in DATA.glob("fragmentos*.json"):
+        viejo.unlink()
+    archivos, lote, tam = [], [], 0
+    for f in fragmentos:
+        if tam > MAX_BYTES_ARCHIVO and lote:
+            archivos.append(_escribir_lote(lote, len(archivos)))
+            lote, tam = [], 0
+        lote.append(f)
+        tam += len(f["t"].encode("utf-8")) + 60
+    if lote or not archivos:
+        archivos.append(_escribir_lote(lote, len(archivos)))
+    return archivos
+
+
+def _escribir_lote(lote: list, k: int) -> str:
+    nombre = f"fragmentos-{k:03}.json"
+    (DATA / nombre).write_text(json.dumps(lote, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return nombre
+
+
+def cargar_fragmentos() -> list:
+    fr = []
+    for a in sorted(DATA.glob("fragmentos-*.json")):
+        fr.extend(json.loads(a.read_text(encoding="utf-8")))
+    return fr
+
+
+def ahora_lima() -> dt.datetime:
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=-5)))
+
+
+def guardar_pendientes(catalogo: dict, incluir_no_vigentes: bool = False, anteriores: dict | None = None,
+                       intentados: set | None = None) -> list:
+    """Guarda en data/pendientes.json las normas sin texto, con el motivo, para reintentarlas luego.
+    'intentados': ids que se intentaron en esta ejecución (si es None, se consideran todos)."""
+    anteriores = anteriores or {}
+    lista = []
+    for n in catalogo.values():
+        if n.get("paginas_indexadas") or not (incluir_no_vigentes or es_vigente(n)):
+            continue
+        previo = anteriores.get(n["id"], {})
+        motivo = n.get("_motivo") or previo.get("motivo") or "Sin texto cargado"
+        lista.append({
+            "id": n["id"],
+            "norma": n.get("norma", ""),
+            "sumilla": n.get("sumilla", ""),
+            "motivo": motivo,
+            # Escaneados o sin PDF no se arreglan reintentando; el resto sí puede funcionar en otro intento
+            "reintentable": not any(x in motivo for x in ("escaneado", "no tiene enlace", "no es un PDF")),
+            "intentos": previo.get("intentos", 0) + (1 if intentados is None or n["id"] in intentados else 0),
+            "ultimo_intento": (ahora_lima().strftime("%d/%m/%Y %H:%M")
+                               if intentados is None or n["id"] in intentados else previo.get("ultimo_intento", "")),
+            "detalle": URL_DETALLE.format(id=n["id"]),
+        })
+    lista.sort(key=lambda x: (not x["reintentable"], x["norma"]))
+    (DATA / "pendientes.json").write_text(json.dumps({
+        "actualizado": ahora_lima().strftime("%d/%m/%Y %H:%M"),
+        "total": len(lista),
+        "reintentables": sum(1 for x in lista if x["reintentable"]),
+        "normas": lista,
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    return lista
+
+
+def cargar_pendientes() -> dict:
+    p = DATA / "pendientes.json"
+    if not p.exists():
+        return {}
+    return {x["id"]: x for x in json.loads(p.read_text(encoding="utf-8")).get("normas", [])}
+
 # ---------------------------------------------------------------- main
 def es_vigente(n: dict) -> bool:
     # "Modificada" = norma en vigor que ha sido modificada por otra posterior
@@ -327,7 +437,9 @@ def main():
     if archivo_cat.exists() and not args.recorrer_compendio:
         log("Usando el catálogo existente (data/catalogo.json); no se recorren los temas del Compendio.")
         for n in json.loads(archivo_cat.read_text(encoding="utf-8")):
-            n.pop("paginas_indexadas", None)
+            n["_ya_indexada"] = bool(n.pop("paginas_indexadas", False))
+            if n.get("estado") == "Desconocido":
+                n["estado"] = "Vigente"   # el catálogo inicial solo tiene resoluciones vigentes
             catalogo[n["id"]] = n
     else:
         for s in args.sistemas:
@@ -346,10 +458,21 @@ def main():
     fallidas = 0
     for i, nid in enumerate(ids, 1):
         n = catalogo[nid]
+        # Si la norma ya se indexó antes y su texto está en la caché, se reutiliza sin consultar a la SBS
+        cache_txt = CACHE / f"{nid}_{re.sub(r'[^\w.]', '', n.get('version', 'v'))}.txt"
+        if n.get("_ya_indexada") and cache_txt.exists() and not args.solo_catalogo:
+            txt = cache_txt.read_text(encoding="utf-8")
+            n["paginas_indexadas"] = bool(txt)
+            for j, (et, t) in enumerate(fragmentar(txt)):
+                fragmentos.append({"id": f"{nid}-{j}", "n": nid, "s": et, "t": t})
+            log(f"[{i}/{len(ids)}] {n['norma']} — ya indexada (caché)")
+            continue
         try:
             ficha(n)
         except Exception as e:
             log(f"  ! ficha {nid}: {e}")
+            n["_motivo"] = "No se pudo abrir la ficha de la norma en la SBS"
+            n["paginas_indexadas"] = False
             fallidas += 1
             if fallidas >= 15 and fallidas > 0.5 * i:
                 sys.exit("ERROR: la SBS está rechazando la mayoría de consultas (bloqueo anti-robots). No se modificó la data.")
@@ -366,9 +489,6 @@ def main():
         for j, (et, t) in enumerate(fragmentar(txt)):
             fragmentos.append({"id": f"{nid}-{j}", "n": nid, "s": et, "t": t})
 
-    for n in catalogo.values():
-        n.pop("_pdf", None)
-
     # Control de calidad: no se reemplaza la data buena por una descarga fallida
     if not args.solo_catalogo:
         candidatas = [n for n in catalogo.values() if "paginas_indexadas" in n]
@@ -376,6 +496,12 @@ def main():
         log(f"Normas con texto extraído: {con_texto}/{len(candidatas)}")
         if candidatas and con_texto < 0.5 * len(candidatas):
             sys.exit("ERROR: menos de la mitad de los PDFs pudo leerse. No se modificó la data.")
+        pend = guardar_pendientes(catalogo, args.incluir_no_vigentes, cargar_pendientes())
+        log(f"Normas pendientes guardadas en data/pendientes.json: {len(pend)}")
+    for n in catalogo.values():
+        n.pop("_pdf", None)
+        n.pop("_ya_indexada", None)
+        n.pop("_motivo", None)
 
     def clave_fecha(n):
         d = n.get("fecha_emision", "")
@@ -383,28 +509,11 @@ def main():
 
     lista = sorted(catalogo.values(), key=clave_fecha, reverse=True)
     (DATA / "catalogo.json").write_text(json.dumps(lista, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    archivos = []
-    if not args.solo_catalogo:
-        # Se parte en varios archivos para no superar los límites de tamaño de GitHub
-        for viejo in DATA.glob("fragmentos*.json"):
-            viejo.unlink()
-        lote, tam, k = [], 0, 0
-        for f in fragmentos + [None]:
-            if f is None or (tam > MAX_BYTES_ARCHIVO and lote):
-                if lote or not archivos:
-                    nombre = f"fragmentos-{k:03}.json"
-                    (DATA / nombre).write_text(json.dumps(lote, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-                    archivos.append(nombre)
-                    k += 1
-                lote, tam = [], 0
-                if f is None:
-                    break
-            lote.append(f)
-            tam += len(f["t"].encode("utf-8")) + 60
-    ahora_lima = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5)))
+    archivos = guardar_fragmentos(fragmentos) if not args.solo_catalogo else []
+    ahora = ahora_lima()
     meta = {
-        "actualizado": ahora_lima.isoformat(timespec="minutes"),
-        "fecha_corte": ahora_lima.strftime("%d/%m/%Y"),
+        "actualizado": ahora.isoformat(timespec="minutes"),
+        "fecha_corte": ahora.strftime("%d/%m/%Y"),
         "sistemas": args.sistemas,
         "normas": len(catalogo),
         "normas_con_texto": sum(1 for n in catalogo.values() if n.get("paginas_indexadas")),
