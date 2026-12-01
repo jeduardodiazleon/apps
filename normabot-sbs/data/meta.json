@@ -5,11 +5,12 @@
     "SF"
   ],
   "normas": 432,
-  "normas_con_texto": 350,
-  "fragmentos": 4468,
+  "normas_con_texto": 425,
+  "fragmentos": 5422,
   "archivos_fragmentos": [
     "fragmentos-000.json"
   ],
   "fuente": "https://www.sbs.gob.pe/app/pp/INT_CN/Paginas/Busqueda/BusquedaCompendio.aspx",
-  "fecha_texto": "30/11/2026"
+  "fecha_texto": "30/11/2026",
+  "ultimo_reintento": "01/12/2026 09:04"
 }
