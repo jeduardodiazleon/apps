@@ -293,24 +293,47 @@ def texto_pdf(norma: dict) -> str:
     return texto
 
 
-PATRON_ART = re.compile(
-    r"(?im)^\s*(art[íi]culo\s+\d+[°º]?(?:\s*-?\s*[A-Z])?\.?|"
-    r"(?:primera|segunda|tercera|cuarta|quinta|sexta|s[ée]ptima|octava|novena|d[ée]cima)\.?\s*-|"
-    r"disposici[oó]n(?:es)?\s+(?:complementaria|final|transitoria)[^\n]{0,40}|anexo\s+[\wN°º-]+)"
+# Encabezados de primer nivel (agrupan secciones) y de segundo nivel (artículos, numerales en mayúsculas)
+PATRON_NIVEL1 = re.compile(
+    r"(?im)^[ \t]*((?:cap[íi]tulo|t[íi]tulo|subcap[íi]tulo)\s+[IVXLC\d]+\b[^\n]{0,90}"
+    r"|anexo\s+(?:n[°º.]?\s*)?[\w-]{1,6}\b[^\n]{0,70})$"
+)
+PATRON_NIVEL2 = re.compile(
+    r"(?m)^[ \t]*((?i:art[íi]culo)\s+\d+[°º]?(?:\s*-?\s*[A-Z])?\.?[^\n]{0,90}"
+    r"|(?i:(?:primera|segunda|tercera|cuarta|quinta|sexta|s[ée]ptima|octava|novena|d[ée]cima)[^\n]{0,15}\.?\s*-)[^\n]{0,80}"
+    r"|(?i:disposici[oó]n(?:es)?\s+(?:complementaria|final|transitoria))[^\n]{0,60}"
+    r"|\d+(?:\.\d+)*\.?[ \t]+[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ0-9 ,;()°º/-]{6,}[^\n]{0,40})$"
 )
 
 
 def fragmentar(texto: str) -> list[tuple[str, str]]:
-    """Divide el texto en (etiqueta, contenido), intentando respetar los artículos."""
+    """Divide el texto en (etiqueta, contenido), respetando capítulos, artículos y numerales.
+    La etiqueta indica dónde está el trozo, p. ej. "CAPÍTULO II … – 3. CLASIFICACIÓN CREDITICIA …"."""
     if not texto:
         return []
-    def etiqueta(m):  # primera línea de la sección, p. ej. "Artículo 5°.- Clasificación del deudor"
-        fin = texto.find("\n", m.end())
-        return limpiar(texto[m.start(): fin if fin != -1 else m.end() + 80])[:80]
-    cortes = [(m.start(), etiqueta(m)) for m in PATRON_ART.finditer(texto)]
-    secciones: list[tuple[str, str]] = []
+    def titulo_n1(m):
+        t = limpiar(m.group(1))
+        # "CAPÍTULO II" suele llevar su título en la línea siguiente: se agrega si es corta
+        if re.fullmatch(r"(?i)(cap[íi]tulo|t[íi]tulo|subcap[íi]tulo)\s+[IVXLC\d]+\.?", t):
+            sig = texto[m.end():m.end() + 120].lstrip("\n").split("\n", 1)[0].strip()
+            if 3 < len(sig) <= 90 and not sig.endswith("."):
+                t = f"{t} {sig}"
+        return t
+    marcas = [(m.start(), 1, titulo_n1(m)) for m in PATRON_NIVEL1.finditer(texto)]
+    marcas += [(m.start(), 2, limpiar(m.group(1))) for m in PATRON_NIVEL2.finditer(texto)]
+    marcas.sort()
+    cortes: list[tuple[int, str]] = []
+    nivel1 = ""
+    for pos, nivel, txt in marcas:
+        if nivel == 1:
+            nivel1 = txt[:70]
+            cortes.append((pos, nivel1))
+        else:
+            cortes.append((pos, (f"{nivel1} – {txt}" if nivel1 else txt)[:120]))
     if not cortes or cortes[0][0] > 0:
         cortes.insert(0, (0, "Considerandos / encabezado"))
+
+    secciones: list[tuple[str, str]] = []
     for i, (ini, etiqueta) in enumerate(cortes):
         fin = cortes[i + 1][0] if i + 1 < len(cortes) else len(texto)
         secciones.append((etiqueta, texto[ini:fin].strip()))
@@ -336,7 +359,6 @@ def fragmentar(texto: str) -> list[tuple[str, str]]:
     if buf:
         res.append((buf_et, buf))
     return [(et, limpiar(t)) for et, t in res if len(t) > 80]
-
 
 
 # ---------------------------------------------------------------- utilidades compartidas
