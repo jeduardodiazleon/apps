@@ -43,7 +43,9 @@
   }
 
   function pintarDestacada() {
-    const app = datos.apps.find((a) => a.destacada) || datos.apps[datos.apps.length - 1];
+    // Solo se destaca la app marcada con "destacada": true. Si ninguna lo está, no se muestra ninguna.
+    const app = datos.apps.find((a) => a.destacada === true);
+    document.querySelector(".hero").classList.toggle("sin-destacada", !app);
     if (!app) return;
     const el = $("#destacada");
     el.innerHTML = `
