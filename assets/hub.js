@@ -130,6 +130,10 @@
     if (texto && window.scrollY < 200) $("#apps").scrollIntoView({ behavior: "smooth" });
   });
   $("#anio").textContent = new Date().getFullYear();
+  const apoyo = $("#apoyo");
+  $("#abrir-apoyo").addEventListener("click", () => apoyo.showModal());
+  apoyo.querySelector(".cerrar").addEventListener("click", () => apoyo.close());
+  apoyo.addEventListener("click", (e) => { if (e.target === apoyo) apoyo.close(); });
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-video]");
     if (b) abrirVideo(b.dataset.video, b.dataset.titulo);
