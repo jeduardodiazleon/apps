@@ -21,7 +21,12 @@
       <span class="monograma" aria-hidden="true">JD</span>
       <span>J. Eduardo Díaz León</span>
     </a>
-    <a class="nav-gh" href="https://github.com/jeduardodiazleon" target="_blank" rel="noopener">GitHub</a>
+    <div class="nav-acciones">
+      <button type="button" class="nav-apoyo" id="abrir-apoyo" aria-haspopup="dialog">
+        <span class="corazon" aria-hidden="true">♥</span>Apoyar
+      </button>
+      <a class="nav-gh" href="https://github.com/jeduardodiazleon" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </header>
 
   <main>
@@ -58,6 +63,33 @@
       <button type="button" class="cerrar" aria-label="Cerrar video">×</button>
     </div>
     <div class="marco"><iframe src="about:blank" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  </dialog>
+
+  <!-- Datos de pago: solo el dueño del repositorio puede modificarlos (ver README, sección "Apoyo") -->
+  <dialog id="apoyo" class="apoyo" aria-labelledby="apoyo-titulo">
+    <div class="apoyo-cabecera">
+      <h2 id="apoyo-titulo">Apoya mis apps</h2>
+      <button type="button" class="cerrar" aria-label="Cerrar">×</button>
+    </div>
+    <p class="apoyo-texto">Si alguna app te resulta útil, puedes apoyar su desarrollo con el medio que prefieras.</p>
+    <div class="apoyo-enlaces">
+      <a class="pago paypal" href="https://paypal.me/jeduardodiazleon" target="_blank" rel="noopener">
+        <span class="pago-nombre">PayPal</span><span class="pago-url">paypal.me/jeduardodiazleon</span>
+      </a>
+      <a class="pago revolut" href="https://revolut.me/joseeduardodiazleon" target="_blank" rel="noopener">
+        <span class="pago-nombre">Revolut</span><span class="pago-url">revolut.me/joseeduardodiazleon</span>
+      </a>
+    </div>
+    <div class="apoyo-qr">
+      <figure>
+        <img src="assets/apoyo/qr-yape.jpg" alt="Código QR para pagar con Yape" width="776" height="810" loading="lazy">
+        <figcaption>Yape (Perú)</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/apoyo/qr-revolut.jpg" alt="Código QR de Revolut" width="402" height="393" loading="lazy">
+        <figcaption>Revolut</figcaption>
+      </figure>
+    </div>
   </dialog>
 
   <noscript><p class="vacio">Activa JavaScript para ver las apps.</p></noscript>
