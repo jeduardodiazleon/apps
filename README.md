@@ -12,6 +12,7 @@ apps/
 ├── apps.json               ← registro de apps (lo único que editas para añadir una)
 ├── assets/                 ← estilos, script y tipografías de la portada
 ├── normabot-sbs/           ← app web: NormaBot SBS
+├── tipo-cambio/            ← app web: tipo de cambio (scraping cada hora)
 ├── apks/                   ← instaladores de las apps Android
 ├── .github/workflows/      ← acciones (p. ej. actualizar la normativa de NormaBot)
 └── .nojekyll
@@ -60,3 +61,4 @@ Las categorías aparecen en los filtros cuando tienen al menos una app.
 | 1 | NormaBot SBS: consultas de normativa SBS con cita de la resolución | [`normabot-sbs/`](normabot-sbs/) |
 | 2 | RutaSimulada (Android) | [`apks/RutaSimulada.apk`](apks/) |
 | 3 | StreamTalogo (Android) | [`apks/StreamTalogo.apk`](apks/) |
+| 4 | Tipo de cambio hoy: casas de cambio online, actualizado cada hora (referencial) | [`tipo-cambio/`](tipo-cambio/) |

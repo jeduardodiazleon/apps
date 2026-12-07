@@ -72,6 +72,22 @@
       "destacada": false,
       "video": "https://www.youtube.com/watch?v=_hbLt-EDv88&list=PLdo8GFFnfReU&index=3",
       "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/StreamTalogo.apk"
+    },
+    {
+      "orden": 4,
+      "nombre": "Tipo de cambio hoy",
+      "resumen": "Compara el dólar en casas de cambio online de Perú, actualizado cada hora, con gráfico y alertas de cuándo conviene comprar o vender. Información referencial.",
+      "categoria": "finanzas",
+      "etiquetas": [
+        "Tipo de cambio",
+        "Dólar",
+        "Scraping",
+        "Perú"
+      ],
+      "estado": "beta",
+      "destacada": false,
+      "ruta": "tipo-cambio/",
+      "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/tipo-cambio"
     }
   ]
 }
