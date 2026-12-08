@@ -1,0 +1,51 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS: Open Finance podría impulsar competencia y beneficiar a microfinancieras en el sistema financiero",
+   "resumen": "Durante el marco del 1er Impact Night 2026: Open Banking en Perú, organizado por CENTRUM PUCP, Claudia Cánepa Silva, jefa del Departamento de Finanzas Abiertas de la Superintendencia de Banca, Seguros y AFP (SBS) señaló que la implementación del modelo de Open Finance en el Perú cuyos primeros intercambios de información están previstos para 2028 podría favorecer especialmente a las microfinancieras al ampliar su acceso a datos financieros de usuarios, lo que permitiría mejorar sus modelos de evaluación crediticia, identificar segmentos desatendidos y fortalecer la colocación de créditos; el esquema comenzará de forma obligatoria con los principales bancos y permitirá la adhesión voluntaria de otras entidades, en un marco orientado a incrementar la competencia, empoderar al usuario y promover la inclusión financiera, aunque con retos relevantes en regulación, seguridad y educación financiera.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "microfinanzas"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "open finance",
+    "open banking",
+    "microfinancieras"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-open-finance-podria-favorecer-mas-a-microfinancieras-que-a-grandes-bancos/",
+   "publicado": "2026-04-30T12:00:00-05:00",
+   "id": "2026-04-30-01"
+  },
+  {
+   "titulo": "Fintech de pagos deberán aliarse con bancos o cumplir requisitos del BCR para operar en el sistema",
+   "resumen": "Las fintech de pagos en el Perú deberán adecuarse al nuevo reglamento del Sistema Nacional de Pagos del Banco Central de Reserva del Perú (BCRP), que exige requisitos como capital mínimo o la necesidad de asociarse con bancos u otras entidades financieras para continuar operando, en un marco que incorpora a las Entidades de Servicios de Pago (ESP) bajo supervisión y busca fortalecer la seguridad, eficiencia y transparencia del sistema, lo que implicará que muchas fintech ajusten su modelo de negocio, se capitalicen o establezcan alianzas estratégicas para mantenerse en el mercado.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion",
+    "inclusion"
+   ],
+   "entidad": "Fintech",
+   "importancia": 3,
+   "etiquetas": [
+    "fintech",
+    "BCRP",
+    "regulación",
+    "sistema de pagos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-30T12:00:00-05:00",
+   "id": "2026-04-30-02"
+  }
+ ],
+ "fecha": "2026-04-30",
+ "generado": ""
+}

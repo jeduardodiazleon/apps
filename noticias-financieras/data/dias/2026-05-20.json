@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Alfin Banco multiplicó sus utilidades apoyado en menor provisión y mayor liquidez",
+   "resumen": "Alfin Banco registró una utilidad neta de S/ 10,1 millones al cierre de abril de 2026, cifra superior en 344,2% respecto al mismo periodo del año anterior, impulsada por el crecimiento de ingresos financieros, menores costos de fondeo y una importante reducción en provisiones crediticias. Los ingresos por intereses crecieron 18,4%, favorecidos por el mayor dinamismo de las colocaciones y la expansión de la cartera vigente, mientras que los gastos financieros disminuyeron 5,6% gracias a una recomposición del fondeo hacia productos de ahorro y depósitos de menor costo. Como resultado, el margen financiero bruto aumentó 26,1%. Asimismo, el gasto en provisiones para créditos directos cayó 28,5%, reflejando una mejora en la calidad de cartera y menor presión por riesgo crediticio. En el plano crediticio, la cartera vigente superó los S/ 1 012 millones, mientras que la cartera vencida retrocedió 22%; no obstante, la cartera en cobranza judicial mostró un fuerte incremento, asociado a mayores acciones legales de recuperación. A pesar de ello, el banco fortaleció su cobertura de cartera problemática hasta 197,3%, respaldada por un mayor stock de provisiones. Por otro lado, destacó el fuerte incremento de la liquidez, especialmente por el crecimiento de fondos disponibles en el BCRP, lo que elevó significativamente la capacidad defensiva de la entidad frente a escenarios de volatilidad",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "fondeo"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Alfin Banco",
+    "provisiones",
+    "liquidez",
+    "BCRP"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/menores-provisiones-y-crecimiento-crediticio-impulsan-resultados-de-alfin-banco/",
+   "publicado": "2026-05-20T12:00:00-05:00",
+   "id": "2026-05-20-01"
+  },
+  {
+   "titulo": "Yape acelera su transformación hacia un modelo de neobanco digital",
+   "resumen": "Yape continúa profundizando su evolución desde billetera digital hacia un ecosistema financiero más amplio, apoyado en su crecimiento de usuarios, interoperabilidad y expansión regional. La plataforma alcanzó 16.4 millones de usuarios activos que realizan en promedio 67 transacciones mensuales, consolidando un uso cada vez más recurrente más allá de las transferencias entre personas. Credicorp busca fortalecer su unidad de neobanco integrando bajo una misma estructura a Yape e iO en Perú, Tempo en Chile y Yape en Bolivia, con una estrategia enfocada en profundizar la relación con el cliente mediante servicios digitales, productos financieros y monetización vía ecosistemas de pagos. Asimismo, ejecutivos del grupo destacan que el nuevo sistema de pagos instantáneos del BCR (inspirado en modelos como UPI de India), ampliará el mercado al impulsar una mayor interoperabilidad y reemplazo gradual del efectivo. En paralelo, Yape continúa desarrollando su estrategia en Bolivia, donde el crecimiento viene siendo impulsado principalmente por pagos entre comercios y usuarios. La visión de Credicorp apunta a que Yape evolucione hacia una “superapp” financiera, incorporando productos de crédito, servicios financieros y nuevas funcionalidades digitales sobre la base de su masiva red transaccional.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Yape",
+    "neobanco",
+    "interoperabilidad",
+    "Credicorp"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-20T12:00:00-05:00",
+   "id": "2026-05-20-02"
+  },
+  {
+   "titulo": "SBS endurece supervisión y concentra sanciones en riesgos, ciberseguridad y conducta de mercado",
+   "resumen": "La SBS aplicó durante 2026 multas por un total de 222,5 UIT a bancos y entidades financieras por infracciones graves relacionadas principalmente con seguridad de la información, gestión de riesgos, conducta de mercado y control interno. La sanción más elevada fue impuesta a Interbank (50 UIT) debido a un incidente de seguridad informática asociado a deficiencias en controles de ciberseguridad, reforzando el foco regulatorio sobre riesgos tecnológicos en un contexto de creciente digitalización bancaria. Asimismo, Scotiabank fue multado por incumplimientos en condiciones contractuales con clientes, mientras que Infinance XP recibió sanciones vinculadas a prácticas de negocio y conducta de mercado. En paralelo, BBVA y CRAC Incasur fueron observadas por incumplir límites relacionados con riesgo de mercado, y Alfin Banco fue sancionado por deficiencias en la evaluación de riesgos antes de implementar nuevos productos o cambios operativos relevantes. También se registraron observaciones vinculadas a control documentario y contable, incluyendo sanciones al BCP por incumplimientos en conservación de documentos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "multas",
+    "ciberseguridad",
+    "gestión de riesgos"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/actualidad/sbs-impone-mas-de-222-uit-en-multas-a-bancos-y-entidades-financieras-en-lo-que-va-del-2026/",
+   "publicado": "2026-05-20T12:00:00-05:00",
+   "id": "2026-05-20-03"
+  }
+ ],
+ "fecha": "2026-05-20",
+ "generado": ""
+}

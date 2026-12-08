@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Pago de sueldos vía billeteras digitales podría ampliar inclusión financiera",
+   "resumen": "La reciente regulación que permitirá el abono de salarios a través de billeteras digitales podría incorporar a más de dos millones de personas al ecosistema financiero formal, especialmente usuarios no bancarizados y jóvenes con alta adopción de pagos digitales. La medida habilitaría que trabajadores reciban remuneraciones directamente en billeteras supervisadas por la SBS y reguladas bajo el marco del BCR, ampliando el acceso a productos financieros como cuentas de ahorro, créditos y servicios de pago interoperables. Empresas del sector consideran que esta iniciativa impulsará la digitalización de pagos laborales y fortalecerá la inclusión financiera, aunque su adopción dependerá de la regulación final y de la confianza de empleadores y trabajadores. Asimismo, las fintech y billeteras digitales vienen enfocándose en nichos específicos, como jóvenes, freelancers, receptores de remesas y usuarios con menor acceso a la banca tradicional. En esa línea, empresas como Prex, Ligo y Máximo destacan que la interoperabilidad y las alianzas con entidades supervisadas serán claves para competir en el mercado de pagos digitales.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "billeteras digitales",
+    "inclusión financiera",
+    "interoperabilidad",
+    "pagos digitales"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-18T12:00:00-05:00",
+   "id": "2026-05-18-01"
+  },
+  {
+   "titulo": "Banca impulsa créditos preaprobados apoyada en analítica y canales digitales",
+   "resumen": "Las entidades financieras vienen fortaleciendo su estrategia de créditos preaprobados y personalizados para clientes con buen comportamiento financiero, en un contexto de crecimiento económico acompañado de mayor incertidumbre política. Bancos y microfinancieras están utilizando herramientas analíticas y procesamiento de información en tiempo real para ampliar y segmentar mejor sus ofertas crediticias, priorizando perfiles con capacidad de pago consistente y menor riesgo. En esa línea, el BCP destacó que sus modelos permiten construir ofertas más precisas y alineadas al perfil del cliente, mientras que Mibanco señaló que la mejora de sus modelos de riesgo ha ampliado el universo de clientes elegibles para financiamiento. Asimismo, Caja Arequipa indicó que también viene desarrollando productos preaprobados dentro de su estrategia comercial. El dinamismo de este segmento se refleja en el crecimiento de la cartera preaprobada del BCP (+13% en 2025) y en el aumento de casi 18% de los desembolsos de Mibanco entre enero y abril de 2026, impulsados por nuevas ofertas personalizadas. Además, la digitalización viene facilitando la colocación de estos créditos mediante banca móvil, páginas web y pruebas iniciales vía WhatsApp.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "créditos preaprobados",
+    "banca digital",
+    "analítica de datos",
+    "riesgo crediticio"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/banca/banca-apuesta-por-impulsar-los-creditos-preaprobados-para-sus-mejores-clientes",
+   "publicado": "2026-05-18T12:00:00-05:00",
+   "id": "2026-05-18-02"
+  },
+  {
+   "titulo": "Caja Arequipa elevó sus utilidades impulsada por menor provisión y mejora de cartera",
+   "resumen": "Caja Arequipa registró una utilidad neta de S/ 92,7 millones al cierre de abril de 2026, cifra superior en 137,4% respecto al mismo periodo del año anterior, impulsada por el crecimiento del margen financiero, menores provisiones y una mejora en la calidad de cartera. Los ingresos por intereses aumentaron 8,9%, mientras que los gastos financieros crecieron a un menor ritmo, permitiendo que el margen financiero bruto se expanda cerca de 10%. Asimismo, las provisiones para créditos directos se redujeron 8,6%, reflejando un entorno de mora más controlado y una mejora en el perfil de riesgo del portafolio. En paralelo, los ingresos por servicios financieros crecieron 72%, fortaleciendo la contribución de ingresos no financieros a la rentabilidad de la entidad. Por el lado crediticio, la cartera bruta total superó los S/ 10 700 millones, impulsada principalmente por el crecimiento de créditos vigentes (+10,6%), mientras que los créditos refinanciados y vencidos mostraron reducciones. Si bien la cartera judicial aumentó, la entidad mantiene una sólida cobertura de cartera atrasada de 142,8%, respaldada por provisiones superiores al saldo de cartera deteriorada.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "calidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Arequipa",
+    "microfinanzas",
+    "utilidades",
+    "provisiones"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-arequipa-elevo-en-137-sus-utilidades-y-supero-los-s-92-millones-a-abril-de-2026/",
+   "publicado": "2026-05-18T12:00:00-05:00",
+   "id": "2026-05-18-03"
+  }
+ ],
+ "fecha": "2026-05-18",
+ "generado": ""
+}

@@ -1,0 +1,70 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Persisten barreras de acceso al crédito en Lima y la costa norte pese a mayor inclusión financiera",
+   "resumen": "Un estudio presentado por Credicorp e Ipsos reveló que más de la mitad de la población peruana (53% al 2025) aún percibe barreras para acceder a productos financieros, especialmente créditos y ahorro, siendo Lima Metropolitana, la costa norte y la selva las zonas con mayores dificultades. Lambayeque registró el mayor nivel de percepción de barreras (70%), mientras que especialistas atribuyen este fenómeno principalmente a los altos costos financieros, requisitos de garantías, exigencias de historial y elevada informalidad laboral, incluso en regiones con amplia presencia bancaria. Asimismo, se destacó que los nuevos usuarios del sistema financiero enfrentan mayores restricciones por requerimientos de antigüedad y documentación, lo que incentiva el uso de mecanismos alternativos e informales de financiamiento. Aunque el reporte muestra una reducción cercana a 20 puntos porcentuales en la percepción de barreras entre 2021 y 2025, persisten desafíos estructurales vinculados a costos, informalidad y educación financiera.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "inclusión financiera",
+    "crédito",
+    "barreras de acceso",
+    "informalidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-06T12:00:00-05:00",
+   "id": "2026-05-06-01"
+  },
+  {
+   "titulo": "Se modera crecimiento de utilidades bancarias por menor dinamismo crediticio y entorno de incertidumbre",
+   "resumen": "Al cierre del primer trimestre de 2026, la utilidad neta del sistema bancario peruano alcanzó S/ 4 193 millones, con un crecimiento anual de 23,5%, menor al observado en trimestres previos, reflejando una moderación en el ritmo de expansión de las ganancias bancarias. Según la SBS y especialistas citados por Gestión, el menor dinamismo responde a un entorno marcado por tensiones geopolíticas, presiones inflacionarias, incertidumbre política y desaceleración de la demanda de crédito, aunque la rentabilidad bancaria continuó favorecida por menores costos de fondeo, reducción de provisiones, digitalización y control del riesgo crediticio, con una mejora del ROE del sistema a 19,6% y una caída de la morosidad de 3,7% a 3% interanual. Asimismo, analistas prevén una banca más cauta en los próximos trimestres, con menor expansión del crédito ante el contexto político y económico.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "banca",
+    "utilidades bancarias",
+    "ROE",
+    "morosidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/se-enfrian-utilidades-de-bancos-quienes-son-los-duenos-de-los-5-que-mas-ganan-noticia/",
+   "publicado": "2026-05-06T12:00:00-05:00",
+   "id": "2026-05-06-02"
+  },
+  {
+   "titulo": "Caja Cusco incorpora a BID Invest como accionista minoritario para fortalecer su capitalización",
+   "resumen": "La junta de accionistas de Caja Cusco aprobó la incorporación de BID Invest como socio estratégico minoritario mediante la suscripción de hasta el 7,5% del capital social, a través de un aumento de capital de hasta S/ 65 millones. La operación busca fortalecer el patrimonio de la entidad, ampliar su capacidad de financiamiento y generar un mayor colchón frente a eventuales shocks económicos, en un contexto donde diversas microfinancieras vienen evaluando el ingreso de nuevos inversionistas para reforzar solvencia y sostenibilidad. Asimismo, especialistas destacaron que la participación de BID Invest podría aportar mejoras en gobierno corporativo, conocimiento especializado y desarrollo de productos más competitivos, reforzando la posición de Caja Cusco dentro del sistema microfinanciero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Cusco",
+    "BID Invest",
+    "aumento de capital",
+    "microfinanzas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-06T12:00:00-05:00",
+   "id": "2026-05-06-03"
+  }
+ ],
+ "fecha": "2026-05-06",
+ "generado": ""
+}

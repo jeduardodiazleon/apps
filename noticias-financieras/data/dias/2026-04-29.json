@@ -1,0 +1,93 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS propone nuevo enfoque de riesgo crediticio centrado en capacidad de pago",
+   "resumen": "La SBS puso en consulta pública un nuevo Reglamento para la Evaluación y Clasificación del Deudor y Exigencia de Provisiones que reemplazará la norma vigente desde 2008, proponiendo como eje principal la capacidad de pago basada en flujos de caja en lugar de garantías, redefiniendo la cartera en ocho tipos de crédito con segmentación más precisa según ingresos, ventas y endeudamiento, fortaleciendo la clasificación de deudores con criterios más rigurosos y prospectivos, introduciendo un esquema de provisiones más sensible al riesgo incluyendo subcategorías en créditos con problemas potenciales y permitiendo el uso de información transaccional y modelos estadísticos para mejorar la evaluación e inclusión financiera, con un proceso de implementación gradual previsto hasta el 2030.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "riesgo crediticio",
+    "provisiones",
+    "capacidad de pago"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-propone-la-capacidad-de-pago-como-eje-central-para-medir-el-riesgo-de-los-deudores/",
+   "publicado": "2026-04-29T12:00:00-05:00",
+   "id": "2026-04-29-01"
+  },
+  {
+   "titulo": "Caja Arequipa es reconocida como líder en experiencia del cliente en microfinanzas",
+   "resumen": "Caja Arequipa fue reconocida como la mejor entidad de microfinanzas del Perú en los Premios BCX 2025 organizados por IZO, destacando su modelo centrado en el cliente, innovación y cercanía con emprendedores, tras consolidar relaciones con más de 651 000 clientes de crédito y 1,7 millones de ahorristas, en base a una evaluación que considera producto, interacción y marca, lo que refuerza su estrategia de fortalecer la confianza y la calidad del servicio como eje para el crecimiento sostenible en el sector microfinanciero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Arequipa",
+    "experiencia del cliente",
+    "microfinanzas",
+    "innovación"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-arequipa-se-posiciona-como-la-mejor-en-experiencia-del-cliente-en-microfinanzas/",
+   "publicado": "2026-04-29T12:00:00-05:00",
+   "id": "2026-04-29-02"
+  },
+  {
+   "titulo": "SBS propone cambios en el cálculo de capital por riesgo de crédito alineados a Basilea III",
+   "resumen": "La SBS puso en consulta pública un proyecto para modificar el Reglamento de Requerimiento de Patrimonio Efectivo por Riesgo de Crédito, con el objetivo de alinear la regulación local a los estándares de Basilea III, introduciendo una medición más precisa y sensible al riesgo mediante ajustes en los activos ponderados, inclusión de exposiciones como intereses devengados y operaciones contingentes, recargos por riesgo cambiario en créditos en moneda extranjera, segmentación más detallada por tipo de crédito y fortalecimiento del uso de calificaciones externas, además de establecer una implementación gradual entre 2027 y 2030 para facilitar la adaptación del sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion",
+    "solvencia"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Basilea III",
+    "riesgo de crédito",
+    "capital regulatorio"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-pone-en-consulta-cambios-para-el-calculo-de-capital-por-riesgo-de-credito/",
+   "publicado": "2026-04-29T12:00:00-05:00",
+   "id": "2026-04-29-03"
+  },
+  {
+   "titulo": "Propuesta tributaria podría reducir incentivos para pagos con billeteras digitales",
+   "resumen": "Una propuesta de la Sunat busca que las constancias de pago generadas por billeteras digitales sean reconocidas como comprobantes electrónicos, lo que implicaría que estas plataformas asuman funciones de registro y reporte tributario, incorporando mayor control fiscal sobre transacciones realizadas vía QR o número celular; sin embargo, especialistas advierten que esta medida podría reducir los incentivos de los comercios para aceptar pagos digitales, al aumentar la carga tributaria y los costos operativos, lo que incluso podría incentivar el retorno al uso de efectivo y generar efectos adversos sobre la formalización y la inclusión financiera.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Sunat",
+    "billeteras digitales",
+    "pagos electrónicos",
+    "formalización"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-29T12:00:00-05:00",
+   "id": "2026-04-29-04"
+  }
+ ],
+ "fecha": "2026-04-29",
+ "generado": ""
+}

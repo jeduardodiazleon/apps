@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Cofide lanza financiamiento subordinado por S/ 450 millones para fortalecer a las cajas municipales",
+   "resumen": "Cofide anunció el lanzamiento de un nuevo programa de financiamiento subordinado por S/ 450 millones dirigido a las cajas municipales, con el objetivo de fortalecer su capital, mejorar su capacidad de absorción de riesgos y potenciar la expansión del crédito hacia las MYPE. Este instrumento permitirá reforzar los balances de las entidades y apalancar el crecimiento de sus colocaciones, en un contexto donde el sistema microfinanciero enfrenta mayores exigencias en eficiencia, digitalización y competencia. La iniciativa se complementa con otros mecanismos como garantías de cartera y asistencia técnica, orientados a mejorar la gestión, promover la formalización productiva y avanzar hacia una inclusión financiera más profunda. En conjunto, la medida busca consolidar la sostenibilidad del sector y ampliar su impacto en el desarrollo económico regional.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Cofide",
+    "cajas municipales",
+    "capital",
+    "financiamiento subordinado"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/cofide-lanza-nuevo-financiamiento-subordinado-para-potenciar-crecimiento-de-las-cajas-municipales/",
+   "publicado": "2026-04-23T12:00:00-05:00",
+   "id": "2026-04-23-01"
+  },
+  {
+   "titulo": "BCR eleva tope de tasas de interés y amplía acceso al crédito en soles y dólares",
+   "resumen": "El BCRP actualizó los límites máximos de tasas de interés para créditos de consumo y mype, estableciendo topes de hasta 114.13% en soles y 99.84% en dólares, en un ajuste que busca ampliar el acceso al financiamiento formal para segmentos de mayor riesgo crediticio. La medida permitirá a las entidades financieras otorgar préstamos a personas y microempresas que actualmente no califican bajo las restricciones previas, en un contexto de recuperación del crédito de consumo. No obstante, el nuevo esquema también implica que, si el riesgo del cliente supera el límite permitido, las entidades no podrán otorgar financiamiento, lo que podría generar exclusión en algunos segmentos. Asimismo, el incremento de tasas refleja un entorno de mayor costo del crédito y plantea riesgos asociados a la dolarización y posible aumento de la morosidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "credito"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "tasas de interés",
+    "BCRP",
+    "crédito",
+    "mype"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bcrp-pone-tope-bancos-podran-cobrar-tasas-de-100-en-creditos-en-soles-y-dolares-a-quienes-noticia/",
+   "publicado": "2026-04-23T12:00:00-05:00",
+   "id": "2026-04-23-02"
+  },
+  {
+   "titulo": "Entidades financieras anticipan mayor competencia por ingreso de fintech como Revolut",
+   "resumen": "Las entidades financieras en el Perú vienen mostrando preocupación ante la creciente competencia de fintech y neobancos como Revolut, cuyo modelo 100% digital podría transformar la dinámica del sistema financiero. Este escenario se intensifica en un contexto donde el BCRP y la SBS avanzan en la implementación de finanzas abiertas, lo que facilitará el acceso de nuevos actores y aumentará la competencia en servicios financieros. Frente a ello, bancos y microfinancieras evalúan ajustar sus modelos de negocio, combinando digitalización, uso de inteligencia artificial y cercanía con el cliente como elementos diferenciadores. En particular, se destaca que el sector microfinanciero enfrenta el reto de integrar innovación tecnológica sin perder su enfoque tradicional de acompañamiento, clave para atender a segmentos como los microempresarios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "fintech",
+    "Revolut",
+    "competencia",
+    "banca digital"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-tiemblan-ante-ingreso-de-revolut-y-otras-entidades-digitales-que-otro-titan-los-amenaza-noticia/",
+   "publicado": "2026-04-23T12:00:00-05:00",
+   "id": "2026-04-23-03"
+  }
+ ],
+ "fecha": "2026-04-23",
+ "generado": ""
+}

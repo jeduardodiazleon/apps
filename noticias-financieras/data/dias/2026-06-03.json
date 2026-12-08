@@ -1,0 +1,93 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Intercorp fortalece estrategia digital con Sip para competir en el mercado de superapps financieras",
+   "resumen": "Intercorp lanzó Sip, una nueva aplicación que integra la base de clientes de la ex Financiera Oh! con la plataforma de fidelización Agora, como parte de una estrategia orientada a fortalecer su presencia en pagos digitales y servicios financieros. La iniciativa busca desarrollar un ecosistema propio que le permita competir directamente con plataformas como Yape y reducir su dependencia de soluciones compartidas como Plin. La aplicación inicia operaciones con una base cercana a tres millones de usuarios provenientes de la ex Financiera Oh! y de Agora, aprovechando además las sinergias del grupo a través de negocios vinculados a banca, seguros, inversiones y comercio minorista. La estrategia contempla utilizar información transaccional generada en distintas unidades de negocio para ofrecer productos y servicios más personalizados, con potencial de evolucionar hacia una superapp financiera que integre pagos, financiamiento, beneficios y otros servicios digitales dentro de una misma plataforma.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "Sip",
+    "Intercorp",
+    "superapp",
+    "pagos digitales"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/banca/sip-la-estrategia-detras-de-la-nueva-billetera-del-grupo-intercorp",
+   "publicado": "2026-06-03T12:00:00-05:00",
+   "id": "2026-06-03-01"
+  },
+  {
+   "titulo": "Reducción de tasas del BCRP beneficia principalmente a empresas, mientras crédito minorista sigue encarecido",
+   "resumen": "La reducción gradual de la tasa de referencia del BCRP hasta 4,25% viene trasladándose de manera desigual dentro del sistema financiero. Mientras las empresas muestran una disminución en sus costos de financiamiento, los créditos dirigidos a hogares y microempresas continúan registrando tasas elevadas e incluso crecientes. Durante los últimos doce meses, las tasas para créditos corporativos, grandes empresas y medianas empresas disminuyeron, destacando este último segmento con una reducción de 1,06 puntos porcentuales. En contraste, las tasas para microempresas alcanzaron 55,62% y las de consumo 57,39%, ambas por encima de los niveles observados un año atrás. Asimismo, la tasa activa promedio del sistema financiero aumentó de 14,96% a 16,50%, mientras que el costo de los nuevos créditos también se incrementó, reflejando que las entidades financieras mantienen criterios más conservadores en segmentos con mayores niveles de riesgo crediticio. Por su parte, el crédito hipotecario continuó mostrando estabilidad relativa, manteniéndose como uno de los segmentos menos afectados por estas presiones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "tasas de interés",
+    "BCRP",
+    "crédito empresarial",
+    "crédito de consumo"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/bajan-las-tasas-para-empresas-pero-creditos-de-consumo-y-microempresas-siguen-encareciendose/",
+   "publicado": "2026-06-03T12:00:00-05:00",
+   "id": "2026-06-03-02"
+  },
+  {
+   "titulo": "Mayor morosidad impulsa cambios en estrategias digitales de bancos, fintech y plataformas de servicios",
+   "resumen": "El incremento de la morosidad y el mayor costo del financiamiento vienen modificando el comportamiento de los usuarios dentro de los ecosistemas digitales, obligando a bancos, fintech y otras plataformas a reforzar estrategias orientadas a retención, experiencia de usuario y generación de confianza. En un contexto de menor disponibilidad de ingresos y mayor cautela financiera, los consumidores muestran una mayor sensibilidad al gasto, comparan con más frecuencia alternativas disponibles y exigen procesos más simples, transparentes y predecibles. Esta dinámica está llevando a que la competencia entre actores digitales trascienda la oferta de crédito o medios de pago, incorporando factores como facilidad de uso, claridad operativa, recurrencia y percepción de valor. Asimismo, el artículo destaca que la presión financiera sobre los hogares no solo afecta la demanda de productos crediticios, sino también la utilización de servicios digitales en general, reforzando la importancia de fortalecer la experiencia del cliente como elemento diferenciador dentro de mercados cada vez más competitivos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "morosidad",
+    "fintech",
+    "banca digital",
+    "experiencia de usuario"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/la-mora-en-alza-redefine-como-compiten-bancos-fintech-y-otras-plataformas-por-la-billetera-digital/",
+   "publicado": "2026-06-03T12:00:00-05:00",
+   "id": "2026-06-03-03"
+  },
+  {
+   "titulo": "Sistema financiero reportó 352 iniciativas de innovación y transformación digital durante 2025",
+   "resumen": "Las entidades supervisadas por la SBS reportaron 352 nuevos productos, proyectos e innovaciones relevantes durante 2025, consolidando la transformación digital como uno de los principales motores de modernización del sistema financiero peruano. Más de un tercio de las iniciativas estuvo vinculado a procesos de digitalización, desarrollo de nuevos productos tecnológicos y fortalecimiento de capacidades digitales. Entre las principales tecnologías implementadas destacaron los servicios remotos, aplicaciones de mensajería, interfaces de programación (APIs), autenticación biométrica, migración a la nube, inteligencia artificial e interoperabilidad. Según la SBS, la evolución observada refleja una transición desde proyectos de digitalización básica hacia iniciativas de mayor complejidad tecnológica, orientadas a mejorar la eficiencia operativa, fortalecer la seguridad, ampliar la inclusión financiera y optimizar la experiencia del cliente. Asimismo, el regulador destacó que este proceso se desarrolla dentro de un marco que busca equilibrar innovación, estabilidad financiera y protección de los usuarios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "transformación digital",
+    "innovación financiera",
+    "SBS",
+    "inteligencia artificial"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/sistema-financiero-presento-352-innovaciones-y-cambios-relevantes-durante-2025/",
+   "publicado": "2026-06-03T12:00:00-05:00",
+   "id": "2026-06-03-04"
+  }
+ ],
+ "fecha": "2026-06-03",
+ "generado": ""
+}

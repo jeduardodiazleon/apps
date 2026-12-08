@@ -1,0 +1,93 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Banca múltiple incrementó sus utilidades en 24,2% hasta abril de 2026",
+   "resumen": "La banca múltiple peruana registró utilidades netas por S/ 5 562 millones entre enero y abril de 2026, lo que representó un crecimiento interanual de 24,2% respecto al mismo período del año anterior. El principal factor detrás de este resultado fue la reducción de 25,8% en las provisiones para créditos directos, reflejando una mejora gradual en la calidad de cartera y una menor necesidad de cubrir riesgos crediticios. Asimismo, los ingresos financieros crecieron 8,4%, impulsados por la expansión de la cartera de créditos y mayores ganancias por operaciones cambiarias y derivados, mientras que los ingresos por servicios financieros aumentaron 10,7%. En contraste, los gastos administrativos continuaron creciendo por inversiones tecnológicas, ciberseguridad y expansión operativa. El desempeño estuvo liderado por los principales bancos del sistema, aunque también destacaron entidades orientadas a microfinanzas y consumo, beneficiadas por la normalización de la morosidad y menores costos de fondeo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "utilidades bancarias",
+    "provisiones",
+    "calidad de cartera",
+    "margen financiero"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://masfinanzas.com.pe/banca/banca-multiple-elevo-sus-utilidades-242-y-supero-los-s-5500-millones-hasta-abril/",
+   "publicado": "2026-06-01T12:00:00-05:00",
+   "id": "2026-06-01-01"
+  },
+  {
+   "titulo": "Cajas municipales registran avances en gobierno corporativo con apoyo de socios estratégicos",
+   "resumen": "Las cajas municipales vienen fortaleciendo gradualmente sus prácticas de gobierno corporativo, impulsadas por mayores exigencias regulatorias y la incorporación de inversionistas estratégicos en su estructura accionaria. Aunque estas entidades mantienen una estructura de gobierno que incluye participación de autoridades municipales, lo que históricamente ha generado riesgos de interferencia política, especialistas destacan una mayor profesionalización e independencia técnica de los directorios en los últimos años. En este contexto, el ingreso de organismos multilaterales como accionistas minoritarios viene contribuyendo a reforzar mecanismos de supervisión, auditoría y adopción de mejores prácticas de gestión. Asimismo, diversas cajas continúan evaluando la incorporación de nuevos socios estratégicos con el objetivo de fortalecer su patrimonio y mejorar sus estándares de gobernanza.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 4,
+   "etiquetas": [
+    "cajas municipales",
+    "gobierno corporativo",
+    "socios estratégicos",
+    "directorio"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/microfinanzas/cajas-municipales-las-razones-de-una-mejora-parcial-en-su-gobierno-corporativo",
+   "publicado": "2026-06-01T12:00:00-05:00",
+   "id": "2026-06-01-02"
+  },
+  {
+   "titulo": "Crédito al sector privado registra su mayor crecimiento en trece meses impulsado por empresas y consumo",
+   "resumen": "El crédito al sector privado mantuvo una trayectoria de aceleración en abril de 2026, alcanzando un crecimiento interanual de 8,7%, superior al 7,2% observado en marzo y constituyendo la tasa más alta de los últimos trece meses. Según el BCRP, el saldo total de créditos ascendió a S/ 447 660 millones, impulsado tanto por el financiamiento empresarial como por los préstamos a hogares. El crédito a empresas creció 9,0% interanual, destacando la expansión de los segmentos corporativo y gran empresa (8,4%), medianas empresas (8,9%) y, especialmente, pequeñas y microempresas (9,8%). Por su parte, el financiamiento a personas aumentó 8,2%, mientras que el crédito de consumo registró una expansión de 9,0%, su mejor desempeño en los últimos 29 meses, reflejando una recuperación sostenida del gasto de los hogares.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito al sector privado",
+    "crédito empresarial",
+    "mypes",
+    "crédito de consumo"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/credito-de-consumo-logra-un-desempeno-record-de-los-ultimos-29-meses/",
+   "publicado": "2026-06-01T12:00:00-05:00",
+   "id": "2026-06-01-03"
+  },
+  {
+   "titulo": "Inclusión financiera continúa avanzando: nueve millones de peruanos mantienen créditos en el sistema financiero",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP (SBS) reportó avances significativos en los indicadores de inclusión financiera al cierre de 2025, reflejados en una mayor cobertura de servicios financieros, crecimiento de la bancarización y expansión del crédito formal. El número de deudores en el sistema financiero aumentó de siete millones a nueve millones entre 2021 y 2025, elevando la proporción de adultos con algún crédito formal de 30% a 36%. Paralelamente, la infraestructura financiera alcanzó cerca de 375 000 puntos de atención, permitiendo que el 94,5% de los distritos y el 99% de la población cuenten con acceso al sistema financiero. Asimismo, la tenencia de cuentas financieras creció de 53% a 61% de la población adulta, porcentaje que se eleva a 67% al incorporar las billeteras digitales. La SBS destacó además una reducción de la morosidad, del ahorro informal y de los reclamos financieros, evidenciando mejoras en el uso responsable de los productos financieros y en la calidad de los servicios ofrecidos por las entidades supervisadas.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "inclusion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "inclusión financiera",
+    "bancarización",
+    "crédito formal",
+    "deudores"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/nueve-millones-de-peruanos-ya-tienen-deudas-en-el-sistema-financiero-dos-millones-mas-que-en-2021/",
+   "publicado": "2026-06-01T12:00:00-05:00",
+   "id": "2026-06-01-04"
+  }
+ ],
+ "fecha": "2026-06-01",
+ "generado": ""
+}

@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS activa desde mañana pago del seguro de depósitos para socios de la Coopac Rural Abancay en disolución",
+   "resumen": "La SBS activó el Fondo de Seguro de Depósito Cooperativo (FSDC) para los socios de la Cooperativa de Ahorro y Crédito Rural Abancay, declarada en disolución mediante Resolución SBS N.° 01525-2026 del 3 de junio, al no haber superado la causal de pérdida total de capital social y reserva cooperativa dentro del plazo legal establecido. A partir del 2 de julio, los socios podrán cobrar sus depósitos a través de las oficinas del Banco de la Nación a nivel nacional, con una cobertura máxima de S/ 5 000 por depositante conforme a la Ley N.° 26702 y normas complementarias. La SBS señaló que la activación del FSDC busca proteger los ahorros de los socios y contribuir al fortalecimiento de la confianza en el sistema cooperativo. Los beneficiarios pueden verificar su inclusión en el primer listado habilitado a través del portal de la SBS o contactar la línea gratuita 0800-10840.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Coopac Rural Abancay",
+    "FSDC",
+    "Fondo de Seguro de Depósito Cooperativo"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-activa-desde-manana-pago-del-seguro-de-depositos-para-socios-de-la-coopac-rural-abancay-en-disolucion/",
+   "publicado": "2026-07-02T12:00:00-05:00",
+   "id": "2026-07-02-01"
+  },
+  {
+   "titulo": "Crece consumo, pero personas cada vez financian menos las compras",
+   "resumen": "Matías Aranguren, gerente general de Banco Falabella Perú, señala que los clientes utilizan cada vez más la tarjeta de crédito como medio de pago transaccional para compras del día a día y de menor monto, en lugar de financiar adquisiciones en cuotas, tendencia que se acentúa desde mediados de 2025 cuando se retiraron las medidas de inyección de liquidez que impulsaban el financiamiento. El uso de tarjetas de débito creció 33% y las colocaciones de tarjetas de crédito suben, pero con menor financiamiento, lo que el banco interpreta como una señal de que gana la preferencia del cliente. El 60% de las compras con la tarjeta CMR ya se realizan fuera del Grupo Falabella, reflejando mayor penetración en el mercado general. Respecto a la competencia, el ejecutivo considera positiva la entrada de nuevos actores como Revolut y la conversión de Financiera Efectiva a banco, pues eleva el estándar del sector. El banco opera hoy con el 90% de atenciones digitales, aunque mantiene 53 sucursales más pequeñas y digitalizadas, bajo un modelo que define como \"banco digital con presencia física\".",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco Falabella",
+    "tarjeta de crédito",
+    "consumo",
+    "digitalización"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/tarjetas-de-credito-personas-elevan-compras-pero-se-financian-menos-que-ve-banco-falabella-noticia/",
+   "publicado": "2026-07-02T12:00:00-05:00",
+   "id": "2026-07-02-02"
+  },
+  {
+   "titulo": "TAPP se masificará en el segundo trimestre del 2027",
+   "resumen": "El Banco Central de Reserva del Perú (BCRP) avanza en el despliegue de TAPP (Transferencias Automáticas de Pagos Peruanos), su plataforma pública de pagos minoristas que permitirá transferir, pagar y cobrar de forma inmediata desde cualquier billetera o aplicativo de preferencia del usuario, debitando fondos de una cuenta en otra entidad financiera. El piloto iniciará en diciembre con 20 entidades participantes, con el objetivo de validar que las transacciones ocurran de principio a fin y que todo el ecosistema funcione correctamente antes de escalar; la masificación se proyecta para el segundo trimestre de 2027. En el modelo de iniciación de pagos, intervienen tres actores: el usuario, el iniciador de pagos que puede ser una fintech, bigtech o empresa de telecomunicaciones y la institución financiera donde se mantiene la cuenta, siendo clave que el iniciador no reciba ni custodie el dinero, sino que únicamente transmita la orden autorizada. Según los organizadores del II Foro Internacional Payments Innovation, TAPP constituye la infraestructura central sobre la que se construirá la interoperabilidad del sistema financiero peruano.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "TAPP",
+    "BCRP",
+    "pagos minoristas",
+    "interoperabilidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bcrp-pronto-revolucionara-pagos-en-peru-con-masivo-sistema-como-funcionara-tapp-noticia/",
+   "publicado": "2026-07-02T12:00:00-05:00",
+   "id": "2026-07-02-03"
+  }
+ ],
+ "fecha": "2026-07-02",
+ "generado": ""
+}

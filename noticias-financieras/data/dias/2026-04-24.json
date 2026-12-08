@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Personas ya invierten S/ 8 000 millones en fondos privados no regulados",
+   "resumen": "Las inversiones de personas en fondos privados no regulados en el Perú alcanzan aproximadamente S/ 8000 millones, superando incluso a algunos instrumentos supervisados por la SMV, en un contexto donde el crecimiento de estos activos alternativos como deuda privada y real estate ha sido impulsado por la caída de tasas de depósitos y su menor volatilidad percibida; el patrimonio total administrado en fondos de inversión públicos y privados llegó a S/ 14 000 millones al cierre de 2024, de los cuales el 57% corresponde a fondos privados fuera del ámbito regulatorio, con un ticket promedio por inversionista entre US$ 130 000 y US$ 140 000, mientras que estos instrumentos ofrecen rentabilidades de entre 7% y 10% anual y, en algunos casos, pagos periódicos mediante cupones, aunque presentan menor liquidez al requerir mantener la inversión hasta el vencimiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado",
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "fondos privados",
+    "activos alternativos",
+    "inversión",
+    "rentabilidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-24T12:00:00-05:00",
+   "id": "2026-04-24-01"
+  },
+  {
+   "titulo": "SBS: bancos más grandes no cobran las tasas más altas en créditos",
+   "resumen": "La SBS señaló que no es correcto que los bancos más grandes cobren las tasas más altas en créditos, indicando que dicha percepción puede surgir por la publicación de tasas promedio que no reflejan adecuadamente la dispersión de información, y precisó que las tasas más elevadas no se encuentran en los bancos de mayor tamaño; en créditos de consumo en soles, las tasas promedio de los cuatro principales bancos fluctúan entre 53,75% y 60,75%, donde solo BCP se ubica por encima del promedio del sistema (58,69%), mientras que en tarjetas de crédito las tasas oscilan entre 66,02% y 77,18%, siendo BBVA el que registra la mayor dentro de este grupo, en un contexto donde la SBS también viene avanzando en la implementación de finanzas abiertas y futuras regulaciones como banking as a service (BaaS), con participación de más de 100 actores del sistema financiero y fintech.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "tasas de interés",
+    "banca",
+    "créditos de consumo"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-24T12:00:00-05:00",
+   "id": "2026-04-24-02"
+  }
+ ],
+ "fecha": "2026-04-24",
+ "generado": ""
+}

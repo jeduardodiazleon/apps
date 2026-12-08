@@ -1,0 +1,92 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Revolut reconoce que obtener licencia bancaria en Perú será difícil",
+   "resumen": "Revolut avanza en su ingreso al mercado peruano con el objetivo de iniciar operaciones entre finales de 2027 e inicios de 2028 y ha optado por solicitar una licencia bancaria, pese a que reconoce que este proceso será más complejo y prolongado que otras alternativas regulatorias. Julien Labrot, CEO de Revolut Perú, señaló que la empresa eligió esta vía para desarrollar desde el inicio una propuesta más amplia en el país y destacó que Perú ofrece oportunidades de crecimiento, especialmente en crédito de consumo y mayor bancarización. La compañía estima que entre cinco y siete millones de adultos aún no están bancarizados o mantienen una relación limitada con el sistema financiero, y considera que productos como el financiamiento de compras en cuotas podrían tener espacio de expansión. Según Labrot, el proceso para obtener la licencia de organización tomó cerca de nueve meses desde los primeros contactos, mientras que posteriormente deberá avanzar con la licencia de funcionamiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Revolut",
+    "licencia bancaria",
+    "banca digital",
+    "crédito de consumo"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-08-19T12:00:00-05:00",
+   "id": "2026-08-19-01"
+  },
+  {
+   "titulo": "SBS propone nuevo esquema de patrimonio para cubrir riesgos de mercado",
+   "resumen": "La SBS puso en consulta pública un proyecto que reemplazaría el reglamento vigente desde 2009 para calcular el requerimiento de patrimonio efectivo por riesgo de mercado, incorporando una metodología alineada con Basilea III y aplicable a bancos, financieras, empresas de microfinanzas, COFIDE, Banco de la Nación, AGROBANCO y Fondo MIVIVIENDA. La propuesta contempla un Método Estándar basado en tres componentes: sensibilidades (delta, vega y curvatura), requerimiento por riesgo de incumplimiento y suplemento por riesgo residual, además de tres escenarios de correlación en los que deberá utilizarse el mayor requerimiento resultante; también incluye un Método Estándar Simplificado para entidades con carteras de negociación pequeñas o poco complejas. Asimismo, establece reglas más estrictas para clasificar y reclasificar instrumentos entre la cartera de negociación y el libro bancario, exigiendo aprobación de la Gerencia General y de la SBS para cambios de clasificación, e incorpora reportes mensuales mediante SUCAVE. El proyecto fue difundido mediante la Resolución SBS N.° 02038-2026, tendrá un plazo de 90 días calendario para recibir comentarios y prevé entrar en vigencia el 1 de diciembre de 2027.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "riesgo de mercado",
+    "patrimonio efectivo",
+    "Basilea III"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/sbs-plantea-nuevo-esquema-de-patrimonio-para-cubrir-riesgos-de-mercado-y-lo-somete-a-consulta-publica/",
+   "publicado": "2026-08-19T12:00:00-05:00",
+   "id": "2026-08-19-02"
+  },
+  {
+   "titulo": "Cae a 64% porcentaje de compras del día a día que se hacen con cash",
+   "resumen": "El uso de efectivo en las compras cotidianas se redujo del 95% al 64% en los últimos cinco años en el Perú, impulsado por el vertiginoso avance de los pagos digitales, que multiplicaron las transacciones per cápita de 50 al año en 2019 a 767 a junio de 2026, posicionando al país entre los tres de mayor avance en la región. La interoperabilidad, iniciada en marzo de 2023 con la conexión entre Yape y Plin y posteriormente ampliada a emisoras de dinero electrónico y fintech, fue identificada como la principal palanca de este crecimiento. La siguiente fase será la introducción de TAPP a fin de año, plataforma que permitirá iniciar pagos desde cualquier billetera independientemente de la entidad financiera donde se tenga la cuenta. El BCRP también busca profundizar el uso del QR, actualmente presente en el 36% de las operaciones en comercios, aunque reconoció que aún existen fricciones en su adopción que serán abordadas con una reglamentación próxima a emitirse.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "pagos digitales",
+    "efectivo",
+    "cash",
+    "interoperabilidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-08-19T12:00:00-05:00",
+   "id": "2026-08-19-03"
+  },
+  {
+   "titulo": "SBS propone nuevas reglas para fortalecer la gestión del riesgo de tasas y vincularla al capital de los bancos",
+   "resumen": "La SBS puso en consulta pública un proyecto que modifica el marco de gestión del riesgo de tasa de interés del libro bancario (IRRBB), incorporando estándares del Comité de Basilea y exigiendo que las entidades evalúen de manera conjunta el impacto de los movimientos de tasas sobre su patrimonio y sus resultados. La propuesta establece el uso del Valor Patrimonial en Riesgo (VPR), que mide el efecto sobre el valor económico del patrimonio bajo seis escenarios regulatorios de estrés, y de las Ganancias en Riesgo (GER), que estima el impacto sobre los ingresos netos por intereses en un horizonte de un año. Además, dispone que si el VPR supera el 15% del Patrimonio Efectivo de Nivel 1, la entidad deberá constituir un requerimiento adicional de capital, informar las causas a la SBS y presentar un plan de adecuación. El proyecto también refuerza las responsabilidades del directorio, el Comité de Riesgos, el ALCO y la Unidad de Riesgos, incorpora nuevos reportes regulatorios y prevé una implementación general desde diciembre de 2027, mientras que el requerimiento patrimonial específico permanecería suspendido hasta la información correspondiente a diciembre de 2029.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "riesgo de tasa de interés",
+    "IRRBB",
+    "Valor Patrimonial en Riesgo"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/sbs-plantea-nuevas-reglas-para-que-bancos-gestionen-el-riesgo-de-tasas-y-refuercen-su-capital/",
+   "publicado": "2026-08-19T12:00:00-05:00",
+   "id": "2026-08-19-04"
+  }
+ ],
+ "fecha": "2026-08-19",
+ "generado": ""
+}

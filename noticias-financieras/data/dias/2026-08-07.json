@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Se vienen dos nuevas financieras con cooperativas como accionistas",
+   "resumen": "Las cooperativas Santa Isabel Perunorte y Kori avanzan en procesos de conversión hacia financieras reguladas por la SBS, modelo que les permitiría ampliar significativamente sus fuentes de fondeo al captar depósitos del público en general y diversificar su portafolio hacia créditos de consumo, tarjetas de crédito y financiamiento agrícola. La Coopac Santa Isabel Perunorte, con más de 250 000 socios y especializada en créditos grupales a micro y pequeños emprendedores, presentó ante la SBS una solicitud para constituir Financiera Santa Isabel S.A. con sede en Piura, reportando un ROE de 14,39% y morosidad de 2,3% al cierre de 2025. Por su parte, Kori Financiera obtuvo en marzo la autorización de organización de la SBS y se encuentra en un proceso más avanzado, con la Coopac Kori entre sus accionistas. Especialistas señalan que la diferencia clave entre ambos modelos radica en las fuentes de financiamiento: mientras las cooperativas solo captan de sus socios, las financieras pueden recibir depósitos del público, lo que amplía considerablemente su capacidad operativa.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "microfinanzas"
+   ],
+   "entidad": "Financieras",
+   "importancia": 5,
+   "etiquetas": [
+    "cooperativas",
+    "financieras",
+    "Santa Isabel",
+    "Kori"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-08-07T12:00:00-05:00",
+   "id": "2026-08-07-01"
+  },
+  {
+   "titulo": "Mayor liquidez de personas impulsa venta de autos y departamentos",
+   "resumen": "La liquidez del sector privado creció 17% desde marzo, por encima del ritmo registrado en 2024 y 2025, impulsada por la repartición de utilidades en sectores como minería, banca y electricidad, la libre disposición de la CTS y retiros de fondos de las AFP, convirtiéndose en un catalizador del consumo interno. Este mayor poder adquisitivo se orienta principalmente a bienes duraderos de alto valor: en junio se vendieron 25 565 vehículos livianos y pesados, el nivel mensual más alto desde febrero de 2026, mientras las ventas de viviendas en Lima crecieron 26% en el primer semestre. El crecimiento del empleo formal privado de 5.4% interanual y las perspectivas optimistas del país refuerzan las decisiones de inversión de los hogares. El principal riesgo identificado es el Fenómeno El Niño, que podría impactar directamente al segmento de vehículos pesados y generar mayor incertidumbre, aunque el dinamismo del consumo interno actuaría como factor compensador.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "liquidez privada",
+    "consumo interno",
+    "venta de vehículos",
+    "vivienda"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-08-07T12:00:00-05:00",
+   "id": "2026-08-07-02"
+  }
+ ],
+ "fecha": "2026-08-07",
+ "generado": ""
+}

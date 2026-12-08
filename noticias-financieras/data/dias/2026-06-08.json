@@ -1,0 +1,51 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Cooperativas aceleran digitalización, aunque adopción de canales digitales aún es limitada",
+   "resumen": "Las cooperativas de ahorro y crédito continúan fortaleciendo su proceso de transformación digital, aunque la adopción de canales digitales todavía presenta niveles moderados dentro del sector. Según información de la SBS, alrededor del 60% de las 45 cooperativas con mayor número de socios cuenta con al menos un canal digital de atención, incluyendo aplicaciones móviles, plataformas web y servicios digitales de terceros. A abril de 2026, 27 cooperativas disponían de algún canal digital, de las cuales 18 ofrecían aplicaciones móviles, 13 plataformas web, 13 servicios de terceros y solo tres contaban con billeteras digitales operativas. La SBS destacó que las cooperativas mantienen un rol relevante en inclusión financiera, atendiendo a más de 2,8 millones de socios y más de 1,2 millones de deudores, muchos de ellos ubicados en zonas rurales o fuera del sistema financiero tradicional. Asimismo, señaló que la digitalización representa una oportunidad para ampliar cobertura, reducir costos operativos y mejorar la atención de los socios, aunque también incrementa la exposición a riesgos tecnológicos, ciberseguridad y dependencia de proveedores externos, lo que exige fortalecer la gobernanza tecnológica y la gestión de riesgos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "inclusion"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "cooperativas",
+    "transformación digital",
+    "inclusión financiera",
+    "canales digitales"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/el-60-de-las-principales-cooperativas-ya-opera-con-algun-canal-digital-de-atencion/",
+   "publicado": "2026-06-08T12:00:00-05:00",
+   "id": "2026-06-08-01"
+  },
+  {
+   "titulo": "Reactiva Perú deja de ser una fuente relevante de riesgo para el sistema financiero",
+   "resumen": "El BCRP informó que la exposición del sistema financiero al programa Reactiva Perú se ha reducido a niveles mínimos, tras la recuperación de aproximadamente el 99,5% de los recursos desembolsados desde su creación en 2020. El saldo pendiente asciende actualmente a S/ 275 millones, equivalente a solo 0,5% del monto originalmente colocado y apenas 0,07% del total de créditos del sistema financiero. Según el Banco Central, cerca del 90% de la cartera original fue cancelada directamente por las empresas beneficiarias, mientras que el resto corresponde a créditos cubiertos por garantías estatales o aún en proceso de recuperación. Asimismo, la cartera reprogramada asociada a la pandemia, conflictos sociales y eventos climáticos también se redujo significativamente, alcanzando S/ 2 700 millones, equivalente a 0,6% de las colocaciones totales. El informe concluye que tanto Reactiva Perú como los programas extraordinarios de alivio financiero han perdido relevancia dentro de los balances de las entidades financieras, reflejando una normalización progresiva de la calidad de cartera y del riesgo crediticio del sistema.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "calidad"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Reactiva Perú",
+    "BCRP",
+    "cartera reprogramada",
+    "riesgo crediticio"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/empresas-beneficiarias-de-reactiva-peru-cancelaron-cerca-del-90-de-la-cartera-original/",
+   "publicado": "2026-06-08T12:00:00-05:00",
+   "id": "2026-06-08-02"
+  }
+ ],
+ "fecha": "2026-06-08",
+ "generado": ""
+}

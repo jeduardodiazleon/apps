@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "App del BBVA Perú concentra el 85% de las operaciones y las ventas digitales alcanzan el 79.6%",
+   "resumen": "BBVA Perú consolidó su aplicación móvil como principal canal de operación al cierre del segundo trimestre de 2026, superando los 3 millones de usuarios activos y acumulando más de 350 millones de transacciones, con un crecimiento interanual de 38%. Las ventas digitales alcanzaron el 79,57% del total, con penetración especialmente alta en FX (93%), Consumo (54%) y Tarjetas de Crédito (50%). Entre las novedades del trimestre destacan el rediseño integral de la zona Plin con mejor categorización y buscador de movimientos, nuevas opciones de personalización de cuentas, pagos automáticos de servicios y retiros de dólares sin tarjeta. El asistente Blue Buddy evolucionó de herramienta informativa a apoyo comercial con flujos de reclamos, ofertas personalizadas y manejo de objeciones, alcanzando 90% de adopción y un récord de 14 000 consultas en junio.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "BBVA Perú",
+    "banca digital",
+    "app móvil",
+    "Plin"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/transformacion/app-del-bbva-peru-concentra-el-85-de-las-operaciones-y-las-ventas-digitales-alcanzan-el-79-6/",
+   "publicado": "2026-08-11T12:00:00-05:00",
+   "id": "2026-08-11-01"
+  },
+  {
+   "titulo": "Interbank acelera su estrategia de IA con acuerdo directo con Anthropic",
+   "resumen": "Interbank firmó un acuerdo comercial directo con Anthropic, desarrolladora de Claude AI, convirtiéndose en el primer banco del Perú en concretar este tipo de alianza en Latinoamérica, como parte de su estrategia para ampliar el uso de inteligencia artificial generativa y agéntica en distintas áreas del banco. En una primera etapa, el banco desplegó Claude Enterprise para un grupo de colaboradores de conocimiento y equipos especializados, acompañado de programas de formación para promover una adopción responsable. El vicepresidente de Data, Analytics & AI del banco señaló que el objetivo va más allá de la eficiencia operativa, apuntando a generar nuevas capacidades y formas de crear valor para los clientes, con una visión de ampliar progresivamente el alcance de la herramienta a más colaboradores y procesos en los próximos años.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Interbank",
+    "Anthropic",
+    "Claude AI",
+    "inteligencia artificial"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/interbank-acelera-su-estrategia-de-ia-con-acuerdo-directo-con-anthropic/",
+   "publicado": "2026-08-11T12:00:00-05:00",
+   "id": "2026-08-11-02"
+  }
+ ],
+ "fecha": "2026-08-11",
+ "generado": ""
+}

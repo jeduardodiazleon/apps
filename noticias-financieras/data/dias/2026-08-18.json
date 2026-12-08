@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos ya guardan reservas ante posible impago de créditos por El Niño",
+   "resumen": "Credicorp registró S/ 106 millones en provisiones adicionales durante el segundo trimestre de 2026 para cubrir riesgos crediticios asociados al Fenómeno El Niño, elevando su costo de riesgo de 1,6% a 1,9%, con un análisis cliente por cliente en el segmento mayorista y por ubicación geográfica y perfil en los créditos minoristas. El grupo estima que alrededor del 9% de su cartera tiene exposición directa a clientes potencialmente afectados, y viene ajustando temporalmente su apetito de riesgo en segmentos y zonas más vulnerables sin frenar de forma generalizada el crecimiento crediticio. Entre septiembre y octubre se realizará una evaluación más precisa sobre la severidad del fenómeno para recalibrar las provisiones necesarias. Pese al riesgo climático, Credicorp proyecta crecimiento de doble dígito en su cartera, respaldado por la recuperación de la inversión privada y la penetración del crédito en el país, actualmente en 34% del PBI frente al 42% observado en 2019, lo que representa un amplio margen de expansión en el mediano plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "Credicorp",
+    "BCP",
+    "Mibanco",
+    "El Niño"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/bancos-en-alerta-por-el-nino-ya-guardan-reservas-para-problemas-de-mora-como-evaluan-a-deudores-noticia/",
+   "publicado": "2026-08-18T12:00:00-05:00",
+   "id": "2026-08-18-01"
+  }
+ ],
+ "fecha": "2026-08-18",
+ "generado": ""
+}

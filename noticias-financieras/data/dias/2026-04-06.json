@@ -1,0 +1,70 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "El 16% de peruanos percibe a prestamistas informales como la opción más fácil de acceso al crédito",
+   "resumen": "El 16% de los peruanos considera a los prestamistas informales como la alternativa más fácil para acceder a crédito proporción que alcanza el 22% en la selva debido principalmente a la rapidez y menor exigencia de requisitos, pese a los riesgos asociados, según un estudio de Credicorp e Ipsos; este comportamiento refleja brechas persistentes en el acceso al financiamiento formal, especialmente en segmentos como MYPE y trabajadores informales, donde la urgencia de liquidez prima sobre el costo o la seguridad; en ese contexto, las cajas municipales, microfinancieras y cooperativas cumplen un rol clave fuera de Lima como canales de inclusión, mientras que el avance de billeteras digitales cuya adopción pasó de 19% en 2021 a 65% en 2025 emerge como un mecanismo relevante para ampliar el acceso a servicios financieros formales y reducir la dependencia de esquemas informales.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "inclusión financiera",
+    "crédito informal",
+    "MYPE",
+    "cajas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-06T12:00:00-05:00",
+   "id": "2026-04-06-01"
+  },
+  {
+   "titulo": "Crédito al sector privado creció 7,1% interanual en febrero impulsado por dinamismo en ambas monedas y segmentos",
+   "resumen": "El crédito al sector privado registró un crecimiento interanual de 7,1%, impulsado por el desempeño tanto en moneda nacional como extranjera, según el BCRP; en soles, las colocaciones avanzaron 5,5%, mientras que en dólares crecieron 13%, reflejando un mayor dinamismo en ambos frentes; por segmentos, los préstamos a personas aumentaron 6,8% y los dirigidos a empresas 7,3%, evidenciando una recuperación del financiamiento tanto al consumo como al sector productivo; adicionalmente, al excluir el efecto de amortizaciones y cancelaciones del programa Reactiva Perú, el crecimiento del crédito habría sido mayor, alcanzando alrededor de 7,8%, lo que confirma una tendencia positiva en la expansión del crédito en el sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "Crédito",
+    "BCRP",
+    "Colocaciones",
+    "Sistema Financiero"
+   ],
+   "fuente": "Diario Expreso",
+   "url": "",
+   "publicado": "2026-04-06T12:00:00-05:00",
+   "id": "2026-04-06-02"
+  },
+  {
+   "titulo": "Yape consolida su rol como plataforma financiera al colocar 1,8 millones de préstamos mensuales",
+   "resumen": "Yape, la billetera digital del BCP, consolidó su transformación hacia una plataforma financiera integral al registrar 1,8 millones de préstamos mensuales y alcanzar 15,9 millones de usuarios activos, con un volumen de transacciones de S/ 48 174,4 millones, evidenciando su creciente relevancia en el sistema financiero; el avance del crédito digital permitió que aproximadamente 1,3 millones de personas sin historial accedieran por primera vez a financiamiento formal de las cuales el 41% fueron mujeres, reforzando su impacto en inclusión financiera; además, la plataforma ha expandido su ecosistema con servicios de pagos, seguros, remesas y comercio digital, consolidándose como una “super app” que combina alta frecuencia de uso, generación de data y mayor capacidad de monetización, aunque este crecimiento también implica desafíos en la gestión de riesgo crediticio en segmentos previamente no bancarizados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Yape",
+    "fintech",
+    "crédito digital",
+    "inclusión financiera"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/yape-ya-no-solo-mueve-dinero-tambien-coloca-1-8-millones-de-prestamos-al-mes/",
+   "publicado": "2026-04-06T12:00:00-05:00",
+   "id": "2026-04-06-03"
+  }
+ ],
+ "fecha": "2026-04-06",
+ "generado": ""
+}

@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS activa cobertura del Fondo de Seguro de Depósitos Cooperativo tras disolución de Coopac Rural Abancay",
+   "resumen": "La SBS informó que los depósitos de los socios de la Coopac Rural Abancay estarán cubiertos por el Fondo de Seguro de Depósitos Cooperativo (FSDC) hasta por un máximo de S/ 5 000 por depositante, luego de que la entidad fuera disuelta al no superar el régimen de intervención aplicado por el regulador. La cooperativa fue intervenida debido a la pérdida total de su capital social y de su reserva cooperativa, registrando un patrimonio negativo que comprometía su viabilidad financiera. Durante el proceso de intervención se evaluaron propuestas de recapitalización; sin embargo, no se acreditó el ingreso efectivo de los recursos necesarios para revertir la causal de intervención. Como parte del proceso de disolución, la SBS designó administradores temporales encargados de preservar los activos, elaborar estados financieros actualizados, gestionar la recuperación de créditos e identificar acreedores, mientras se desarrolla la etapa de liquidación. La entidad supervisora destacó que la activación del FSDC forma parte del fortalecimiento del marco de protección a depositantes y de las medidas implementadas para reforzar la estabilidad del sistema cooperativo de ahorro y crédito.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 4,
+   "etiquetas": [
+    "Coopac Rural Abancay",
+    "SBS",
+    "Fondo de Seguro de Depósitos Cooperativo",
+    "FSDC"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-garantiza-cobertura-de-hasta-s-5000-a-socios-depositantes-tras-disolucion-de-coopac-rural-abancay/",
+   "publicado": "2026-06-04T12:00:00-05:00",
+   "id": "2026-06-04-01"
+  },
+  {
+   "titulo": "Crédito de consumo acelera crecimiento impulsado por préstamos digitales de bajo monto e inclusión financiera",
+   "resumen": "El crédito de consumo mantuvo una expansión sostenida al registrar un crecimiento interanual de 8% a marzo de 2026, impulsado principalmente por la masificación de préstamos de bajo monto otorgados a través de billeteras digitales y otros canales tecnológicos. Según la SBS, el número de deudores aumentó 10,3% y la cantidad de personas que ingresaron por primera vez al sistema financiero mediante créditos de consumo creció 44,4% en los últimos doce meses, evidenciando avances en inclusión financiera. Asimismo, los desembolsos de créditos de consumo no revolventes se multiplicaron por 4,2 veces entre marzo de 2024 y marzo de 2026, aunque el monto promedio por deudor se redujo significativamente debido al predominio de préstamos pequeños y de corto plazo. Paralelamente, la calidad de cartera continuó mejorando, con una morosidad de 2,7% y una reducción sostenida de los indicadores de incumplimiento y créditos castigados. La SBS destacó que los nuevos usuarios muestran mejores perfiles de riesgo que cohortes anteriores, reflejando mejoras en los procesos de evaluación crediticia y en la capacidad de pago de los hogares.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito de consumo",
+    "billeteras digitales",
+    "inclusión financiera",
+    "préstamos digitales"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/credito-de-consumo-acelera-su-crecimiento-impulsado-por-billeteras-digitales-y-prestamos-de-bajo-monto/",
+   "publicado": "2026-06-04T12:00:00-05:00",
+   "id": "2026-06-04-02"
+  },
+  {
+   "titulo": "SBS destaca fortalecimiento del sistema financiero apoyado en mayor crédito y menor morosidad",
+   "resumen": "La SBS señaló que el sistema financiero peruano continúa mostrando una evolución favorable, impulsada por la recuperación de la actividad económica, la expansión del crédito y la mejora en los indicadores de calidad de cartera. Según el Informe de Estabilidad Financiera, el crédito total creció 5,9% a marzo de 2026, impulsado tanto por el financiamiento a hogares como a empresas, mientras que la morosidad mantuvo una trayectoria descendente gracias a una mejora en la capacidad de pago y a procesos de evaluación crediticia más sólidos. La entidad destacó que el crédito de consumo avanzó 8% anual, apoyado por el crecimiento de los canales digitales y las billeteras electrónicas, mientras que el financiamiento empresarial mostró una recuperación tanto en el segmento mayorista como en empresas de menor tamaño. Asimismo, la SBS indicó que los hogares presentan menores niveles de presión financiera, reflejados en un ratio cuota-ingreso que se encuentra en su nivel más bajo desde 2018. Finalmente, las pruebas de estrés realizadas por el regulador muestran que el sistema mantiene adecuados niveles de solvencia, liquidez y capacidad de respuesta frente a eventuales choques externos o internos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "solvencia"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "estabilidad financiera",
+    "crédito",
+    "morosidad"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-sistema-financiero-peruano-fortalece-su-recuperacion-con-mayor-credito-y-menor-morosidad/",
+   "publicado": "2026-06-04T12:00:00-05:00",
+   "id": "2026-06-04-03"
+  }
+ ],
+ "fecha": "2026-06-04",
+ "generado": ""
+}

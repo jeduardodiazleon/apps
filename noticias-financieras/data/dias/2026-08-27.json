@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Caja Metropolitana proyecta cerrar 2026 con S/ 30 millones de utilidad y una cartera de S/ 680 millones",
+   "resumen": "Caja Metropolitana atraviesa una etapa de mayor rentabilidad, crecimiento de cartera y transformación digital, tras pasar de una utilidad de S/ 5,4 millones en 2024 a S/ 23,8 millones en 2025 y alcanzar S/ 13,6 millones en el primer semestre de 2026, con un ROE de 30,3% y una mora de 4,43%. Entre junio de 2025 y junio de 2026, su cartera neta creció 22,8%, y la entidad proyecta cerrar este año con una utilidad cercana a S/ 30 millones y una cartera aproximada de S/ 680 millones. Asimismo, mantiene una posición relevante en crédito pignoraticio, con una cartera de S/ 160 millones a julio de 2026, equivalente a cerca del 31% del mercado de entidades reguladas. La estrategia de la institución se concentra en fortalecer su marca, desarrollar productos, poner al cliente en el centro y acelerar su transformación digital, incluyendo la modernización de canales, automatización de procesos, analítica de datos y exploración de aplicaciones de inteligencia artificial, además de prepararse para esquemas como Open Finance, Open Banking y Banking as a Service.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "credito"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Metropolitana",
+    "utilidad neta",
+    "ROE",
+    "morosidad"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-metropolitana-sigue-nueva-ruta-con-mayor-rentabilidad-crecimiento-y-transformacion-digital/",
+   "publicado": "2026-08-27T12:00:00-05:00",
+   "id": "2026-08-27-01"
+  },
+  {
+   "titulo": "SBS agiliza autorización para el ingreso de nuevas entidades financieras y aseguradoras",
+   "resumen": "La SBS modificó el Reglamento de autorización de empresas y representantes de los sistemas financiero y de seguros mediante la Resolución N.° 02133-2026, incorporando un enfoque basado en riesgos y proporcionalidad y estableciendo tres modalidades de autorización: estándar, para empresas no captadoras y especial. La modalidad estándar se aplicará al procedimiento regular; la de empresas no captadoras estará dirigida a entidades que no reciben depósitos del público, como las empresas de crédito; y la especial comprenderá a empresas pertenecientes o que se integren a grupos económicos supervisados por la SBS, así como subsidiarias de bancos extranjeros de primera categoría o de grupos aseguradores de relevancia internacional que cumplan condiciones de solvencia y riesgo. La norma también incorpora a las empresas de servicios complementarios y conexos del sistema financiero y fija plazos diferenciados para las etapas de organización y funcionamiento: hasta 120, 90 y 70 días, respectivamente, para la autorización de organización según la modalidad, y hasta 180 días para las modalidades estándar y especial y 120 días para las empresas no captadoras en la autorización de funcionamiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "autorización financiera",
+    "empresas financieras",
+    "aseguradoras"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-agiliza-autorizacion-para-el-ingreso-de-nuevas-empresas-financieras-y-aseguradoras/",
+   "publicado": "2026-08-27T12:00:00-05:00",
+   "id": "2026-08-27-02"
+  },
+  {
+   "titulo": "SBS eleva límites de operaciones en establecimientos de operaciones básicas para ampliar el acceso financiero",
+   "resumen": "La SBS modificó los límites aplicables a las operaciones realizadas a través de los establecimientos de operaciones básicas (EOB), canales complementarios de atención operados por entidades financieras y emisoras de dinero electrónico, con el objetivo de facilitar el acceso a servicios financieros y fortalecer la inclusión financiera, especialmente en zonas rurales o de difícil acceso. La norma eleva hasta 6 UIT, equivalentes a S/ 33 000, el límite para retiros y depósitos vinculados a operaciones de crédito, como desembolsos, pago de cuotas, prepagos de capital y cancelaciones, mientras que para las demás operaciones mantiene el límite vigente de 2 UIT, equivalente a S/ 11 000. Asimismo, de manera excepcional, amplía de 10 UIT (S/ 55 000) a 30 UIT (S/ 165 000) el límite diario de efectivo en caja para los EOB, sujeto a la implementación de medidas de control acordes con el nivel de riesgo asumido y a la presentación ante la SBS de un informe de riesgos cuando se trate de nuevos productos o cambios importantes.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "establecimientos de operaciones básicas",
+    "EOB",
+    "inclusión financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/sbs-eleva-limites-de-operaciones-basicas-para-promover-inclusion-financiera-hasta-que-montos-noticia/",
+   "publicado": "2026-08-27T12:00:00-05:00",
+   "id": "2026-08-27-03"
+  }
+ ],
+ "fecha": "2026-08-27",
+ "generado": ""
+}

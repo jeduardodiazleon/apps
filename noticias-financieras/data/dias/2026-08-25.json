@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Morosidad bancaria cae a su menor nivel desde 2016 y bancos refuerzan gestión ante posible impacto de El Niño",
+   "resumen": "La morosidad de la cartera conjunta de los bancos se ubicó en 2,87% al cierre de junio de 2026, su nivel más bajo desde diciembre de 2016, luego de haber alcanzado un máximo de 4,50% en mayo de 2024. La reducción de los impagos ha estado acompañada por el crecimiento económico, la mejora de los ingresos y ajustes internos de las entidades en sus procesos de gestión de riesgos, originación, monitoreo y cobranza de créditos. Credicorp señaló avances en estas áreas, mientras que Interbank redujo su mora de 2,61% a 2,19% en los últimos 12 meses y reportó un comportamiento saludable de sus colocaciones recientes. Pese a esta mejora, especialistas advierten que un Fenómeno El Niño de mayor intensidad podría afectar la actividad económica y elevar nuevamente la morosidad, por lo que los bancos mantienen seguimiento sobre sus carteras y sobre los clientes y sectores con mayor exposición a riesgos climáticos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "morosidad bancaria",
+    "calidad de cartera",
+    "gestión de riesgos",
+    "originación de créditos"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/banca/morosidad-de-la-banca-en-niveles-minimos-medio-de-riesgos-por-el-nino",
+   "publicado": "2026-08-25T12:00:00-05:00",
+   "id": "2026-08-25-01"
+  },
+  {
+   "titulo": "Huancayo, Arequipa y Cusco concentran tres de cada cuatro deudores de las Cajas Municipales",
+   "resumen": "El sistema de Cajas Municipales de Ahorro y Crédito alcanzó 2,54 millones de deudores con crédito directo a junio de 2026, 44% más que los 1,76 millones registrados en 2019, aunque el crecimiento fue desigual entre entidades. CMAC Huancayo pasó a liderar el sistema con 683 413 deudores, seguida de CMAC Arequipa con 645 520 y CMAC Cusco con 561 137, mientras que esta última registró el mayor crecimiento entre las cajas grandes, con 99% frente a 2019; en contraste, Tacna y Paita redujeron su número de deudores en 12,3% y 11%, respectivamente. La concentración también aumentó: Arequipa, Huancayo y Cusco pasaron de reunir 60,2% de los deudores en 2019 a 74,4% en junio de 2026. El periodo estuvo además marcado por la salida de CMAC Sullana, intervenida y disuelta por la SBS en julio de 2024, cuyo bloque patrimonial fue adjudicado a Caja Piura; pese a ello, el sistema recuperó su crecimiento y pasó de 2,44 millones de deudores en 2025 a 2,54 millones en 2026.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "cajas municipales",
+    "CMAC Huancayo",
+    "CMAC Arequipa",
+    "CMAC Cusco"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/huancayo-arequipa-y-cusco-concentran-tres-de-cada-cuatro-deudores-de-las-cajas-municipales/",
+   "publicado": "2026-08-25T12:00:00-05:00",
+   "id": "2026-08-25-02"
+  }
+ ],
+ "fecha": "2026-08-25",
+ "generado": ""
+}

@@ -1,0 +1,160 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS interviene a Caja Rural Del Centro por deterioro patrimonial y problemas de solvencia",
+   "resumen": "La SBS intervino a la Caja Rural Del Centro tras evidenciar un fuerte deterioro de su solvencia, reflejado en una caída de más del 56% de su patrimonio efectivo en los últimos 12 meses, producto de pérdidas recurrentes, deficiencias en la gestión crediticia y la falta de aportes de capital por parte de sus accionistas pese a requerimientos previos del regulador. La entidad, que concentraba una participación relevante dentro del sistema de cajas rurales, mostró además un deterioro en la calidad de cartera, mayores provisiones y elevados niveles de apalancamiento, lo que redujo su capacidad para absorber pérdidas y cumplir sus obligaciones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "solvencia"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 5,
+   "etiquetas": [
+    "SBS",
+    "intervención",
+    "caja rural",
+    "solvencia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/sbs-interviene-a-caja-rural-del-centro-que-pasara-con-miles-de-depositantes-noticia/",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-01"
+  },
+  {
+   "titulo": "Pérdida de credibilidad del Estado encarece el crédito y restringe el financiamiento",
+   "resumen": "El incumplimiento de compromisos por parte del Estado estaría deteriorando su credibilidad y generando un nuevo riesgo en la economía, lo que se traduce en mayores costos de financiamiento y menor acceso al crédito. La falta de confianza afecta directamente las decisiones de bancos y empresas, que internalizan este riesgo elevando tasas o restringiendo la oferta crediticia, especialmente en contextos donde los programas públicos como los de garantías dependen de la consistencia estatal para funcionar adecuadamente. Este deterioro institucional no solo impacta en el corto plazo, sino que debilita la efectividad de la política contracíclica y amplifica los ciclos económicos, al afectar la inversión y la liquidez empresarial. En conjunto, la evidencia sugiere que la credibilidad del Estado es un activo clave para sostener el flujo de crédito y evitar un encarecimiento generalizado del financiamiento en la economía.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "internacional"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito",
+    "Estado",
+    "confianza",
+    "financiamiento"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/opinion/cuando-el-estado-incumple-el-credito-se-encarece-noticia/",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-02"
+  },
+  {
+   "titulo": "Santander Consumer Bank recuperaría gradualmente su apetito de riesgo en 2026 tras fortalecer su posición financiera",
+   "resumen": "Santander Consumer Bank consolidó en 2025 una mejora significativa en solvencia, calidad de cartera y rentabilidad, respaldado por su integración al Grupo Santander, lo que le permitiría en 2026 retomar gradualmente un mayor apetito por riesgo y expandir su cartera, especialmente en el segmento de consumo. Este proceso se sustenta en una sólida capitalización, altos niveles de liquidez y un fortalecimiento en la gestión crediticia, que han reducido el riesgo y mejorado los márgenes en un entorno de normalización del sistema financiero. Si bien el mayor crecimiento implicaría un aumento en provisiones y una ligera presión sobre la prima por riesgo, se espera que estos efectos sean acotados gracias a mejores modelos de originación y gestión. En conjunto, la entidad mantendría una perspectiva estable, con capacidad de crecimiento sostenido sin comprometer su estabilidad financiera.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Santander Consumer",
+    "riesgo",
+    "solvencia",
+    "cartera"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/santander-consumer-bank-tendria-una-recuperacion-gradual-de-su-apetito-de-riesgo-en-2026/",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-03"
+  },
+  {
+   "titulo": "Plin incorpora pagos con tarjeta de crédito y amplía funcionalidades en billeteras digitales",
+   "resumen": "Plin incorporó la opción de realizar envíos de dinero utilizando tarjetas de crédito, permitiendo que las transferencias se carguen directamente al plástico y se registren como consumo, lo que amplía la flexibilidad de financiamiento para los usuarios. Esta funcionalidad se basa en líneas de crédito previamente aprobadas y se implementa de forma gradual, marcando una evolución en el ecosistema de billeteras digitales hacia modelos que integran pagos y financiamiento en un mismo canal. La operación puede realizarse en una sola cuota o en pagos fraccionados, aunque implica costos similares a los de una transacción con tarjeta, lo que requiere un uso informado por parte del cliente. Con este movimiento, Plin refuerza la competencia en pagos digitales frente a otras plataformas y profundiza la integración entre medios de pago y crédito en el sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "credito"
+   ],
+   "entidad": "Fintech",
+   "importancia": 3,
+   "etiquetas": [
+    "Plin",
+    "billeteras digitales",
+    "tarjetas de crédito",
+    "pagos digitales"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/plin-con-tarjeta-de-credito-la-tactica-de-interbank-para-competir-con-yape-noticia/",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-04"
+  },
+  {
+   "titulo": "Colocaciones por OPP crecen con fuerza en el primer trimestre impulsadas por el sector financiero",
+   "resumen": "En el primer trimestre de 2026, las colocaciones mediante oferta pública primaria (OPP) alcanzaron aproximadamente US$ 495,7 millones, registrando un fuerte crecimiento interanual de 173,9%, impulsado principalmente por la alta participación del sistema financiero, que concentró alrededor del 75,3% del total emitido. Este dinamismo refleja una mayor profundidad del mercado de capitales y el uso creciente de estos instrumentos como fuente de fondeo complementaria, en un contexto de condiciones financieras relativamente estables y elevada liquidez. Predominaron emisiones de corto y mediano plazo como certificados de depósito negociables, aunque también se observó demanda por instrumentos de largo plazo orientados al fortalecimiento patrimonial. La demanda estuvo liderada por inversionistas institucionales, especialmente aseguradoras y AFP, consolidando un mercado aún altamente concentrado en este tipo de participantes.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "mercado de capitales",
+    "OPP",
+    "colocaciones",
+    "bonos"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/colocaciones-por-opp-se-disparan-en-el-primer-trimestre-y-superan-los-us-495-millones/",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-05"
+  },
+  {
+   "titulo": "SBS interviene a la coopac Kuria por pérdida total de capital y deterioro patrimonial",
+   "resumen": "La SBS intervino a la cooperativa Kuria tras registrar una pérdida total de su capital social y un patrimonio neto negativo de aproximadamente S/ 21,99 millones al cierre de 2025, explicado en gran parte por provisiones derivadas de créditos incobrables vinculados a Grupo Kuria. Pese a requerimientos previos del regulador para reforzar su capital, los accionistas no realizaron aportes, lo que evidenció un deterioro sostenido en su solvencia y limitó sus posibilidades de recuperación. La intervención, de carácter temporal, busca preservar los activos y evaluar alternativas como liquidación o reestructuración, en un contexto donde altos niveles de morosidad y baja calificación de riesgo restringen el acceso a financiamiento. Este caso se suma a otros procesos recientes en el sistema microfinanciero, reforzando la tendencia hacia una mayor depuración y eventual consolidación del sector.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "regulacion"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "coopac",
+    "SBS",
+    "intervención",
+    "microfinanzas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/sbs-interviene-a-la-caja-rural-del-centro-y-a-la-cooperativa-kuria-por-insolvencia-noticia/",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-06"
+  },
+  {
+   "titulo": "BTG Pactual avanza en su ingreso al sistema financiero peruano tras solicitar licencia de funcionamiento",
+   "resumen": "BTG Pactual dio un nuevo paso en su estrategia de expansión en Perú al solicitar a la SBS la licencia de funcionamiento para operar como banco comercial, avanzando así a la siguiente etapa tras haber obtenido previamente la autorización de organización. El proceso implica la evaluación del cumplimiento de requisitos regulatorios, incluyendo la implementación de su estructura operativa, políticas internas y capacidades de gestión, antes de iniciar operaciones. La entidad ha anunciado un compromiso de capital significativo, que se hará efectivo una vez obtenida la licencia, y ha definido un enfoque orientado principalmente al segmento empresarial. Este movimiento refleja el interés de nuevos actores internacionales por ingresar al mercado peruano y anticipa un aumento gradual de la competencia en la banca, especialmente en nichos corporativos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion",
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "BTG Pactual",
+    "SBS",
+    "licencia de funcionamiento",
+    "banca"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-15T12:00:00-05:00",
+   "id": "2026-04-15-07"
+  }
+ ],
+ "fecha": "2026-04-15",
+ "generado": ""
+}

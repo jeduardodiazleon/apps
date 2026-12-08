@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Fitch Ratings eleva la calificación de riesgo del BCP y BanBif",
+   "resumen": "Fitch Ratings mejoró las calificaciones de riesgo de dos de los principales bancos peruanos, destacando la fortaleza del sistema financiero peruano en un entorno de recuperación económica. La agencia elevó la calificación del Banco de Crédito del Perú (BCP) de 'BBB' a 'BBB+' y la de BanBif de 'BB+' a 'BBB-', mientras confirmó las calificaciones de BBVA Perú ('BBB+'), Interbank ('BBB') y Scotiabank Perú ('A-'), todas con perspectiva estable",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Fitch Ratings",
+    "BCP",
+    "BanBif",
+    "BBVA Perú"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-07-09T12:00:00-05:00",
+   "id": "2026-07-09-01"
+  }
+ ],
+ "fecha": "2026-07-09",
+ "generado": ""
+}

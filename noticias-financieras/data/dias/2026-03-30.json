@@ -1,0 +1,24 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Crédito hipotecario se dinamiza por mayor competencia bancaria y tasas atractivas",
+   "resumen": "El crédito hipotecario mantiene un crecimiento sostenido en los primeros meses del año, impulsado por una mayor competencia entre bancos que ha permitido ofrecer tasas de interés más atractivas. Al cierre de enero, el saldo de hipotecas creció 7,2% interanual su mayor ritmo desde febrero de 2023 y se registraron 3 565 desembolsos, un récord para ese mes, mientras que la tasa promedio en soles descendió de 7,92% a 7,78%. Las proyecciones del sistema financiero apuntan a una expansión de entre 8% y 10% en 2026, en un contexto de inflación controlada, mejoras en el empleo y una demanda resiliente, especialmente en segmentos de ingresos medios, aunque persiste el riesgo de ligeras alzas en tasas por factores externos como el conflicto en Medio Oriente.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [],
+   "fuente": "Prensa",
+   "url": "",
+   "publicado": "2026-03-30T12:00:00-05:00",
+   "id": "2026-03-30-01"
+  }
+ ],
+ "fecha": "2026-03-30",
+ "generado": ""
+}

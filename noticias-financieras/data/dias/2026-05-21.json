@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Microfinancieras registran fuerte recuperación de utilidades impulsada por menores provisiones y costos de fondeo",
+   "resumen": "Las entidades microfinancieras iniciaron el 2026 con una recuperación significativa en sus resultados financieros, luego de que 25 de 28 instituciones reportaran mayores utilidades netas en el primer trimestre. El mayor dinamismo se observó en las cajas municipales, cuya utilidad neta creció 179.5% hasta S/ 339,5 millones, mientras que las cajas rurales también mostraron mejoras en sus resultados. En contraste, las financieras avanzaron a un ritmo más moderado, con un crecimiento conjunto de 2,5%. La mejora del sector responde principalmente a una reducción de provisiones por riesgo de crédito y menores gastos financieros asociados al descenso del costo de fondeo, favorecido por menores tasas pasivas y una mejora gradual en la calidad de cartera. Asimismo, las entidades fortalecieron sus evaluaciones crediticias, modelos de gestión de riesgo y estrategias de cobranza, lo que permitió estabilizar la morosidad tras el deterioro observado en años previos. Sin embargo, el crecimiento del crédito aún se mantiene moderado debido a factores de incertidumbre política y electoral, así como riesgos asociados al incremento de extorsiones y delincuencia en algunos sectores económicos intensivos en efectivo. En paralelo, el mercado microfinanciero viene mostrando mayores movimientos competitivos, incluyendo entidades interesadas en transformarse en bancos o cambiar de categoría dentro del sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "microfinanzas",
+    "cajas municipales",
+    "financieras",
+    "utilidades"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-21T12:00:00-05:00",
+   "id": "2026-05-21-01"
+  },
+  {
+   "titulo": "Caja Trujillo evalúa ingreso de socio extranjero y eventual salida al mercado de valores para fortalecer expansión",
+   "resumen": "Caja Trujillo anunció que viene trabajando en la incorporación de un socio estratégico internacional y evalúa una futura incursión en el mercado de valores como parte de su estrategia de fortalecimiento patrimonial y expansión. La entidad proyecta casi duplicar sus utilidades en 2026, pasando de S/ 54 millones en 2025 a entre S/ 80 millones y S/ 100 millones este año, apoyada en mejores resultados operativos y crecimiento de su red física y digital. La caja prevé abrir siete nuevas agencias este año y continuar expandiéndose en provincias y zonas rurales, manteniendo una estrategia híbrida entre atención presencial y digitalización. Asimismo, confirmó su participación en el lanzamiento de la billetera digital “Toque”, impulsada por la Federación Peruana de Cajas Municipales, cuya salida masiva se proyecta para junio. La entidad también señaló que atiende principalmente a segmentos informales y microemprendedores históricamente desatendidos por la banca tradicional, incluyendo créditos desde S/ 100 o S/ 200 para capital de trabajo. No obstante, advirtió que la extorsión y la incertidumbre política vienen afectando el ánimo emprendedor y podrían reducir la demanda de nuevos créditos, aunque la entidad no prevé endurecer sustancialmente sus políticas crediticias.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Trujillo",
+    "socio estratégico",
+    "mercado de valores",
+    "microfinanzas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/caja-trujillo-quiere-sacudir-al-mercado-con-posible-salida-a-bolsa-que-planes-tiene-noticia/?ref=gesr",
+   "publicado": "2026-05-21T12:00:00-05:00",
+   "id": "2026-05-21-02"
+  }
+ ],
+ "fecha": "2026-05-21",
+ "generado": ""
+}

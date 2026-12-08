@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Exceso de dólares en la banca peruana abarata el crédito y los depósitos en moneda extranjera",
+   "resumen": "Un estudio de economistas del BCRP revela que el sistema financiero peruano experimenta niveles históricos de liquidez en moneda extranjera, con la liquidez diaria promedio de la banca pasando de USD 15 700 millones en julio de 2024 a USD 22 600 millones en marzo de 2026, impulsada por el superávit comercial derivado de altos precios de materias primas, retiros de AFP y flujos de capitales extranjeros hacia bonos soberanos. Esta abundancia de divisas comprimió los spreads de tasas activas preferenciales en dólares entre 62 y 72 puntos básicos y los de tasas pasivas entre 42 y 50 puntos básicos respecto a la tasa SOFR. Los autores validan mediante proyecciones locales que un choque de USD 1 000 millones en liquidez reduce los spreads crediticios entre 10 y 20 puntos básicos, con efectos que persisten hasta tres meses. Como efecto colateral, la abundancia de divisas redujo significativamente la necesidad de financiamiento interbancario, con una correlación negativa de -0,53 entre liquidez acumulada y volumen de préstamos entre bancos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "BCRP",
+    "liquidez en dólares",
+    "tasas de interés",
+    "spreads"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/exceso-de-dolares-en-la-banca-peruana-abarata-el-credito-y-los-depositos-en-moneda-extranjera/",
+   "publicado": "2026-07-13T12:00:00-05:00",
+   "id": "2026-07-13-01"
+  },
+  {
+   "titulo": "SBS reorganiza la liquidación de 8 COOPAC disueltas para fortalecer la recuperación de activos",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP (SBS) dispuso el relevo de las autoridades encargadas de la liquidación de ocho cooperativas de ahorro y crédito (COOPAC) disueltas, con el objetivo de agilizar la recuperación de activos, fortalecer el control patrimonial y garantizar una administración más eficiente del proceso de liquidación. La medida busca evitar retrasos en el cobro de créditos, proteger los intereses de los acreedores y asegurar una mayor transparencia durante la etapa final de disolución de estas entidades.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "COOPAC",
+    "liquidación",
+    "cooperativas disueltas"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-reordena-el-control-de-8-coopac-disueltas-para-garantizar-la-seguridad-patrimonial/",
+   "publicado": "2026-07-13T12:00:00-05:00",
+   "id": "2026-07-13-02"
+  },
+  {
+   "titulo": "Crédito a las mypes mantiene una fuerte recuperación y el sector espera mayor dinamismo en el segundo semestre",
+   "resumen": "El financiamiento dirigido a las micro y pequeñas empresas (mypes) continúa acelerándose durante 2026, impulsado por una mayor demanda de crédito para campañas comerciales y una recuperación de la confianza empresarial tras el proceso electoral. Las entidades microfinancieras proyectan que el segundo semestre será más dinámico, aunque mantendrán una gestión prudente del riesgo ante la posibilidad de un Fenómeno El Niño (FEN).",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Crédito mypes",
+    "microfinanzas",
+    "Mibanco",
+    "Compartamos Banco"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/microfinanzas/credito-a-las-mypes-los-factores-que-impulsarian-su-mayor-crecimiento-en-el-segundo-semestre",
+   "publicado": "2026-07-13T12:00:00-05:00",
+   "id": "2026-07-13-03"
+  }
+ ],
+ "fecha": "2026-07-13",
+ "generado": ""
+}

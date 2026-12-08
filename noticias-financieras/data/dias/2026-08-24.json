@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Crédito corporativo gana dinamismo y los bancos prevén mayor impulso hacia capex",
+   "resumen": "El crédito corporativo empieza a mostrar señales de mayor dinamismo en un contexto de mejores expectativas empresariales y mayor disposición de las compañías a tomar financiamiento de plazos más largos. A junio de 2026, las colocaciones a empresas crecían 8,2% interanual en promedio, mientras que el segmento corporativo y gran empresa avanzaba 6,7%; sin embargo, los bancos reportan un aumento de consultas y operaciones vinculadas a inversión, con un pipeline creciente de créditos para capex. BBVA mantiene sus previsiones de fuerte crecimiento en banca empresa, gran empresa y corporativo, Banco Pichincha señala que sus resultados están por encima de lo presupuestado y Bci Perú observa que algunas compañías están reperfilando deudas de dos o tres años hacia plazos de cinco años o más. En BCP, los préstamos mayoristas crecieron principalmente por créditos de largo plazo durante el segundo trimestre, mientras Credicorp espera un crecimiento de dos dígitos en préstamos mayoristas y minoristas si se excluye el impacto de El Niño. Frente al FEN, los bancos consideran que las empresas están mejor preparadas mediante seguros, liquidez, adelanto de insumos y obras preventivas, aunque un evento severo podría redirigir temporalmente el financiamiento desde proyectos de expansión hacia necesidades de prevención, reposición, liquidez y continuidad operativa; Credicorp estima que cerca del 9% de sus préstamos tiene exposición directa a clientes potencialmente afectados y viene ajustando de manera selectiva su apetito de riesgo por segmento, geografía y sector.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito corporativo",
+    "banca",
+    "capex",
+    "colocaciones"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/banca/credito-corporativo-se-prepara-para-acelerar-pese-a-el-nino",
+   "publicado": "2026-08-24T12:00:00-05:00",
+   "id": "2026-08-24-01"
+  }
+ ],
+ "fecha": "2026-08-24",
+ "generado": ""
+}

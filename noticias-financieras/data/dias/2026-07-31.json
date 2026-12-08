@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Compartamos Banco destaca el rol de la biometría para acelerar la contratación crediticia y mejorar la experiencia del cliente",
+   "resumen": "Compartamos Banco redujo el tiempo promedio de otorgamiento de crédito de tres días a aproximadamente dos horas gracias a la incorporación de biometría en sus procesos de contratación, según explicó Jeffrey Martínez en el 7mo Seminario de Microfinanzas e Innovación Digital. Actualmente el 36% de los clientes realiza transacciones por canales digitales, y la analítica de datos permite ofrecer productos más personalizados con condiciones adaptadas al perfil de cada cliente. El ejecutivo subrayó que la transformación digital es una herramienta que complementa, pero no reemplaza, el acompañamiento humano del asesor de negocios, elemento central del modelo de atención en microfinanzas.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "microfinanzas"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Compartamos Banco",
+    "biometría",
+    "contratación digital",
+    "microfinanzas"
+   ],
+   "fuente": "Microfinanzas",
+   "url": "https://microfinanzas.pe/compartamos-banco-destaca-el-rol-de-la-biometria-para-acelerar-la-contratacion-crediticia-y-mejorar-la-experiencia-del-cliente/",
+   "publicado": "2026-07-31T12:00:00-05:00",
+   "id": "2026-07-31-01"
+  },
+  {
+   "titulo": "Ejecutivo plantea eliminar topes a tasas de interés",
+   "resumen": "El Gobierno incluirá en su pedido de facultades legislativas la derogación de la ley de topes a la tasa de interés, vigente desde 2021 por iniciativa del Congreso y actualmente fijada por el BCRP en 114,13% para créditos en soles y 99,84% para dólares. La medida busca favorecer el acceso al crédito de microempresas, trabajadores independientes y personas sin historial crediticio, segmentos que según el BCR representan alrededor de medio millón de personas que quedaron excluidas del sistema financiero formal desde la aplicación del tope. Especialistas señalan que sin límites las tasas podrán ser inicialmente más altas, pero tenderán a reducirse conforme el deudor construya historial crediticio, y que la eliminación reduciría los incentivos para recurrir al crédito extorsivo. Sin embargo, advierten que la liberalización podría elevar el apetito por riesgo en entidades financieras, por lo que recomiendan que cooperativas y microfinancieras con morosidad alta no flexibilicen sus tasas hasta contar con sistemas de evaluación más robustos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "topes de tasas de interés",
+    "BCRP",
+    "facultades legislativas",
+    "inclusión financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/gobierno-eliminaria-tope-a-tasa-de-interes-quienes-dejaran-de-ser-ovejas-negras-para-bancos-noticia/",
+   "publicado": "2026-07-31T12:00:00-05:00",
+   "id": "2026-07-31-02"
+  }
+ ],
+ "fecha": "2026-07-31",
+ "generado": ""
+}

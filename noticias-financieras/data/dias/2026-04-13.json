@@ -1,0 +1,94 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Agrobanco mejora su perspectiva a positiva tras avances en morosidad, solvencia y crecimiento crediticio",
+   "resumen": "Agrobanco logró mejorar su perspectiva de riesgo de estable a positiva, manteniendo su clasificación respaldada por el Estado, en un contexto de avances en indicadores clave como la reducción de la morosidad, el fortalecimiento patrimonial y la expansión de su cartera minorista; en particular, la cartera de alto riesgo disminuyó de 62,1% a 48,6% entre 2024 y 2025, mientras que la nueva cartera minorista muestra un perfil más saludable con apenas 3,3% de alto riesgo y cobertura superior al 100%, reflejando una mejor gestión crediticia; además, el banco mantiene una sólida solvencia con un ratio de capital de 81%, muy por encima del sistema, impulsado por aportes estatales acumulados; no obstante, persisten riesgos estructurales asociados al sector agropecuario como el cambio climático y la volatilidad de ingresos, por lo que la sostenibilidad de esta mejora dependerá tanto de la continuidad del respaldo público como de la consolidación de la calidad de cartera y la rentabilidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Agrobanco",
+    "morosidad",
+    "solvencia",
+    "crédito agrícola"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/agrobanco-mejora-su-perspectiva-de-estable-a-positiva-en-medio-de-mejoras-financieras/",
+   "publicado": "2026-04-13T12:00:00-05:00",
+   "id": "2026-04-13-01"
+  },
+  {
+   "titulo": "Caja Maynas mejora rentabilidad y capital, pero enfrenta presión por riesgo crediticio",
+   "resumen": "Caja Maynas mostró una recuperación en su desempeño financiero tras revertir pérdidas previas, registrando una utilidad neta de S/ 1,3 millones frente a niveles casi nulos el año anterior, impulsada por mejoras en eficiencia operativa, reducción del costo de fondeo (−26%) y control del gasto administrativo (−15%), lo que permitió expandir significativamente su margen operacional; sin embargo, este avance estuvo acompañado de un aumento relevante en provisiones de S/ 0,9 millones a S/ 2,3 millones reflejando una postura más conservadora ante el riesgo crediticio en un contexto donde la calidad de cartera aún se mantiene por encima del promedio del sistema; en paralelo, la entidad fortaleció su posición patrimonial mediante deuda subordinada, elevando su ratio de capital global a 15,3% y respaldando su crecimiento, lo que llevó a la ratificación de su clasificación B- con perspectiva estable; pese a la mejora, persisten desafíos estructurales en morosidad, cobertura y gestión de cartera que serán determinantes para consolidar su recuperación en el mediano plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "solvencia"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Maynas",
+    "microfinanzas",
+    "rentabilidad",
+    "provisiones"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-maynas-mejora-su-rentabilidad-y-capital-pero-mantiene-presion-por-riesgo-crediticio/",
+   "publicado": "2026-04-13T12:00:00-05:00",
+   "id": "2026-04-13-02"
+  },
+  {
+   "titulo": "COOPAC de nivel 3 registran pérdidas por deterioro del crédito y presión en provisiones",
+   "resumen": "Las cooperativas de ahorro y crédito (Coopac) de nivel 3 pasaron de utilidades a pérdidas, registrando un resultado agregado de S/ 9,3 millones frente a ganancias de S/ 7,4 millones un año antes, principalmente debido al deterioro de la calidad crediticia y el fuerte incremento de provisiones, en un contexto de menores ingresos por tipo de cambio y presión sobre márgenes financieros. Este resultado estuvo altamente influenciado por el desempeño de Coopac Pacífico, cuyas pérdidas explican gran parte del deterioro del sistema, evidenciando una elevada concentración de riesgos; sin este efecto, el resto de las entidades habría mantenido resultados positivos, aunque con señales de desaceleración. Además, la rigidez de los costos de fondeo y el aumento de gastos operativos limitaron la capacidad de ajuste de las cooperativas, mientras que algunas entidades mostraron resiliencia mediante control de costos o reversión de provisiones. En conjunto, el desempeño refleja vulnerabilidades estructurales del segmento, destacando la necesidad de fortalecer la gestión del riesgo crediticio, mejorar eficiencia operativa y reducir la exposición a shocks concentrados para preservar la estabilidad del sistema.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "solvencia"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "coopac",
+    "microfinanzas",
+    "provisiones",
+    "riesgo crediticio"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/coopac-de-nivel-3-registran-perdidas-al-inicio-de-2026-por-deterioro-del-credito/",
+   "publicado": "2026-04-13T12:00:00-05:00",
+   "id": "2026-04-13-03"
+  },
+  {
+   "titulo": "Cooperativas ingresan a una fase de consolidación con impulso en fusiones y digitalización",
+   "resumen": "El sistema de cooperativas de ahorro y crédito (Coopac) en el Perú atraviesa una etapa de consolidación tras un 2025 positivo, evidenciada por el inicio de conversaciones de fusión entre al menos dos pares de entidades, en un contexto donde el mercado exige instituciones más sólidas y con mayor capacidad de inversión en digitalización. A la fecha, existen 226 Coopac registradas en la SBS, con un crecimiento relevante en su base de usuarios: los depositantes pasaron de 1,32 a 1,44 millones y los deudores de 652 000 a 757 000 entre 2024 y 2025, mientras que los socios superaron los 2,9 millones. Este proceso estaría liderado principalmente por cooperativas de nivel 2, que concentran más de la mitad de los activos del sistema, aunque las fusiones enfrentan desafíos como el regionalismo y la diversidad de modelos de negocio. Paralelamente, el sector avanza en digitalización con herramientas como tarjetas de débito y billeteras digitales (WalletOn), consolidando un proceso de transformación estructural orientado a eficiencia, escala y sostenibilidad",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "coopac",
+    "cooperativas",
+    "fusiones",
+    "consolidación"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/microfinanzas/cooperativas-entran-en-la-etapa-de-una-necesaria-consolidacionnbsp",
+   "publicado": "2026-04-13T12:00:00-05:00",
+   "id": "2026-04-13-04"
+  }
+ ],
+ "fecha": "2026-04-13",
+ "generado": ""
+}

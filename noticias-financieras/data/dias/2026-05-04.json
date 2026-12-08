@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Caja Metropolitana mejora rentabilidad, pero enfrenta deterioro en calidad de cartera por alza en cobranza judicial",
+   "resumen": "La Caja Metropolitana de Lima registró un crecimiento significativo en su utilidad neta, que pasó de S/ 3,1 millones a S/ 6,6 millones, impulsado por mayores ingresos financieros, expansión de colocaciones y reducción de provisiones y costos de fondeo; no obstante, este desempeño se da en un contexto de riesgos en la calidad de cartera, evidenciado por el fuerte incremento de créditos en cobranza judicial, que aumentaron de S/ 978 000 a S/ 9,5 millones, lo que sugiere un traslado de cartera problemática a instancias legales y posibles dificultades de recuperación, pese a mejoras en algunos indicadores de morosidad temprana.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "rentabilidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 5,
+   "etiquetas": [
+    "Caja Metropolitana",
+    "microfinanzas",
+    "rentabilidad",
+    "cartera crediticia"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-metropolitana-de-lima-eleva-utilidades-pero-enfrenta-presion-por-alza-en-cobranza-judicial/",
+   "publicado": "2026-05-04T12:00:00-05:00",
+   "id": "2026-05-04-01"
+  },
+  {
+   "titulo": "Bancos adoptarán mayor cautela en créditos a empresas ante incertidumbre económica y política",
+   "resumen": "El sistema bancario peruano adoptará una postura más prudente en el otorgamiento de créditos a empresas, en un contexto de mayor incertidumbre asociada a factores externos como el alza de combustibles por conflictos internacionales y a factores internos como el proceso electoral, lo que llevaría a las entidades a endurecer condiciones crediticias mediante mayores exigencias de garantías, reducción de líneas, incremento de costos y evaluaciones más rigurosas, retrasando desembolsos y priorizando una estrategia de cautela hasta que exista mayor claridad en el entorno económico y político.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "crédito empresarial",
+    "bancos",
+    "cautela",
+    "incertidumbre"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-ponen-en-revision-a-empresas-por-inflacion-y-riesgo-electoral-que-exigiran-noticia/",
+   "publicado": "2026-05-04T12:00:00-05:00",
+   "id": "2026-05-04-02"
+  },
+  {
+   "titulo": "Caja Piura recupera rentabilidad tras integración, pero enfrenta deterioro en calidad de cartera",
+   "resumen": "Caja Piura registró una fuerte recuperación en su utilidad neta, que pasó de S/ 3,5 millones a S/ 78,5 millones, impulsada principalmente por la reducción de provisiones tras el saneamiento realizado en 2025 y una mejora en eficiencia operativa; sin embargo, este desempeño se da en un contexto de presiones en la calidad de cartera, evidenciado por el aumento de la cartera atrasada a S/ 635 millones y un ratio de morosidad de 9,47%, lo que refleja riesgos relevantes para la sostenibilidad de los resultados pese al crecimiento de las colocaciones y el fortalecimiento patrimonial.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "calidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 4,
+   "etiquetas": [
+    "Caja Piura",
+    "microfinanzas",
+    "rentabilidad",
+    "morosidad"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-piura-retoma-niveles-de-rentabilidad-pero-persisten-presiones-en-la-calidad-de-cartera/",
+   "publicado": "2026-05-04T12:00:00-05:00",
+   "id": "2026-05-04-03"
+  }
+ ],
+ "fecha": "2026-05-04",
+ "generado": ""
+}

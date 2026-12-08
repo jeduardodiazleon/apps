@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Cajas municipales destacan por conocimiento del cliente informal frente a bancos y Fintech",
+   "resumen": "Las cajas municipales y microfinancieras mantienen una ventaja competitiva frente a bancos y fintech debido al profundo conocimiento acumulado sobre clientes informales y rurales. Se señala que estas entidades han construido durante más de 20 años bases de datos y experiencia transaccional que les permiten comprender dinámicas económicas de segmentos a los que no llegan otras instituciones financieras. Asimismo, se destaca que las fortalezas de las cajas no se centran únicamente en tecnología, sino en el conocimiento de la distribución de productos y la confianza desarrollada con sus clientes. En paralelo, el reporte indica que las fintech avanzan mediante modelos operativos más ágiles, APIs, billeteras digitales y herramientas de evaluación crediticia y detección de fraude, mientras que las entidades tradicionales aportan escala y regulación. Especialistas sostienen que el desarrollo de finanzas abiertas, inteligencia artificial y esquemas de colaboración entre microfinancieras y fintech podría ampliar el acceso al crédito y fortalecer la inclusión financiera, especialmente en segmentos rurales y de pequeñas empresas. Además, se menciona que el avance de neobancos y servicios financieros digitales podría acelerar la transformación del sistema financiero peruano en los próximos años.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "cajas municipales",
+    "microfinanzas",
+    "fintech",
+    "inclusión financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-15T12:00:00-05:00",
+   "id": "2026-05-15-01"
+  },
+  {
+   "titulo": "SBS plantea nuevos reportes accionarios para reforzar supervisión societaria en entidades financieras",
+   "resumen": "La SBS publicó un proyecto normativo que propone modificar el Manual de Contabilidad para las Empresas del Sistema Financiero y diversos reglamentos vinculados, con el objetivo de fortalecer la transparencia societaria y mejorar la supervisión sobre composición accionaria y transferencias de acciones en entidades financieras supervisadas. La propuesta contempla reemplazar el actual reporte de “Transferencias de acciones” por uno denominado “Composición del accionariado”, el cual incorporará información semestral sobre clases de acciones, nacionalidad de accionistas y principales accionistas de cada entidad. Asimismo, se plantea crear un nuevo reporte mensual sobre transferencias accionarias relevantes, incluyendo información de inversionistas cedentes y adquirientes cuando la participación alcance o supere el 1% del capital social. El alcance de la norma incluiría bancos, financieras, empresas emisoras de dinero electrónico, empresas de transferencia de fondos, almacenes generales de depósito y empresas de transporte y custodia de numerario, entre otras entidades vinculadas al sistema financiero. Se señaló que la medida busca fortalecer el monitoreo de cambios en estructuras de propiedad, mejorar la supervisión preventiva sobre grupos económicos y armonizar estándares regulatorios, en línea con prácticas internacionales de transparencia accionaria y monitoreo de beneficiarios finales. Además, la propuesta establece que las nuevas disposiciones entrarían en vigor desde la información correspondiente a junio de 2027.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "accionariado",
+    "supervisión financiera",
+    "transparencia societaria"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-propone-nuevos-reportes-para-reforzar-supervision-del-accionariado-en-entidades-financieras/",
+   "publicado": "2026-05-15T12:00:00-05:00",
+   "id": "2026-05-15-02"
+  }
+ ],
+ "fecha": "2026-05-15",
+ "generado": ""
+}

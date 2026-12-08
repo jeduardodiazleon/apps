@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Discrepancias en cajas por nuevos lineamientos de buen gobierno de SBS",
+   "resumen": "La SBS plantea una serie de cambios para fortalecer el gobierno corporativo de las cajas municipales y reducir interferencias políticas en sus directorios, entre los que destacan la elección de representantes mediante voto secreto en los concejos municipales, la evaluación integral de candidatos considerando conocimientos, trayectoria e idoneidad moral y técnica, y un límite máximo de dos períodos consecutivos o seis años de permanencia en el directorio. Las medidas tendrían inicialmente carácter voluntario, aunque ejecutivos del sector reconocen su pertinencia dado que la municipalidad actúa como accionista de la caja y puede generar presiones en la toma de decisiones. Sin embargo, surgen discrepancias: el director de Caja Huancayo advirtió que someter los lineamientos a debate público podría generar una percepción equivocada sobre la solidez de estas entidades, mientras que Caja Cusco los considera una decisión estratégica de cada institución y Caja Piura los valora positivamente al apuntar a criterios de gestión más homogéneos en el sector.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "cajas municipales",
+    "gobierno corporativo",
+    "directorio"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/surge-polemica-en-cajas-municipales-por-filtros-a-directores-que-propone-la-sbs-noticia/",
+   "publicado": "2026-08-17T12:00:00-05:00",
+   "id": "2026-08-17-01"
+  },
+  {
+   "titulo": "Caja Arequipa eleva sus ganancias, pero enfrenta retos en cartera y eficiencia",
+   "resumen": "Caja Arequipa registró una utilidad neta de S/ 184,4 millones entre enero y julio de 2026, más del doble de los S/ 88,1 millones obtenidos en el mismo período de 2025 (+109,4%), impulsada por el crecimiento de ingresos financieros (+9,9%), una reducción de provisiones de 11,1% y un fuerte aumento de ingresos por servicios financieros (+66,7%). La cartera bruta alcanzó S/ 10 937 millones (+8,4%), la morosidad bajó de 5,35% a 4,61% y la cobertura de mora mejoró a 142,21%, mientras los depósitos del público crecieron 15,5% y el patrimonio se fortaleció 17,1%. Sin embargo, el análisis identifica tres alertas relevantes: el aumento de 11,9% de la cartera en cobranza judicial, el crecimiento de 18,6% del gasto de personal por encima del ritmo de expansión de la cartera, y la sostenibilidad de la reducción de provisiones y del resultado por operaciones financieras, componentes que pueden presentar mayor volatilidad en los próximos meses.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "rentabilidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Arequipa",
+    "utilidades",
+    "rentabilidad",
+    "cartera de créditos"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/ultimas-noticias/page/2/",
+   "publicado": "2026-08-17T12:00:00-05:00",
+   "id": "2026-08-17-02"
+  }
+ ],
+ "fecha": "2026-08-17",
+ "generado": ""
+}

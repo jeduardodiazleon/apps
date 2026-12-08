@@ -1,0 +1,73 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Kori busca convertirse en financiera y expandir créditos grupales en el país",
+   "resumen": "Kori, actualmente cooperativa de ahorro y crédito, busca transformarse en financiera con una estrategia enfocada en el otorgamiento de créditos individuales y grupales dirigidos a micro y pequeñas empresas, en un contexto donde el acceso al financiamiento sigue limitado por la alta informalidad laboral y la dificultad de demostrar ingresos. El modelo de crédito grupal en el que los integrantes asumen responsabilidad solidaria viene ganando relevancia como alternativa para segmentos sin historial crediticio, lo que ha impulsado el interés de más entidades por este esquema. En este entorno, Kori ya obtuvo autorización de organización por parte de la SBS y apunta a competir en el segmento microfinanciero, sumándose a otras instituciones que han ampliado su oferta hacia poblaciones tradicionalmente excluidas del sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "inclusion"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 4,
+   "etiquetas": [
+    "Kori",
+    "microfinanzas",
+    "crédito grupal",
+    "SBS"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-04-20T12:00:00-05:00",
+   "id": "2026-04-20-01"
+  },
+  {
+   "titulo": "Caja Los Andes impulsa digitalización en campo con aplicativo para créditos y gestión de clientes",
+   "resumen": "Caja Los Andes viene fortaleciendo su estrategia de inclusión financiera mediante la digitalización del trabajo en campo, a través de su aplicativo Credirapp PRO, que permite a los asesores gestionar todo el proceso crediticio desde el celular, incluso sin conexión. La herramienta centraliza la evaluación, otorgamiento y seguimiento de créditos, optimizando tiempos y mejorando la cercanía con el cliente, especialmente en zonas rurales de difícil acceso. Desde su implementación progresiva a nivel nacional, la entidad proyecta incrementar la productividad de sus asesores en 15%, con potencial de crecimiento a medida que se incorporen nuevas funcionalidades, incluyendo inteligencia artificial. Asimismo, la integración de canales como WhatsApp ha permitido mejorar la comunicación y trazabilidad de las interacciones, consolidando un modelo más eficiente y alineado a las necesidades del segmento microfinanciero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "innovacion"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Los Andes",
+    "digitalización",
+    "microfinanzas",
+    "inclusión financiera"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-los-andes-impulsa-la-digitalizacion-desde-el-campo-para-fortalecer-la-inclusion-financiera-en-el-pais/",
+   "publicado": "2026-04-20T12:00:00-05:00",
+   "id": "2026-04-20-02"
+  },
+  {
+   "titulo": "Compra de autos se financia menos con crédito vehicular y más con alternativas flexibles",
+   "resumen": "El financiamiento de la compra de vehículos en el Perú muestra un cambio estructural, donde el crédito vehicular pierde relevancia frente a alternativas más flexibles como créditos de libre disponibilidad, tarjetas de crédito y efectivo, pese a que las ventas alcanzan niveles récord. Según un análisis basado en información del BCRP, la relación entre ventas de autos y crédito vehicular se ha debilitado significativamente, con una correlación que cayó de 0,68 (2010-2021) a 0,17 (2022-2025), reflejando un desacople entre ambos. Actualmente, solo alrededor del 25% de los vehículos se financian con crédito vehicular, mientras que otras modalidades han ganado dinamismo, impulsadas por su mayor flexibilidad y menor complejidad operativa. Este cambio responde más a factores de acceso y rapidez que a costos financieros, consolidando una transformación en las decisiones de financiamiento de los hogares.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado",
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito vehicular",
+    "financiamiento",
+    "consumo",
+    "BCRP"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/compra-de-autos-se-financia-cada-vez-menos-con-credito-vehicular-y-mas-con-alternativas-flexibles/",
+   "publicado": "2026-04-20T12:00:00-05:00",
+   "id": "2026-04-20-03"
+  }
+ ],
+ "fecha": "2026-04-20",
+ "generado": ""
+}

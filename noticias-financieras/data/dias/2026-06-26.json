@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Impacto del crédito mype y de consumo en tiempos de mayor riesgo país",
+   "resumen": "El incremento del riesgo país genera consecuencias directas sobre el costo del dinero y las políticas crediticias, siendo las mypes y los hogares de menores ingresos los primeros en sentir el endurecimiento financiero. Ante mayor incertidumbre y morosidad, las entidades financieras elevan sus exigencias y reducen exposición, desacelerando el crédito de consumo y restringiendo el acceso a capital de trabajo para pequeños negocios. El autor señala que el sistema tiende a castigar más el historial pasado que la capacidad actual de recuperación del cliente, dejando fuera a trabajadores formales y emprendedores que atravesaron episodios de sobreendeudamiento. Frente a ello, plantea que el gran desafío del sistema financiero peruano no es solo restringir riesgo sino administrarlo de forma más inteligente, aprovechando tecnología, analítica avanzada e inteligencia artificial para construir modelos de evaluación más precisos que distingan al cliente estructuralmente riesgoso del que simplemente necesita una segunda oportunidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "riesgo país",
+    "mypes",
+    "crédito de consumo",
+    "inclusión financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-06-26T12:00:00-05:00",
+   "id": "2026-06-26-01"
+  },
+  {
+   "titulo": "Banco de la Nación aumentará capital en S/ 800 millones",
+   "resumen": "El Gobierno autorizó mediante decreto supremo un incremento del capital social del Banco de la Nación de S/ 2 100 millones a S/ 2 900 millones, con el objetivo de reforzar su solvencia patrimonial y ampliar su capacidad operativa dentro del marco regulatorio vigente. De los S/ 800 millones adicionales, S/ 400 millones provendrán de utilidades generadas en 2025 pendientes de transferencia al Tesoro Público, operación que deberá concretarse antes del cierre de diciembre, mientras que los S/ 400 millones restantes serán financiados con utilidades que genere la institución en 2027 y años posteriores. El fortalecimiento patrimonial permitirá que la entidad adecúe sus límites operativos a las reglas prudenciales y requerimientos mínimos de patrimonio establecidos por la SBS. A mayo de 2026, los activos del Banco de la Nación ascendían a S/ 49 113 millones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco de la Nación",
+    "capital social",
+    "fortalecimiento patrimonial",
+    "solvencia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-06-26T12:00:00-05:00",
+   "id": "2026-06-26-02"
+  }
+ ],
+ "fecha": "2026-06-26",
+ "generado": ""
+}

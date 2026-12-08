@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS flexibiliza pagos de créditos para deudores afectados por El Niño",
+   "resumen": "La SBS facultó a las entidades del sistema financiero a modificar temporalmente las condiciones originales de los créditos de personas y empresas con buen comportamiento crediticio que enfrenten dificultades de pago como consecuencia del Fenómeno El Niño, permitiendo ajustar los cronogramas a los nuevos flujos de ingresos esperados sin afectar su clasificación crediticia. Estas modificaciones no serán consideradas refinanciaciones siempre que respondan a eventos excepcionales y temporales, no impliquen un deterioro permanente de la capacidad de pago y cumplan los criterios establecidos por la SBS, entre ellos la evaluación individual del deudor, su clasificación de riesgo (Normal o Con Problemas Potenciales), el número máximo de días de atraso, los límites para extender el plazo original y la cantidad de reprogramaciones. La medida incorpora además flexibilizaciones específicas para deudores afectados por declaratorias de estado de emergencia regional y sectorial y forma parte de las coordinaciones de la SBS con el Ministerio de la Producción, el Ministerio de Desarrollo Agrario y Riego y el MEF ante un posible impacto del FEN.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Fenómeno El Niño",
+    "reprogramación de créditos",
+    "deudores"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/sbs-dispone-medidas-temporales-para-deudores-afectados-por-el-fenomeno-de-el-nino-que-decidio-noticia/",
+   "publicado": "2026-08-26T12:00:00-05:00",
+   "id": "2026-08-26-01"
+  },
+  {
+   "titulo": "Caja Arequipa alcanza S/ 10 826 millones en créditos y acelera su transformación digital",
+   "resumen": "Caja Arequipa cumplió 40 años consolidando su posición en el sistema microfinanciero, con una cartera de créditos de S/ 10 826 millones y depósitos por S/ 9 821 millones al cierre de julio de 2026. Entre enero y julio, sus depósitos crecieron alrededor de 10%, respaldados por más de 1,7 millones de clientes de ahorros, principalmente fuera de Lima. La entidad destacó además que fue la primera caja municipal en alcanzar la clasificación A- y que en 2026 elevó su Rating Social y Ambiental a “sA+”; asimismo, realizó una emisión de Certificados de Depósitos Negociables por S/ 70 millones. En el frente digital, un tercio de sus desembolsos de créditos ya se realiza mediante su aplicación o por WhatsApp, como parte de su estrategia para ganar eficiencia y ampliar cobertura, mientras que su participación en el mercado de valores continúa contribuyendo a diversificar sus fuentes de fondeo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "credito"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Arequipa",
+    "microfinanzas",
+    "créditos",
+    "depósitos"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-arequipa-cumple-40-anos-y-acelera-su-transformacion-hacia-una-banca-digital/",
+   "publicado": "2026-08-26T12:00:00-05:00",
+   "id": "2026-08-26-02"
+  }
+ ],
+ "fecha": "2026-08-26",
+ "generado": ""
+}

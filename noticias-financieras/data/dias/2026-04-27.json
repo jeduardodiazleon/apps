@@ -1,0 +1,113 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS dispone intervención de COOPAC Abancay por inviabilidad financiera",
+   "resumen": "La SBS dispuso la intervención de la Cooperativa de Ahorro y Crédito Rural Abancay mediante Resolución N.° 01222-2026, tras confirmar la pérdida total de su capital social y reserva cooperativa, evidenciando un deterioro patrimonial crítico que alcanzó un déficit cercano a S/ 984 mil a marzo de 2025, en un contexto de deficiencias contables como provisiones indebidas, faltantes de caja, activos sin sustento y omisiones en registros, además de incumplimientos en la presentación de información financiera; pese a los requerimientos del regulador, la cooperativa no logró revertir su situación ni implementar medidas suficientes como una propuesta de capitalización de depósitos por S/ 78 mil, por lo que se determinó su insolvencia estructural y se estableció un régimen de intervención por hasta 45 días, con suspensión de operaciones y designación de interventores para gestionar la entidad y proteger los intereses de los socios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "coopac",
+    "intervención",
+    "insolvencia"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-dispone-intervencion-de-coopac-abancay-por-inviabilidad-financiera/",
+   "publicado": "2026-04-27T12:00:00-05:00",
+   "id": "2026-04-27-01"
+  },
+  {
+   "titulo": "Depósitos del sector privado aceleran su crecimiento y alcanzan 15,7% en marzo",
+   "resumen": "El BCRP reportó que los depósitos del sector privado en el sistema financiero peruano crecieron 15,7% interanual en marzo, por encima del 13,0% registrado en febrero, con un aumento mensual de 1,5%, impulsados principalmente por los depósitos a la vista (22,9%) y de ahorro (19,6%), mientras que los depósitos a plazo mostraron un menor dinamismo (4,7%) y los depósitos CTS crecieron solo 1,1%, evidenciando una desaceleración frente a meses previos; en conjunto, la liquidez total del sector privado también se expandió 15,7% interanual, apoyada por el crecimiento del circulante (19,2%), reflejando una mayor acumulación de recursos líquidos en la economía.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "depósitos",
+    "liquidez",
+    "BCRP",
+    "sistema financiero"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/depositos-del-sector-privado-aceleran-su-crecimiento-y-alcanzan-157-en-marzo/",
+   "publicado": "2026-04-27T12:00:00-05:00",
+   "id": "2026-04-27-02"
+  },
+  {
+   "titulo": "En el Congreso plantean que Coopac emitan tarjetas sin autorización y actúen como fiduciarias",
+   "resumen": "La SBS emitió una opinión técnica desfavorable sobre el Proyecto de Ley N.° 14104/2025-CR que propone ampliar las operaciones de las Coopac no autorizadas a captar recursos del público, incluyendo la eliminación de la autorización previa para que las de Nivel 1 emitan tarjetas de débito y la posibilidad de que las de Nivel 2 actúen como fiduciarias, advirtiendo que estas medidas podrían generar riesgos operativos, tecnológicos, legales y de ciberseguridad, dado el menor nivel de desarrollo en gestión de riesgos, infraestructura y gobierno corporativo del sector, además de afectar la estabilidad del sistema cooperativo y la protección de los socios en un contexto en el que las Coopac se encuentran en proceso de consolidación y fortalecimiento institucional.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "regulacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Coopac",
+    "regulación",
+    "riesgo financiero"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/en-el-congreso-plantean-que-coopac-emitan-tarjetas-sin-autorizacion-y-actuen-como-fiduciarias/",
+   "publicado": "2026-04-27T12:00:00-05:00",
+   "id": "2026-04-27-03"
+  },
+  {
+   "titulo": "Toque: la billetera digital de las cajas municipales iniciará operaciones la primera semana de mayo",
+   "resumen": "La Fepcmac anunció que la billetera digital “Toque” iniciará operaciones a inicios de mayo tras un proceso de desarrollo de aproximadamente dos años en coordinación con el BCR y la SBS, con el objetivo de impulsar la inclusión financiera mediante una plataforma interoperable entre cajas municipales que aprovechará una base de más de 11 millones de clientes, principalmente en provincias, y una red de más de 1 100 agencias, proyectando alcanzar un millón de usuarios en su primer año, reducir en cerca de 40% los costos de transacción y consolidarse como una superaplicación que complemente el ecosistema de pagos digitales existente con un enfoque en cercanía al cliente, educación financiera y servicios integrados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "billeteras digitales",
+    "cajas municipales",
+    "Toque",
+    "Fepcmac"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/toque-la-billetera-digital-de-las-cajas-municipales-iniciara-operaciones-la-primera-semana-de-mayo/",
+   "publicado": "2026-04-27T12:00:00-05:00",
+   "id": "2026-04-27-04"
+  },
+  {
+   "titulo": "BCP obtiene aprobación de la Fed para operar como sucursal bancaria en Miami",
+   "resumen": "La Reserva Federal de Estados Unidos aprobó la solicitud del Banco de Crédito del Perú (BCP) para convertir su agencia en Coral Gables, Florida, en una sucursal bancaria con licencia estatal, permitiéndole ampliar sus operaciones y captar depósitos mayoristas en ese mercado, principalmente de clientes corporativos, tras verificar el cumplimiento de requisitos regulatorios y un nivel de capital superior al mínimo exigido, alineado a estándares internacionales; la decisión no recibió objeciones públicas y fue considerada sin impacto relevante en la estabilidad financiera estadounidense, aunque sujeta a supervisión continua, consolidando así la estrategia de internacionalización del banco en un entorno regulatorio favorable.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "internacional"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BCP",
+    "Reserva Federal",
+    "internacionalización",
+    "banca"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/economia-finanzas/banca/el-bcp-consolida-su-estrategia-de-internacionalizacion-en-estados-unidos-la-fed-aprobo-solicitud-para-convertir-su-agencia-de-miami-en-una-sucursalnbspnbsp",
+   "publicado": "2026-04-27T12:00:00-05:00",
+   "id": "2026-04-27-05"
+  }
+ ],
+ "fecha": "2026-04-27",
+ "generado": ""
+}

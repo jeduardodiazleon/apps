@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Modelo Banking as a Service permitiría a fintech y bigtech ofrecer servicios financieros vía bancos",
+   "resumen": "El nuevo proyecto de reglamento sobre Banking as a Service (BaaS) impulsado por la SBS podría transformar la relación entre entidades financieras y empresas tecnológicas en el Perú, al permitir que fintech, bigtech y empresas de telecomunicaciones ofrezcan productos financieros utilizando la infraestructura regulatoria y operativa de bancos, cajas y financieras. Bajo este esquema, las entidades tecnológicas no necesitarían contar con licencia financiera propia, mientras que la responsabilidad regulatoria recaería en la entidad supervisada que provee la infraestructura bancaria. El modelo habilitaría que terceros comercialicen cuentas, pagos, créditos y otros servicios financieros mediante integraciones digitales con entidades reguladas, formalizando alianzas que actualmente operan principalmente bajo acuerdos privados. Asimismo, el reglamento plantea mayores exigencias para la selección y monitoreo de socios tecnológicos, incluyendo controles relacionados con riesgos operativos, ciberseguridad, prevención de lavado de activos y conducta de mercado. También se exigirían cláusulas contractuales de contingencia y estándares mínimos de gestión tecnológica para empresas que participen bajo modelos BaaS.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Banking as a Service",
+    "BaaS",
+    "fintech",
+    "bigtech"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-19T12:00:00-05:00",
+   "id": "2026-05-19-01"
+  }
+ ],
+ "fecha": "2026-05-19",
+ "generado": ""
+}

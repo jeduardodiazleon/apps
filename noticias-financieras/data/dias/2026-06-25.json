@@ -1,0 +1,29 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS detecta fallas en evaluación de créditos de las cooperativas",
+   "resumen": "La SBS identificó una serie de debilidades en la gestión del riesgo de crédito de las cooperativas de ahorro y crédito (Coopac), concentradas principalmente en la validación de la capacidad de pago de los clientes, la gestión de garantías, el control de excepciones y el monitoreo de cartera ante la ausencia de límites y alertas tempranas. El regulador advirtió que estas falencias impactan directamente en los procesos de cobranza, la correcta clasificación de los deudores y la constitución de provisiones, con especial atención en créditos reprogramados y carteras con concentraciones relevantes. Especialistas señalaron que el origen de estas fallas tiene un componente de gobernanza, dado que muchas cooperativas toman decisiones crediticias en grupos reducidos vinculados a la administración, sin criterios técnicos adecuados. De no corregirse, estas deficiencias podrían comprometer la estabilidad patrimonial de más entidades, dado que las cooperativas no cuentan con mecanismos de capitalización como otras empresas del sistema financiero. La SBS recomendó fortalecer la evaluación crediticia, introducir alertas tempranas y mejorar la gestión de cobranza y provisiones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "credito"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "cooperativas",
+    "Coopac",
+    "evaluación crediticia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-06-25T12:00:00-05:00",
+   "id": "2026-06-25-01"
+  }
+ ],
+ "fecha": "2026-06-25",
+ "generado": ""
+}

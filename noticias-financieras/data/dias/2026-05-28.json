@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Moody’s advierte que incertidumbre electoral podría afectar perfil crediticio del Perú",
+   "resumen": "Moody’s Ratings señaló que el principal riesgo para la calidad crediticia del Perú en el actual proceso electoral proviene de eventuales cambios en las políticas macroeconómicas e institucionales que deterioren la confianza de inversionistas y empresas. La calificadora indicó que la incertidumbre política podría retrasar decisiones de inversión, afectar el crecimiento económico y elevar los costos de financiamiento tanto corporativo como soberano. En particular, advirtió que propuestas asociadas a reformas constitucionales, mayor intervención estatal o modificaciones al marco económico podrían reducir la previsibilidad de políticas y debilitar la confianza del mercado. Asimismo, destacó que la fragmentación del próximo Congreso bicameral limitaría la capacidad de implementar reformas estructurales, independientemente del candidato que resulte elegido. Moody’s también señaló que la incertidumbre electoral podría desacelerar el crecimiento del crédito, especialmente en segmentos empresariales y pymes, aunque precisó que el sistema bancario peruano mantiene adecuados niveles de capital y liquidez para enfrentar episodios de volatilidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Moody’s",
+    "elecciones 2026",
+    "riesgo político",
+    "calidad crediticia"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/macroeconomia/moodys-un-cambio-de-politicas-tras-las-elecciones-del-7-de-junio-amenaza-la-calidad-crediticia-del-peru",
+   "publicado": "2026-05-28T12:00:00-05:00",
+   "id": "2026-05-28-01"
+  },
+  {
+   "titulo": "Efectibank inicia nueva etapa como banco con estrategia digital y cobertura nacional",
+   "resumen": "Efectibank inició oficialmente operaciones como banco tras recibir la autorización de la SBS para la conversión de Financiera Efectiva en Banco Efectiva S.A., consolidando una estrategia enfocada en transformación digital, inclusión financiera y expansión de servicios. La entidad señaló que el cambio responde a un proceso iniciado en 2021 para fortalecer capacidades tecnológicas, optimizar procesos y ampliar su propuesta de valor hacia productos como cuentas de ahorro, medios de pago y servicios financieros integrales. El nuevo banco busca posicionarse mediante un modelo híbrido que combina canales digitales con una amplia presencia física a nivel nacional. Actualmente cuenta con agencias dentro de las tiendas del Grupo EFE y más de 800 puntos de contacto aliados, lo que le permite mantener cobertura en provincias y segmentos históricamente menos atendidos por la banca tradicional. Asimismo, la estrategia apunta especialmente a jóvenes adultos, migrantes y clientes con mayores barreras de acceso financiero, reforzando la tendencia hacia modelos de banca más digitales, ágiles y centrados en experiencia de usuario",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Efectibank",
+    "Financiera Efectiva",
+    "SBS",
+    "banca digital"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/banca/nace-efectibank-banca-digital-con-alcance-nacional",
+   "publicado": "2026-05-28T12:00:00-05:00",
+   "id": "2026-05-28-02"
+  },
+  {
+   "titulo": "“Toque” iniciará marcha blanca como nueva billetera digital del sistema de cajas municipales",
+   "resumen": "La Federación Peruana de Cajas Municipales (Fepcmac) iniciará a fines de junio la marcha blanca de “Toque”, una nueva billetera digital desarrollada conjuntamente por las cajas municipales, comenzando con Caja Maynas, Caja Trujillo y Caja Huancayo. El proyecto busca fortalecer la inclusión financiera y acelerar la adopción de pagos digitales en provincias y zonas rurales, aprovechando la amplia presencia territorial de las cajas municipales. La plataforma permitirá inicialmente transferencias instantáneas, pagos QR y operaciones digitales básicas, con el objetivo de evolucionar hacia una “superaplicación financiera” que integre más servicios y productos. La iniciativa tomó cerca de dos años de desarrollo y coordinación con el BCRP y la SBS para cumplir estándares regulatorios y de seguridad. Fepcmac destacó que las cajas cuentan con más de 11 millones de clientes, 1 100 agencias y 27 000 colaboradores, lo que representa una ventaja competitiva relevante frente a otros actores digitales.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Toque",
+    "Fepcmac",
+    "cajas municipales",
+    "billetera digital"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/toque-iniciara-marcha-blanca-a-fines-de-junio-con-caja-maynas-caja-trujillo-y-caja-huancayo/",
+   "publicado": "2026-05-28T12:00:00-05:00",
+   "id": "2026-05-28-03"
+  }
+ ],
+ "fecha": "2026-05-28",
+ "generado": ""
+}

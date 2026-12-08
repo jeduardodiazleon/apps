@@ -1,0 +1,93 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Caja Arequipa busca consolidar liderazgo del sistema microfinanciero con foco en eficiencia e innovación",
+   "resumen": "Caja Arequipa reafirmó su estrategia de consolidarse como la entidad líder del sistema microfinanciero peruano, priorizando crecimiento sostenible, eficiencia operativa e innovación tecnológica. El presidente de la entidad, Carlos Rodríguez Martínez, destacó que uno de los principales retos del sector consiste en incorporar herramientas tecnológicas e inteligencia artificial sin perder la cercanía con los emprendedores y pequeños negocios, principal atributo competitivo de las microfinanzas. La entidad resaltó que actualmente cuenta con más de 230 oficinas a nivel nacional y mantiene una estrategia enfocada en crecimiento sostenido de colocaciones y captaciones, acompañado de una cartera saludable y fortalecimiento de la rentabilidad. Asimismo, advirtió sobre un entorno más competitivo, donde entidades de mayor tamaño vienen ingresando a segmentos tradicionalmente atendidos por microfinancieras, elevando riesgos de sobreendeudamiento en ciertos clientes. Frente a ello, Caja Arequipa considera que su principal fortaleza sigue siendo el conocimiento cercano del cliente y la relación directa con microempresarios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Arequipa",
+    "microfinanzas",
+    "inteligencia artificial",
+    "eficiencia operativa"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-arequipa-quiere-consolidarse-como-la-mas-grande-y-la-mejor-del-sistema/",
+   "publicado": "2026-05-25T12:00:00-05:00",
+   "id": "2026-05-25-01"
+  },
+  {
+   "titulo": "Yape profundiza expansión crediticia con micropréstamos digitales de alto costo financiero",
+   "resumen": "Yape continúa ampliando su ecosistema financiero mediante una mayor oferta de microcréditos y préstamos digitales, consolidando su estrategia de inclusión financiera y expansión de servicios dentro de su plataforma. La billetera digital del BCP ya supera los 15,9 millones de usuarios activos mensuales y viene incrementando su participación en créditos de corto plazo, incluso para personas sin historial crediticio. Sin embargo, simulaciones de financiamiento muestran que algunos micropréstamos presentan tasas efectivas anuales superiores al 100%, especialmente en créditos de ultra corto plazo bajo la modalidad “Sin Cuotas”. Por ejemplo, un préstamo de S/200 a 30 días implica una TEA aproximada de 104,3%, mientras que en plazos de 15 días la tasa supera 113%. La plataforma explica que este comportamiento responde al modelo de microcréditos digitales de corto vencimiento, donde los costos operativos y de riesgo tienen un mayor peso relativo sobre el capital prestado. Asimismo, Yape utiliza modelos analíticos basados en historial financiero, ingresos recurrentes, comportamiento de pago y uso del aplicativo mediante indicadores como el “Poder Yapero” para determinar acceso y condiciones de financiamiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "innovacion"
+   ],
+   "entidad": "Fintech",
+   "importancia": 3,
+   "etiquetas": [
+    "Yape",
+    "microcréditos digitales",
+    "TEA",
+    "inclusión financiera"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/yape-expande-sus-creditos-con-tasas-de-interes-que-superan-el-100-anual-en-microprestamos/",
+   "publicado": "2026-05-25T12:00:00-05:00",
+   "id": "2026-05-25-02"
+  },
+  {
+   "titulo": "Banca mantiene fuerte apuesta por créditos de consumo y pyme ante recuperación económica",
+   "resumen": "La banca peruana viene mostrando un mayor dinamismo en los créditos de consumo y a pequeñas empresas durante los primeros meses de 2026, impulsada por la recuperación de la economía, mejoras en el empleo y un mayor apetito de riesgo por parte de las entidades financieras. Los créditos de consumo crecieron 8% anual a marzo, su mayor expansión desde diciembre de 2023, mientras que los préstamos a mypes avanzaron 9,5%, en un contexto de crecimiento del PBI de 3,5% durante el 1T26. Diversos bancos señalaron que los resultados favorables de los portafolios y la reducción de la morosidad vienen permitiendo sostener estrategias de crecimiento rentable. Asimismo, las entidades destacan mejoras en modelos de originación, analítica y gestión de cobranzas, lo que permitió reducir el costo de riesgo y fortalecer la calidad de cartera. La mora del crédito de consumo cayó de 3,16% a 2,45% entre marzo de 2025 y marzo de 2026, mientras que en el segmento pyme se redujo de 11,3% a 8,6%.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito de consumo",
+    "crédito pyme",
+    "morosidad",
+    "apetito de riesgo"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/banca/bancos-la-resiliencia-de-los-creditos-mas-rentables-pero-tambien-de-mayor-riesgo",
+   "publicado": "2026-05-25T12:00:00-05:00",
+   "id": "2026-05-25-03"
+  },
+  {
+   "titulo": "Cooperativas captan medio millón de nuevos social impulsadas por mayor confianza",
+   "resumen": "Las cooperativas de ahorro y crédito (coopac) registraron un crecimiento de aproximadamente 500 mil nuevos socios entre enero y noviembre de 2025, impulsadas por una mayor confianza del público tras la implementación del fondo de seguro de depósitos cooperativo y el fortalecimiento de la supervisión de la SBS. El sector mostró una recuperación gradual luego de las intervenciones y depuración realizadas entre 2021 y 2023, periodo en el que más de la mitad de coopac salieron del sistema. Analistas destacan que el nuevo esquema regulatorio, junto con mayores exigencias de transparencia y control, ha contribuido a restaurar la credibilidad del sistema cooperativo. Asimismo, las altas tasas ofrecidas en depósitos a plazo entre 7% y 12% continúan atrayendo socios, especialmente en zonas rurales donde la banca tradicional mantiene menor presencia. El crecimiento se concentra principalmente en cooperativas orientadas a actividades agropecuarias y productivas, donde el modelo cooperativo sigue expandiéndose mediante relaciones de confianza y recomendaciones entre socios. Además, la mejora patrimonial del sector permitió que las coopac capitalizaran alrededor de S/341 millones entre 2022 y mediados de 2025.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "fondeo"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "cooperativas",
+    "coopac",
+    "depósitos",
+    "inclusión financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-25T12:00:00-05:00",
+   "id": "2026-05-25-04"
+  }
+ ],
+ "fecha": "2026-05-25",
+ "generado": ""
+}

@@ -1,0 +1,91 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Entidades financieras elevan tasas CTS para retener depósitos tras retiros masivos de fondos",
+   "resumen": "Bancos, cajas municipales y financieras vienen elevando las tasas de interés de las cuentas CTS para retener clientes y recuperar depósitos, luego de años de reducción de saldos producto de las liberaciones aprobadas por el Congreso desde 2021. Las tasas promedio de CTS en cajas municipales pasaron de 5.23% en 2024 a 5.73% a marzo de 2026, mientras que en financieras subieron de 5.98% a 6.52%. Asimismo, los retiros masivos redujeron los fondos CTS desde casi S/ 22,000 millones en 2021 hasta S/ 8,556 millones actualmente, disminuyendo su importancia como fuente de fondeo para las entidades financieras. Se señala que las entidades están implementando campañas de retención mediante productos combinados y mayores tasas para clientes que mantengan simultáneamente CTS, cuentas sueldo y ahorros. Además, especialistas indican que la moderación esperada en los recortes de la tasa de referencia del BCR y la incertidumbre política podrían volver a posicionar a la CTS como una fuente complementaria de fondeo dentro del sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "CTS",
+    "depósitos",
+    "tasas de interés",
+    "fondeo bancario"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-elevan-tasas-de-cuentas-cts-para-retener-a-clientes-a-quienes-les-llueven-ofertas-noticia/",
+   "publicado": "2026-05-13T12:00:00-05:00",
+   "id": "2026-05-13-01"
+  },
+  {
+   "titulo": "Crédito vehicular pierde dinamismo ante preferencia por financiamiento más flexible",
+   "resumen": "El crédito vehicular continúa mostrando señales de recuperación, aunque con menor dinamismo debido a que los consumidores estarían optando por modalidades de financiamiento más rápidas y menos burocráticas, como préstamos de libre disponibilidad y tarjetas de crédito. Mientras el crédito vehicular creció 5,2% anual en el primer trimestre de 2026, las ventas de autos livianos nuevos aumentaron 37,3% en el mismo periodo, reflejando una desaceleración relativa en el uso de financiamiento vehicular tradicional. Los procesos asociados a estos créditos como evaluación crediticia, constitución de garantías e inscripción en registros públicos elevan tiempos y costos administrativos para los usuarios. Asimismo, el número de deudores de créditos vehiculares pasó de crecer 7,9% en 2022 a 3,6% en 2023 y registró contracciones desde 2024. En paralelo, las marcas automotrices han fortalecido sus financieras propias y ofrecen esquemas más ágiles de financiamiento. También se destaca que la morosidad del crédito vehicular alcanzó 4,6% en junio de 2024 y descendió a 3,71% en marzo de 2025, aunque aún permanece por encima de niveles históricos, lo que habría llevado a las entidades financieras a adoptar criterios más conservadores en la colocación de estos préstamos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito vehicular",
+    "financiamiento automotriz",
+    "morosidad",
+    "BCRP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-13T12:00:00-05:00",
+   "id": "2026-05-13-02"
+  },
+  {
+   "titulo": "Pagos contactless ya concentran el 96% de operaciones con tarjetas en comercios",
+   "resumen": "El uso de pagos sin contacto continúa expandiéndose en el sistema de pagos peruano, al punto que el 96% de las operaciones con tarjetas en comercios ya se realiza mediante tecnología contactless, según información de Niubiz recogida por Gestión. Se destaca que Perú fue uno de los mercados que más rápidamente migró desde el uso tradicional del plástico hacia pagos sin contacto, impulsado inicialmente por cambios de comportamiento durante la pandemia y posteriormente por preferencias asociadas a rapidez y menor fricción en las operaciones. Asimismo, se señala que el 36% de las transacciones en puntos de venta corresponde a operaciones con QR vinculadas principalmente a billeteras digitales como Yape y Plin, mientras que el resto utiliza tarjetas bancarias. Especialistas indican que los consumidores priorizan mecanismos de pago más ágiles y cómodos, aunque advierten que las operaciones de mayor monto aún requieren validaciones adicionales. Pese al crecimiento de los pagos digitales, la nota resalta que el efectivo seguirá manteniendo una presencia importante debido a los altos niveles de informalidad de la economía peruana, ya que muchos comercios aún prefieren operar fuera del radar tributario.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "pagos digitales",
+    "contactless",
+    "billeteras digitales",
+    "Yape"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/pagos-con-tarjetas-peruanos-dejan-miedos-y-un-96-de-operaciones-son-sin-contacto-cuando-saltan-alarmas-noticia/",
+   "publicado": "2026-05-13T12:00:00-05:00",
+   "id": "2026-05-13-03"
+  },
+  {
+   "titulo": "Compartamos Banco proyecta superar S/ 300 millones en utilidades impulsado por expansión crediticia y mejora de cartera",
+   "resumen": "Compartamos Banco informó que proyecta superar los S/ 300 millones en utilidades al cierre de 2026, luego de registrar ganancias netas por S/ 83,8 millones en el primer trimestre, cifra superior en 154% respecto al mismo periodo del año previo. La entidad señaló que su cartera de créditos superó los S/ 4 800 millones, con un crecimiento anual de 15%, mientras que el número de clientes de crédito superó el millón de usuarios. Asimismo, el banco destacó la reducción de su morosidad a 4,33% y la disminución del costo de riesgo desde niveles cercanos a 9,8% hasta 7,6%, atribuida a una gestión más rigurosa de evaluación y cobranza. Compartamos también reportó un ratio de capital global de 23,5% y depósitos superiores a S/ 3 200 millones, junto con una mayor participación de cuentas de ahorro dentro de su estructura de fondeo. En materia digital, indicó que el 84% de las operaciones ya se realiza por canales digitales y que BIM superó los 2 millones de usuarios y 14 millones de transacciones mensuales. Además, la entidad resaltó el rol del crédito grupal como herramienta de inclusión financiera, segmento que representa el 70% de sus clientes, y señaló que durante el primer trimestre reincorporó a más de 26 000 personas al sistema financiero formal.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Compartamos Banco",
+    "microfinanzas",
+    "utilidades",
+    "morosidad"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/compartamos-banco-proyecta-superar-los-s-300-millones-en-utilidades-al-cierre-del-2026/",
+   "publicado": "2026-05-13T12:00:00-05:00",
+   "id": "2026-05-13-04"
+  }
+ ],
+ "fecha": "2026-05-13",
+ "generado": ""
+}

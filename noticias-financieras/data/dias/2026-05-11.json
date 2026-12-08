@@ -1,0 +1,70 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Finanzas abiertas impulsarán cambios estructurales en el sistema financiero peruano",
+   "resumen": "La publicación de la hoja de ruta de finanzas abiertas por parte de la SBS marca un punto de quiebre para el sistema financiero peruano, al establecer un modelo de intercambio de datos financieros entre instituciones que permitirá desarrollar servicios más personalizados, interoperables y digitales, según especialistas de EY Perú. El esquema tomará como referencia experiencias de países como Reino Unido y Brasil y requerirá que las entidades financieras inicien procesos de adecuación tecnológica, operativa y de gobernanza durante 2026 y 2027. Asimismo, la implementación se realizará de forma progresiva entre 2027 y 2028, comenzando con modelos de Banking as a Service (BaaS), lo que permitiría habilitar servicios antes de completar plenamente el ecosistema de finanzas abiertas. La iniciativa busca fortalecer nuevos modelos de negocio, mejorar la experiencia del usuario y acelerar la transformación digital del sistema financiero peruano.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "finanzas abiertas",
+    "open finance",
+    "SBS",
+    "interoperabilidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-11T12:00:00-05:00",
+   "id": "2026-05-11-01"
+  },
+  {
+   "titulo": "Cajas municipales registran fuerte recuperación de utilidades y proyectan un 2026 más favorable",
+   "resumen": "Las cajas municipales iniciaron el 2026 con una fuerte mejora en resultados financieros, registrando utilidades netas por S/ 339,5 millones en el primer trimestre, lo que representó un crecimiento de 179% respecto al mismo periodo de 2025, mientras que el ROE del sistema se elevó de 10,4% a 20,3%, según datos de la SBS. El desempeño estuvo impulsado por un mayor dinamismo en créditos especialmente hacia mypes, mejoras en evaluación de riesgo, reducción de provisiones por menor morosidad y menores costos de fondeo tras los recortes de tasas del BCR. Asimismo, las cajas reforzaron ingresos mediante venta de seguros, estrategias activas de precios y mayor digitalización de procesos, contribuyendo a mejorar eficiencia operativa. Pese a riesgos asociados al contexto político, tensiones geopolíticas y eventos climáticos, las entidades mantienen perspectivas optimistas y proyectan un cierre de 2026 incluso mejor que el favorable desempeño observado en 2025.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "cajas municipales",
+    "ROE",
+    "utilidades",
+    "microfinanzas"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/microfinanzas/cajas-municipales-los-factores-que-explican-el-fuerte-crecimiento-de-sus-utilidades",
+   "publicado": "2026-05-11T12:00:00-05:00",
+   "id": "2026-05-11-02"
+  },
+  {
+   "titulo": "SBS propone ampliar exigencias de gobierno corporativo y gestión de riesgos a todo el conglomerado financiero",
+   "resumen": "La SBS puso en consulta pública un proyecto normativo que busca fortalecer los estándares de gobierno corporativo y gestión integral de riesgos en grupos financieros y conglomerados supervisados, ampliando las obligaciones regulatorias hacia todas las empresas que conforman estos grupos, incluso aquellas no supervisadas directamente. La propuesta modifica el Reglamento de Gobierno Corporativo y Gestión Integral de Riesgos y establece que las entidades responsables de reportar información consolidada deberán garantizar que todas las compañías del conglomerado adopten prácticas alineadas con los estándares regulatorios de la SBS. Asimismo, el proyecto incorpora definiciones de “grupo financiero” y “grupo consolidable”, alineadas con el marco de supervisión consolidada vigente, y busca reforzar controles internos, prevención de riesgos y estabilidad financiera bajo criterios más cercanos a estándares internacionales. De aprobarse, las nuevas disposiciones entrarían en vigencia el 1 de enero de 2027, otorgando un periodo de adecuación para los grupos empresariales supervisados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "gobierno corporativo",
+    "gestión de riesgos",
+    "supervisión consolidada"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-propone-reforzar-reglas-de-gobierno-corporativo-y-gestion-de-riesgos-en-grupos-financieros/",
+   "publicado": "2026-05-11T12:00:00-05:00",
+   "id": "2026-05-11-03"
+  }
+ ],
+ "fecha": "2026-05-11",
+ "generado": ""
+}

@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Advierten elevada concentración de créditos del Banco de la Nación en Petroperú y potencial impacto sobre solvencia",
+   "resumen": "Especialistas y agencias calificadoras advirtieron sobre el elevado nivel de exposición crediticia del Banco de la Nación (BN) a Petroperú, luego de que el financiamiento otorgado a la petrolera estatal alcanzara aproximadamente el 18,3% de la cartera crediticia del banco y cerca de 1,8 veces su capital social. Moody’s señaló que la operación representa un importante riesgo de concentración, considerando además el deterioro financiero de Petroperú, cuyos problemas patrimoniales y pérdidas acumuladas han debilitado su perfil crediticio. El préstamo directo para capital de trabajo asciende a US$ 1 000 millones y equivale también a cerca del 8,9% de los depósitos captados por el BN. Aunque el financiamiento cuenta con garantía estatal y fue reprogramado hasta 2028, analistas advierten que un eventual incumplimiento podría obligar al banco estatal a elevar provisiones, afectar su rentabilidad y deteriorar su clasificación de riesgo. Asimismo, se resaltó que la alta rotación de directorios y funcionarios públicos viene debilitando el gobierno corporativo tanto de Petroperú como del propio Banco de la Nación, generando riesgos adicionales sobre la estabilidad estratégica y gestión institucional.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco de la Nación",
+    "Petroperú",
+    "riesgo de concentración",
+    "Moody’s"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/moodys-alerta-elevada-deuda-de-petroperu-con-banco-de-la-nacion-esta-en-riesgo-el-bn-noticia/",
+   "publicado": "2026-05-22T12:00:00-05:00",
+   "id": "2026-05-22-01"
+  },
+  {
+   "titulo": "SBS autoriza conversión de Financiera Efectiva en banco y refuerza competencia en créditos minoristas",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP (SBS) autorizó la conversión de Financiera Efectiva S.A. en Banco Efectiva S.A., entidad que operará comercialmente bajo la marca “Efectibank”. La institución cuenta con una cartera de créditos superior a S/ 1 300 millones y más de 260 000 clientes, manteniendo su enfoque en créditos minoristas y desarrollo de productos pasivos. Durante el proceso de evaluación, la SBS consideró aspectos vinculados a la viabilidad del modelo de negocio, experiencia de accionistas y directivos, así como el cumplimiento de requerimientos prudenciales de solvencia y gestión integral de riesgos. Banco Efectiva iniciará operaciones apoyándose en la red comercial del Grupo EFE, incluyendo presencia dentro de tiendas Efe, La Curacao y Motocorp, además de más de 800 puntos aliados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco Efectiva",
+    "Financiera Efectiva",
+    "SBS",
+    "conversión bancaria"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-05-22T12:00:00-05:00",
+   "id": "2026-05-22-02"
+  }
+ ],
+ "fecha": "2026-05-22",
+ "generado": ""
+}

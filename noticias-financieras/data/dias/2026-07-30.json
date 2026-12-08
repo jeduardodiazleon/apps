@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Caja Cusco aumenta capital en S/ 79,4 millones al aprovechar utilidades",
+   "resumen": "Caja Cusco aumentó su capital social en S/ 79,4 millones mediante la capitalización de utilidades del ejercicio 2025, elevando su capital total a S/ 631,4 millones, íntegramente suscrito por su único accionista, la Municipalidad del Cusco. En paralelo, la entidad aprobó la potencial incorporación de BID Invest como socio estratégico minoritario, con el objetivo de fortalecer el patrimonio, aumentar la capacidad de financiamiento, modernizar procesos e impulsar la transformación digital. El año pasado, la caja incrementó su utilidad neta en 47,2% hasta S/ 160 millones, impulsada por la reducción de costos financieros tras reestructurar sus fuentes de fondeo y menores gastos de provisiones, y emitió bonos subordinados por S/ 100 millones a través del mercado de capitales destinados a productos sostenibles como préstamos a emprendedoras. Al cierre de 2025, sus activos totalizaron S/ 7 561 millones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Cusco",
+    "capitalización",
+    "utilidades",
+    "BID Invest"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-07-30T12:00:00-05:00",
+   "id": "2026-07-30-01"
+  },
+  {
+   "titulo": "Cajas buscan protegerse con seguros de lluvias e inundaciones que traerá El Niño",
+   "resumen": "Ante la amenaza del Fenómeno El Niño cuyo impacto el BCRP cuantifica en 0,7 puntos porcentuales del PBI este año las cajas municipales, especialmente las del norte del país, evalúan contratar seguros paramétricos que les inyectarían liquidez automáticamente si la morosidad de su cartera se eleva por el aumento de precipitaciones. Estos seguros funcionan mediante un parámetro preestablecido (lluvias, sequías, terremotos) que al activarse obliga a la aseguradora a pagar un monto específico sin necesidad de inspección previa ni acreditación de daños, lo que los hace más ágiles que los seguros tradicionales. La SBS está por publicar la reglamentación que facilitará la comercialización de seguros paramétricos entre clientes particulares, ya que actualmente solo existe cobertura para empresas. Una caja municipal ya adquirió un seguro paramétrico con Mapfre activable ante terremotos, y el objetivo es comercializar estas pólizas a cajas en los próximos meses antes del próximo período de lluvias, aunque los seguros para personas recién saldrían con fuerza en 2027.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "seguros paramétricos",
+    "El Niño",
+    "cajas municipales",
+    "riesgo climático"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fenomeno-el-nino-personas-podran-protegerse-de-terremotos-y-lluvias-con-seguros-mas-faciles-como-funcionan-noticia/",
+   "publicado": "2026-07-30T12:00:00-05:00",
+   "id": "2026-07-30-02"
+  }
+ ],
+ "fecha": "2026-07-30",
+ "generado": ""
+}

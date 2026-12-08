@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Se acelerarán créditos para personas que se pongan al día en sus pagos",
+   "resumen": "La SBS redujo el plazo máximo para que las entidades financieras presenten el Reporte Crediticio de Deudores (RCD), pasando de 15 días a 13 días desde la información de noviembre próximo, y a 10 días a partir de mayo de 2027, con el objetivo de reducir la brecha entre la situación real del cliente y la información disponible para evaluarlo. El mayor impacto se concentrará en quienes hayan mejorado recientemente su situación crediticia —cancelando deudas, reduciendo obligaciones o poniéndose al día— pues verán reflejados esos cambios más rápidamente en el RCC sin necesidad de presentar documentación adicional. Actualmente, las entidades recién cuentan con el reporte consolidado actualizado alrededor del día 25 de cada mes, generando una \"ceguera\" de 10 días respecto a cambios ocurridos entre un mes y otro. La medida también beneficia a entidades financieras y fintech, al permitirles tomar mejores decisiones de crédito, mejorar acciones de recuperación y reducir el impacto de las asimetrías de información sobre provisiones de cartera.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "SBS",
+   "importancia": 5,
+   "etiquetas": [
+    "SBS",
+    "RCD",
+    "Reporte Crediticio de Deudores",
+    "RCC"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-07-16T12:00:00-05:00",
+   "id": "2026-07-16-01"
+  },
+  {
+   "titulo": "Credicorp bancarizó a 7 millones a través de Yape y BCP",
+   "resumen": "Entre 2020 y mayo de 2026, Credicorp incorporó a 7 millones de personas al sistema financiero a través de Yape y las cuentas de ahorro del BCP, sustentado en un enfoque que prioriza el uso activo y sostenido de servicios financieros más allá del acceso inicial. Desde 2022, 1.3 millones de personas accedieron por primera vez a un crédito formal a través de Yape, de las cuales más del 41% fueron mujeres. En el frente de mipymes, el grupo desembolsó S/ 23 535 millones en créditos pyme desde BCP y S/ 16 257 millones desde Mibanco en 2025, mientras que más de 1.4 millones de emprendedores accedieron a microcréditos vía Yape. La estrategia también incorpora un modelo de inclusión territorial en zonas alejadas y periurbanas, donde un piloto en Cusco incrementó en 15 puntos porcentuales la confianza territorial y generó un crecimiento de 37% en nuevas afiliaciones a Yape.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Credicorp",
+    "Yape",
+    "BCP",
+    "Mibanco"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-07-16T12:00:00-05:00",
+   "id": "2026-07-16-02"
+  }
+ ],
+ "fecha": "2026-07-16",
+ "generado": ""
+}

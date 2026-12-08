@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Menores de 16 a 18 años podrían administrar cuentas de ahorro sin autorización permanente de sus padres",
+   "resumen": "La Comisión de Economía del Congreso aprobó un dictamen que busca ampliar el acceso de los adolescentes de 16 a 18 años al sistema financiero formal, permitiéndoles abrir cuentas de ahorro y dinero electrónico bajo supervisión regulatoria de la SBS. La propuesta establece que la apertura de la cuenta requerirá una autorización inicial del representante legal; sin embargo, una vez otorgada, los adolescentes podrán administrar directamente sus fondos, realizar depósitos y retiros dentro de los límites y condiciones que establezca la regulación. La iniciativa busca promover la inclusión financiera de aproximadamente 1,5 millones de adolescentes en ese rango de edad, de los cuales cerca del 70% ahorra actualmente de manera informal y una proporción importante ya utiliza billeteras digitales para pagos y transferencias. Asimismo, el dictamen contempla cuentas especiales para jóvenes con empleo formal, facilitando el depósito directo de remuneraciones a través del sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "inclusión financiera",
+    "adolescentes",
+    "cuentas de ahorro",
+    "dinero electrónico"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/congreso-autoriza-apertura-y-administracion-de-cuentas-bancarias-de-menores-de-edad-noticia/",
+   "publicado": "2026-06-11T12:00:00-05:00",
+   "id": "2026-06-11-01"
+  },
+  {
+   "titulo": "Cuatro principales bancos prueban pagos realizados mediante agentes de inteligencia artificial",
+   "resumen": "BBVA, BCP, Scotiabank e Interbank participan en pruebas controladas para habilitar compras y pagos iniciados por agentes de inteligencia artificial, como parte de un programa impulsado por Visa para evaluar el denominado comercio agéntico. Las pruebas buscan validar procesos de pago, mecanismos de seguridad y experiencias de compra donde un agente de IA actúe siguiendo instrucciones previamente definidas por el usuario, como buscar productos, comparar precios y ejecutar transacciones autorizadas. Según el reporte, los pilotos se desarrollan en entornos controlados y con comercios seleccionados, con el objetivo de generar confianza antes de una implementación más amplia. Las entidades financieras consideran que este tipo de soluciones podría transformar el comercio electrónico al automatizar parte del proceso de compra, manteniendo mecanismos de control y validación por parte de los usuarios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "inteligencia artificial",
+    "comercio agéntico",
+    "pagos digitales",
+    "Visa"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-06-11T12:00:00-05:00",
+   "id": "2026-06-11-02"
+  }
+ ],
+ "fecha": "2026-06-11",
+ "generado": ""
+}

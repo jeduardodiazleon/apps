@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Proempresa aumenta capital social hasta por S/ 5,3 millones",
+   "resumen": "Financiera Proempresa comunicó a la SMV el resultado de la segunda rueda de suscripción de acciones correspondiente a su proceso de aumento de capital social hasta por S/ 5.3 millones, aprobado por el Directorio en mayo de 2025 en ejercicio de facultades delegadas por la junta general extraordinaria de accionistas. La operación busca reforzar la base patrimonial de la entidad, mantener el crecimiento de la cartera de créditos y cumplir con los requerimientos regulatorios de solvencia en un contexto de recuperación del crédito y mayores exigencias prudenciales. Un mayor patrimonio también amplía la capacidad de Proempresa para atender la demanda de financiamiento de micro y pequeñas empresas, segmento al que orienta principalmente sus préstamos, y le otorga mayor respaldo para absorber potenciales riesgos derivados de su actividad crediticia.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "microfinanzas"
+   ],
+   "entidad": "Financieras",
+   "importancia": 4,
+   "etiquetas": [
+    "Proempresa",
+    "capital social",
+    "aumento de capital",
+    "solvencia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-07-21T12:00:00-05:00",
+   "id": "2026-07-21-01"
+  },
+  {
+   "titulo": "Infinance XP pasa a pérdidas en primer semestre tras asumir costos de su transformación corporativa",
+   "resumen": "Infinance XP (antes Financiera Oh!) registró una pérdida neta de S/ 1,4 millones en el primer semestre de 2026, reviriendo la utilidad de S/ 11,4 millones obtenida en el mismo período de 2025, pese a que los ingresos por intereses crecieron 9,8% hasta S/ 266 millones y las provisiones se redujeron 10,2%. El deterioro fue ocasionado por un incremento de 39,1% en los gastos administrativos hasta S/ 215,9 millones, principalmente por consultorías, campañas de posicionamiento de la nueva marca e implementación tecnológica, elevando el ratio de eficiencia de 51% a 64,7%. En el frente operativo, la cartera bruta creció 5,6% hasta S/ 1 903,8 millones, la morosidad mejoró de 4,03% a 3,81% y la estructura de fondeo se diversificó, reduciendo adeudos interbancarios en 63,6% e incrementando las emisiones de valores en 33%. El patrimonio se fortaleció hasta S/ 392,6 millones gracias a una inyección de capital de S/ 20 millones por parte de los accionistas.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad",
+    "rentabilidad"
+   ],
+   "entidad": "Financieras",
+   "importancia": 3,
+   "etiquetas": [
+    "Infinance XP",
+    "Financiera Oh!",
+    "cambio de marca",
+    "transformación corporativa"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/infinance-xp-pasa-a-perdidas-en-primer-semestre-tras-asumir-costos-de-su-transformacion-corporativa/",
+   "publicado": "2026-07-21T12:00:00-05:00",
+   "id": "2026-07-21-02"
+  },
+  {
+   "titulo": "Open finance aumentaría el acceso al crédito de independientes y mypes",
+   "resumen": "Un documento de diagnóstico elaborado por la SBS, que recoge la opinión de bancos, aseguradoras, cooperativas, fintech y proveedores tecnológicos, revela que el futuro sistema de open finance en el Perú permitirá mejorar el análisis de riesgo crediticio y ampliar el acceso al financiamiento de trabajadores independientes, personas con escaso historial crediticio y mypes, segmentos que actualmente no cuentan con recibos por honorarios, estados financieros formales ni ingresos fijos que sustenten solicitudes bajo criterios tradicionales. El uso de data transaccional permitirá construir modelos de riesgo más precisos, reflejar mejor el nivel de riesgo individual en las tasas y diseñar productos con plazos de pago adaptados al perfil del deudor. Sin embargo, el nivel de preparación tecnológica es heterogéneo: mientras las entidades de mayor tamaño ya cuentan con capacidades avanzadas en APIs y protección de datos, las microfinancieras y fintech deberán realizar inversiones para alcanzar los estándares que exigirá el nuevo esquema de intercambio de información.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "open finance",
+    "finanzas abiertas",
+    "SBS",
+    "inclusión financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/trabajadores-independientes-por-fin-tendran-acceso-a-bancos-que-sistema-abrira-puertas-noticia/",
+   "publicado": "2026-07-21T12:00:00-05:00",
+   "id": "2026-07-21-03"
+  }
+ ],
+ "fecha": "2026-07-21",
+ "generado": ""
+}

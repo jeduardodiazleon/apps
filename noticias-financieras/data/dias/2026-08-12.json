@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Más del 50% de los créditos a personas ahora son digitales",
+   "resumen": "Por primera vez los préstamos otorgados por canales virtuales superan a los desembolsados físicamente en el sistema financiero peruano, impulsados principalmente por el crecimiento de los microcréditos a través de billeteras móviles, que aumentaron sostenidamente entre 2023 y 2025 por ser más rápidos y de menor monto. La bancarización retomó terreno positivo desde 2024 con un crecimiento de 15,6%, acelerándose a 25,1% a diciembre de 2025, superando los niveles prepandemia. Los microcréditos digitales utilizan el historial de movimientos y transacciones de los usuarios para construir perfiles crediticios y determinar líneas de crédito, reduciendo costos operativos y facilitando el análisis del comportamiento financiero. La SBS considera que esta tendencia se profundizará con el ingreso de nuevos actores digitales y el desarrollo de finanzas abiertas, contribuyendo además a incorporar nuevos deudores al sistema financiero, especialmente en zonas con menor presencia física de entidades financieras.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "crédito digital",
+    "billeteras digitales",
+    "microcréditos",
+    "bancarización"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/mas-del-50-de-creditos-a-personas-ahora-son-digitales-por-que-llueven-ofertas-a-clientes-noticia/",
+   "publicado": "2026-08-12T12:00:00-05:00",
+   "id": "2026-08-12-01"
+  },
+  {
+   "titulo": "Caja Ica acelera su transformación para ofrecer una experiencia financiera más ágil y cercana",
+   "resumen": "Caja Ica consolida una nueva etapa de transformación institucional centrada en la optimización de procesos, la digitalización de servicios y el desarrollo de analítica de datos, con el objetivo de ofrecer soluciones financieras más ágiles y accesibles para microempresarios, emprendedores y familias. La estrategia se sustenta en la atomización del riesgo crediticio para mantener una cartera ampliamente diversificada, reducir tiempos de atención y ampliar el acceso al financiamiento a nivel nacional. En paralelo, la entidad fortalece la cultura del ahorro como herramienta de estabilidad económica para los hogares e implementa nuevos modelos de negocio con canales alternativos de atención que eliminan barreras de acceso al sistema financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Ica",
+    "transformación digital",
+    "microfinanzas",
+    "inclusión financiera"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-ica-acelera-su-transformacion-para-ofrecer-una-experiencia-financiera-mas-agil-y-cercana/",
+   "publicado": "2026-08-12T12:00:00-05:00",
+   "id": "2026-08-12-02"
+  }
+ ],
+ "fecha": "2026-08-12",
+ "generado": ""
+}

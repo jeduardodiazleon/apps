@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Mayor ahorro y liquidez amplían la capacidad para financiar inversión privada con recursos locales",
+   "resumen": "El aumento del ahorro interno y de la liquidez está generando una mayor disponibilidad de recursos en el sistema financiero y en las empresas, lo que podría respaldar una aceleración de la inversión privada sin necesidad de recurrir en la misma magnitud a financiamiento externo. En el segundo trimestre de 2026, la brecha externa ahorro-inversión alcanzó 4,5% del PBI y acumuló 11 trimestres en terreno positivo, mientras que el ahorro interno aumentó en 2 puntos del PBI respecto al año anterior y la inversión privada se ubicó alrededor de 17% del PBI. Entre el segundo trimestre de 2025 y 2026, la liquidez del sistema financiero pasó de 43% a 45% del PBI, con aumentos tanto en moneda nacional como extranjera, y en las empresas bancarias el stock de liquidez subió de S/ 364 763 millones en julio de 2025 a S/ 406 595 millones un año después. El mayor flujo de depósitos también ha llevado a entidades como BBVA Perú y Banco Pichincha a reducir la necesidad de realizar emisiones para financiar el crecimiento del crédito, mientras empresas de sectores como minería, pesca y agroexportación mantienen excedentes de caja en depósitos e instrumentos de bajo riesgo. No obstante, la materialización de una mayor inversión dependerá también de factores como la confianza empresarial, las perspectivas de rentabilidad y un entorno que facilite la ejecución de proyectos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "ahorro interno",
+    "liquidez",
+    "inversión privada",
+    "depósitos"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/economia-finanzas/macroeconomia/ahorro-y-liquidez-el-colchon-que-podria-acelerar-la-inversion-privada",
+   "publicado": "2026-08-31T12:00:00-05:00",
+   "id": "2026-08-31-01"
+  },
+  {
+   "titulo": "Alfin Banco aumenta su capital social a S/ 290 millones y refuerza su estrategia hacia banca empresa",
+   "resumen": "El Directorio de Alfin Banco aprobó un aumento de capital mediante aportes dinerarios por S/ 15 millones y la emisión de 31 269 265 acciones clase A y 4 843 653 acciones clase B, con lo que el capital social de la entidad se incrementó en S/ 36,1 millones hasta alcanzar S/ 290,3 millones. El banco, que forma parte del Grupo Coril desde 2022, viene diversificando su modelo de negocio desde una orientación principalmente enfocada en consumo hacia una mayor participación en banca empresa, con el objetivo de reducir la concentración de riesgos y construir una estructura más sostenible. A junio de 2026, Alfin registró una tasa de morosidad de 2,93%, frente a 3,85% un año antes, mientras que su ROE se elevó a 13,79%, desde 3,79% en junio de 2025.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Alfin Banco",
+    "aumento de capital",
+    "capital social",
+    "Grupo Coril"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-08-31T12:00:00-05:00",
+   "id": "2026-08-31-02"
+  }
+ ],
+ "fecha": "2026-08-31",
+ "generado": ""
+}

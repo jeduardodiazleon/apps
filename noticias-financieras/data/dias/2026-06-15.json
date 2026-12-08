@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Coopac Santa Isabel inicia expansión en Lima con enfoque en digitalización y microemprendimientos",
+   "resumen": "La Cooperativa de Ahorro y Crédito Santa Isabel anunció el inicio de operaciones en Lima como parte de su estrategia de crecimiento nacional. La entidad, que cuenta con más de 250 000 socios en el norte del país, proyecta incorporar 20 mil nuevos socios en la capital durante su primer año de operación y alcanzar presencia en siete distritos antes de finalizar 2026. Su modelo de negocio se basa en crédito grupal orientado principalmente a microemprendedores, donde aproximadamente el 90% de los socios son mujeres. La cooperativa destacó que su expansión se sustenta en procesos de desembolso 100% digitales, capacitación continua del personal y acompañamiento permanente a los socios mediante educación financiera y servicios complementarios. Asimismo, la entidad busca fortalecer la confianza en el sector cooperativo en un contexto marcado por recientes intervenciones y procesos de liquidación de algunas.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "innovacion"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "cooperativas",
+    "Santa Isabel",
+    "microfinanzas",
+    "inclusión financiera"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/santa-isabel-inicia-su-expansion-en-lima-y-apunta-a-sumar-20000-socios-en-su-primer-ano/",
+   "publicado": "2026-06-15T12:00:00-05:00",
+   "id": "2026-06-15-01"
+  },
+  {
+   "titulo": "Mibanco impulsa la banca conversacional y proyecta multiplicar por siete su cartera de créditos vía WhatsApp",
+   "resumen": "Mibanco informó que su estrategia de banca conversacional a través de WhatsApp continúa consolidándose como un canal relevante para la atención y colocación de productos financieros dirigidos a microempresarios. Desde su lanzamiento, alrededor de 240 000 clientes han interactuado con la plataforma, de los cuales 11 000 se enrolaron para realizar transacciones. Asimismo, el banco ha colocado 5 000 créditos con un monto promedio de S/ 1 500, alcanzando una cartera de aproximadamente S/ 7 millones, además de abrir 7 000 cuentas de ahorro por un total de S/ 4 millones. Para 2026, la entidad proyecta llegar a un millón de clientes interactuando mediante WhatsApp y alcanzar 37 000 créditos desembolsados, con una cartera estimada de S/ 55 millones. Entre las nuevas funcionalidades previstas destacan pagos mediante QR, pago de servicios, pago de haberes y la evaluación de un marketplace para microempresarios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Mibanco",
+    "WhatsApp",
+    "banca conversacional",
+    "microfinanzas"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/microfinanzas/mibanco-queremos-colocar-37000-creditos-por-whatsapp",
+   "publicado": "2026-06-15T12:00:00-05:00",
+   "id": "2026-06-15-02"
+  },
+  {
+   "titulo": "Acceso al crédito alcanza su mayor nivel en una década impulsado por canales digitales y préstamos de bajo monto",
+   "resumen": "El sistema financiero peruano registró un importante avance en inclusión financiera durante 2025. Según información del BCR y la SBS, el número de deudores alcanzó los 9 millones de personas, equivalente al 49,1% de la población económicamente activa (PEA), el nivel más alto desde 2015. El crecimiento estuvo impulsado principalmente por créditos de consumo de bajo monto otorgados a través de canales digitales como billeteras electrónicas y WhatsApp. Durante 2025, el ingreso de nuevos usuarios al sistema financiero aumentó 25%, mientras que en los últimos dos años el número de deudores de consumo creció 33%. Destaca especialmente el segmento de créditos de libre disponibilidad menores a S/500, cuyos usuarios se multiplicaron por seis en dicho período. Entidades como Yape, Mibanco, Compartamos y Alfin Banco han utilizado herramientas digitales, análisis de datos y metodologías de crédito grupal para ampliar el acceso al financiamiento entre personas sin historial crediticio y pequeños emprendedores.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "inclusión financiera",
+    "crédito digital",
+    "deudores",
+    "billeteras digitales"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://semanaeconomica.com/index.php/economia-finanzas/banca/acceso-al-credito-las-razones-del-acelerado-ingreso-de-nuevos-deudores-al-sistema-financiero",
+   "publicado": "2026-06-15T12:00:00-05:00",
+   "id": "2026-06-15-03"
+  }
+ ],
+ "fecha": "2026-06-15",
+ "generado": ""
+}

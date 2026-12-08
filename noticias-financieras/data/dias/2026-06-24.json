@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS acorta plazo de envío de información sobre deudores",
+   "resumen": "La SBS dispuso reducir progresivamente el plazo máximo para que las entidades financieras presenten el Reporte Crediticio de Deudores (RCD), actualmente fijado en 15 días calendario posteriores al cierre de cada mes. Según la resolución emitida, el plazo se reducirá a 13 días a partir de la información de noviembre de 2026, y a 10 días desde el recibo de datos de mayo de 2027. La medida busca que los usuarios accedan de forma más oportuna al reporte de deudas emitido por la SBS y que las entidades financieras cuenten con información más actualizada al momento de evaluar solicitudes de crédito. El RCD es el registro mensual que consolida datos detallados de los créditos y comportamiento de pago de los clientes del sistema financiero, siendo puesto a disposición de entidades financieras, centrales privadas de riesgo y el público en general.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "RCD",
+    "Reporte Crediticio de Deudores",
+    "información crediticia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/sbs-reduce-plazo-para-reportar-posicion-crediticia-de-deudores-del-sistema-financiero-noticia/",
+   "publicado": "2026-06-24T12:00:00-05:00",
+   "id": "2026-06-24-01"
+  }
+ ],
+ "fecha": "2026-06-24",
+ "generado": ""
+}
