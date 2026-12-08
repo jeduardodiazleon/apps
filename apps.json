@@ -89,6 +89,23 @@
       "imagen": "tipo-cambio/assets/portada.webp",
       "ruta": "tipo-cambio/",
       "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/tipo-cambio"
+    },
+    {
+      "orden": 5,
+      "nombre": "Pulso Financiero",
+      "resumen": "Boletín diario y automático con las noticias del sistema financiero peruano (banca, cajas, cooperativas, SBS, BCRP y fintech), resumidas con IA.",
+      "categoria": "ia",
+      "etiquetas": [
+        "Noticias",
+        "IA",
+        "Sistema financiero",
+        "Automático"
+      ],
+      "estado": "beta",
+      "destacada": false,
+      "imagen": "noticias-financieras/assets/portada.webp",
+      "ruta": "noticias-financieras/",
+      "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/noticias-financieras"
     }
   ]
 }
