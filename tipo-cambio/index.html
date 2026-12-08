@@ -189,7 +189,7 @@ footer p{margin:6px 0}
         <select id="casa-sel"><option value="">+ Comparar una casa…</option></select>
       </div>
       <div class="chart-box"><canvas id="chart"></canvas></div>
-      <div class="legend-note">La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 6 h entre actualizaciones).</div>
+      <div class="legend-note">La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora.</div>
     </div>
   </section>
 
@@ -203,6 +203,7 @@ footer p{margin:6px 0}
 
   <footer>
     <p><b>Aviso:</b> información referencial obtenida automáticamente (web scraping) de las páginas públicas de cada casa de cambio, aproximadamente cada hora. Puede contener errores o retrasos y no reemplaza la cotización oficial de cada empresa. No constituye asesoría financiera ni recomendación de compra o venta.</p>
+    <p>Los días sin lectura propia en el historial se completaron con el tipo de cambio del sistema bancario publicado por el BCRP más el margen habitual de cada casa.</p>
     <p>Las señales de “buen momento” solo comparan el precio actual con su propio historial reciente; no predicen movimientos futuros.</p>
     <p id="gen"></p>
   </footer>
@@ -341,7 +342,7 @@ function renderAlertas() {
 }
 
 /* ---------- Gráfico ---------- */
-const GAP = 6 * 36e5;
+const GAP = 4 * 864e5;
 const gapDash = ctx => (ctx.p1.parsed.x - ctx.p0.parsed.x > GAP ? [5, 5] : undefined);
 function renderChart() {
   const ag = D.agregado.map(r => ({t: lima(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
@@ -401,6 +402,10 @@ renderApoyo();
 fetch("data/tc.json?v=" + Date.now()).then(r => r.json()).then(d => {
   D = d;
   Object.keys(D.series).sort().forEach(c => $("casa-sel").insertAdjacentHTML("beforeend", `<option value="${c}">${c}</option>`));
+  // Si hay pocos datos en los últimos 7 días, abrir el gráfico en "Todo"
+  const finT = lima(D.agregado[D.agregado.length - 1][0]).getTime();
+  const n7 = D.agregado.filter(r => lima(r[0]).getTime() >= finT - 7 * 864e5).length;
+  if (n7 < 24) { rangoDias = 0; [...$("rango").children].forEach(x => x.classList.toggle("on", x.dataset.d === "0")); }
   renderKpis(); renderTabla(); renderAlertas(); renderChart();
   $("gen").textContent = "Datos generados: " + hora(D.generado) + " (hora Lima).";
 }).catch(err => {
