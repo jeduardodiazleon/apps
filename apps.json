@@ -86,6 +86,7 @@
       ],
       "estado": "beta",
       "destacada": false,
+      "imagen": "tipo-cambio/assets/portada.webp",
       "ruta": "tipo-cambio/",
       "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/tipo-cambio"
     }
