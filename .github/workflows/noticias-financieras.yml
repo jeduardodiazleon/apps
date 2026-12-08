@@ -1,0 +1,47 @@
+name: "Pulso Financiero: noticias del día"
+
+on:
+  schedule:
+    - cron: "41 12 * * *"   # todos los días 07:41 hora Lima (12:41 UTC). GitHub puede retrasarlo unos minutos.
+  workflow_dispatch:        # botón "Run workflow" para correrlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias-financieras
+  cancel-in-progress: false
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: noticias-financieras/scripts/requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r noticias-financieras/scripts/requirements.txt
+
+      - name: Recolectar y resumir noticias
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python noticias-financieras/scripts/actualizar_noticias.py
+
+      - name: Publicar
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noticias-financieras/data
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Pulso Financiero: noticias $(TZ=America/Lima date '+%Y-%m-%d')"
+            git pull --rebase
+            git push
+          fi
