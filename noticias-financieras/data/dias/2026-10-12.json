@@ -1,0 +1,51 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS autoriza el ingreso de BID Invest como accionista de Caja Cusco",
+   "resumen": "La SBS autorizó la modificación de los artículos 5, 7 y 9 del estatuto social de Caja Cusco y emitió opinión favorable para la incorporación de BID Invest como accionista de la entidad, mediante la Resolución N.° 02470-2026. La operación había sido aprobada inicialmente por la Junta General de Accionistas el 30 de abril de 2026 y contempla un aumento de capital de hasta S/ 65 millones, mediante el cual BID Invest podría adquirir hasta el 7,5% de las acciones representativas del capital social de la caja municipal. La autorización permite avanzar con la implementación de la transacción y con los documentos contractuales aprobados por el directorio en agosto, aunque la comunicación no precisa el monto definitivo a desembolsar, el precio de suscripción ni confirma que el ingreso del nuevo accionista ya se haya completado. Los cambios estatutarios también habilitan la emisión de certificados provisionales de acciones, la incorporación de nuevos accionistas y la realización de juntas generales no presenciales.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "microfinanzas"
+   ],
+   "entidad": "SBS",
+   "importancia": 5,
+   "etiquetas": [
+    "Caja Cusco",
+    "BID Invest",
+    "SBS",
+    "aumento de capital"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-autoriza-ingreso-de-bid-invest-como-accionista-de-caja-cusco/",
+   "publicado": "2026-10-12T12:00:00-05:00",
+   "id": "2026-10-12-01"
+  },
+  {
+   "titulo": "Caja Prymera mejora solvencia y rentabilidad mientras eleva su crédito promedio a S/ 15 500",
+   "resumen": "Caja Prymera registró avances en solvencia, rentabilidad y calidad de cartera al cierre de junio de 2026, apoyada por nuevos aportes de capital, el crecimiento de las colocaciones, menores costos de fondeo y menores gastos por provisiones. Durante el primer semestre, sus accionistas aportaron S/ 5 millones, con lo que el Ratio de Capital Global alcanzó 14,3%, mientras la entidad obtuvo una utilidad neta de S/ 1,1 millones frente a una pérdida de S/ 400 000 un año antes. El número de deudores disminuyó 5,9%, de aproximadamente 13 200 a 12 400, mientras el crédito promedio aumentó de S/ 12 200 a alrededor de S/ 15 500, aunque todavía se mantuvo por debajo de los S/ 16 300 registrados por el sistema de cajas municipales. La calidad de cartera también mejoró: la cartera de alto riesgo ajustada por castigos bajó de 15,3% a 12,1% y la cartera pesada ajustada de 15,9% a 12,4%. Pese a estos avances, Apoyo & Asociados señala como retos mantener la solvencia, mejorar la eficiencia operativa, sostener las ganancias y continuar fortaleciendo la calidad de las colocaciones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "rentabilidad"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Prymera",
+    "solvencia",
+    "capital global",
+    "crédito promedio"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-prymera-eleva-su-credito-promedio-a-s-15-500-aun-por-debajo-de-las-cajas-municipales/",
+   "publicado": "2026-10-12T12:00:00-05:00",
+   "id": "2026-10-12-02"
+  }
+ ],
+ "fecha": "2026-10-12",
+ "generado": ""
+}

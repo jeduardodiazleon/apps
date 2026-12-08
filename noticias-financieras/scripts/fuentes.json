@@ -1,0 +1,12 @@
+{
+  "_ayuda": "Fuentes RSS que se revisan cada día. Puedes añadir o quitar. 'nombre' es lo que se muestra como fuente.",
+  "fuentes": [
+    {"nombre": "Diario Gestión", "url": "https://gestion.pe/arcio/rss/category/tu-dinero/"},
+    {"nombre": "Diario Gestión", "url": "https://gestion.pe/arcio/rss/category/economia/"},
+    {"nombre": "El Comercio", "url": "https://elcomercio.pe/arcio/rss/category/economia/"},
+    {"nombre": "Revista Microfinanzas", "url": "https://microfinanzas.pe/feed/"},
+    {"nombre": "Perú21", "url": "https://peru21.pe/arcio/rss/category/economia/"},
+    {"nombre": "Infobae Perú", "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/"},
+    {"nombre": "Andina", "url": "https://andina.pe/agencia/rss/3.xml"}
+  ]
+}

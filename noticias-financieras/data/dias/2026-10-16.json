@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos preparan fábricas de agentes de IA para automatizar procesos y mejorar la atención al cliente",
+   "resumen": "El uso de inteligencia artificial avanza en el sistema financiero y viene impulsando cambios en la organización de los bancos, con equipos más pequeños y especializados y un mayor uso de agentes de IA para automatizar tareas. Rafael Lémor, gerente de IA de Credicorp, señaló que más del 90% de los trabajadores del holding ya utiliza herramientas de inteligencia artificial y que la organización cuenta con más de 100 casos de uso en producción y otras 400 iniciativas en desarrollo, aplicadas a atención al cliente, desarrollo de software, generación de contenido, cumplimiento y revisión de contratos. El siguiente paso sería desarrollar “fábricas de agentes” supervisadas por personas, con mayor autonomía para ejecutar tareas de manera continua, lo que podría reducir equipos tradicionales de entre 10 y 14 personas a grupos más pequeños con perfiles generalistas encargados de supervisar agentes especializados. El BCP también proyecta hacia 2030 una interacción digital más conversacional, mediante la cual los clientes puedan realizar consultas y recibir apoyo para gestionar mejor sus finanzas a través de sus canales digitales.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "inteligencia artificial",
+    "agentes de IA",
+    "banca digital",
+    "Credicorp"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-10-16T12:00:00-05:00",
+   "id": "2026-10-16-01"
+  }
+ ],
+ "fecha": "2026-10-16",
+ "generado": ""
+}

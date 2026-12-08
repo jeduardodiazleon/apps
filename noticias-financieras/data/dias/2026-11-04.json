@@ -1,0 +1,114 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS establece nuevas reglas para comercializar productos previsionales mediante terceros",
+   "resumen": "La SBS estableció nuevas condiciones para que las entidades utilicen comercializadores en la oferta de productos y servicios vinculados a aportes obligatorios y voluntarios, manteniendo la responsabilidad directa frente a los afiliados y al supervisor por las operaciones realizadas por estos terceros. Las entidades deberán evaluar la situación financiera, reputación, infraestructura, recursos humanos y seguridad de los comercializadores, además de capacitarlos de manera permanente y gestionar posibles conflictos de interés. La norma también exige que los contratos contemplen la atención de reclamos, la conservación de información y el reconocimiento de los pagos efectuados al comercializador como abonados a la entidad en la misma fecha. Asimismo, permite la comercialización mediante canales no presenciales, incluidos internet, telefonía y redes sociales, siempre que se garantice información veraz, comprensible y transparente. La resolución entrará en vigencia el 5 de noviembre de 2026 y establece nuevas cuentas contables para registrar ingresos y comisiones asociados a esta modalidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "productos previsionales",
+    "comercializadores",
+    "AFP"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-establece-nuevas-reglas-para-comercializar-productos-previsionales-a-traves-de-terceros/",
+   "publicado": "2026-11-04T12:00:00-05:00",
+   "id": "2026-11-04-01"
+  },
+  {
+   "titulo": "Culqi desarrollará infraestructura para conectar empresas con TAPP y otros sistemas de pago",
+   "resumen": "Culqi anunció el desarrollo de Culqi Connect, una infraestructura tecnológica multirriel que permitirá a empresas conectarse con TAPP y, progresivamente, con otros sistemas de pago desde una misma plataforma. La solución busca reducir la complejidad y el costo de desarrollar integraciones independientes y estará dirigida a facilitadores y agregadores de pago, billeteras digitales, fintech, cajas municipales, financieras y bancos. A través de Culqi Connect, los participantes podrán acceder a funcionalidades como pagos inmediatos, códigos QR y pagos recurrentes sin construir por cuenta propia toda la conexión tecnológica. La infraestructura se prepara para la entrada en operación de TAPP, prevista por el BCR para fines de 2026, y Yape será la primera entidad en integrarse a la carretera de procesamiento de Culqi, diseñada para manejar grandes volúmenes de transacciones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Culqi",
+    "Culqi Connect",
+    "TAPP",
+    "BCR"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/que-esta-pasando/articulos/bcp-culqi-facilitara-la-conexion-de-empresas-a-tapp-y-otros-sistemas-de-pago",
+   "publicado": "2026-11-04T12:00:00-05:00",
+   "id": "2026-11-04-02"
+  },
+  {
+   "titulo": "TAPP tendrá límites de S/ 500 entre personas y hasta S/ 5,000 en comercios verificados",
+   "resumen": "El BCR iniciará el despliegue de TAPP con un piloto limitado a fines de noviembre de 2026 y un piloto más amplio desde diciembre, inicialmente con ocho entidades. La plataforma estará orientada a operaciones de bajo valor: las transferencias de persona a persona tendrán un límite de S/ 500 por operación, mientras que los pagos a comercios verificados podrán alcanzar hasta S/ 5 000 por transacción. En compras presenciales, el comercio podrá mostrar un código QR de TAPP para que el cliente pague desde una billetera habilitada, mientras que en comercio electrónico también podrá generarse una solicitud de pago vinculada al identificador digital o TAPP ID del usuario. Según Niubiz, alrededor de 50 entidades muestran interés en integrarse a la infraestructura, principalmente bancos, cajas, emisores de dinero electrónico y billeteras digitales. TAPP se inspira en la plataforma UPI de India y busca ampliar progresivamente sus servicios una vez culminada la etapa piloto.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "TAPP",
+    "BCR",
+    "pagos digitales",
+    "transferencias"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-11-04T12:00:00-05:00",
+   "id": "2026-11-04-03"
+  },
+  {
+   "titulo": "Banco Central del Paraguay inicia resolución de Ueno Bank por problemas de solvencia",
+   "resumen": "El Banco Central del Paraguay inició el 2 de noviembre de 2026 el procedimiento de resolución de Ueno Bank después de constatar que su índice de solvencia cayó por debajo del 50% del mínimo regulatorio, como consecuencia de ajustes realizados a sus estados financieros durante el proceso de regularización. La Superintendencia designó interventores para verificar la situación patrimonial, preservar los activos y ejecutar el proceso de resolución de forma ordenada. Ueno Bank atendía a cerca de tres millones de clientes, por lo que la medida generó preocupación entre los depositantes. El BCP informó que los ahorristas recibirán inicialmente hasta ₲10 millones con cargo al Fondo de Garantía de Depósitos y que, si el saldo supera ese monto, el resto será pagado conforme al calendario que publique la autoridad; además, las deudas pendientes con el banco serán descontadas antes del pago de la garantía. La crisis también derivó en la renuncia del presidente del Banco Central, Carlos Carvallo, mientras las autoridades continúan evaluando la situación financiera y patrimonial de la entidad. Banco Central del Paraguay",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "internacional",
+    "regulacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Ueno Bank",
+    "Banco Central del Paraguay",
+    "resolución bancaria",
+    "solvencia"
+   ],
+   "fuente": "La Gaceta",
+   "url": "https://www.lagaceta.com.ar/nota/1161005/mundo/intervinieron-ueno-bank-paraguay-pasara-ahorros-casi-tres-millones-clientes.html",
+   "publicado": "2026-11-04T12:00:00-05:00",
+   "id": "2026-11-04-04"
+  },
+  {
+   "titulo": "Open banking y fintech podrían ampliar el acceso al crédito y facilitar una segunda oportunidad financiera",
+   "resumen": "Carlos Farro, director ejecutivo de Yanzul, plantea que la regulación de las fintech de préstamos, el avance hacia open banking y open finance y nuevas infraestructuras de pagos como TAPP pueden ayudar a reconstruir la relación de personas y pequeños negocios con el sistema financiero. Señala que, con autorización del cliente y estándares adecuados de seguridad, el acceso a mayor información financiera permitiría evaluar de forma más completa el comportamiento y la capacidad de pago, evitando que una persona quede definida permanentemente por problemas crediticios del pasado. Según su planteamiento, una mejora sostenida del comportamiento financiero debería traducirse progresivamente en mejores condiciones y menores tasas de interés. También advierte que la regulación de fintech debe proteger al consumidor y generar transparencia sin elevar excesivamente las barreras de entrada ni reducir la oferta de crédito. Para Farro, la digitalización debe orientarse no solo a los pagos, sino también a convertir la información financiera en confianza y en nuevas oportunidades de acceso al crédito.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "open banking",
+    "open finance",
+    "fintech",
+    "crédito"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-11-04T12:00:00-05:00",
+   "id": "2026-11-04-05"
+  }
+ ],
+ "fecha": "2026-11-04",
+ "generado": ""
+}

@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS propone mayores exigencias para adquisiciones que impliquen controlar bancos y otras entidades financieras",
+   "resumen": "La SBS presentó un proyecto que modifica las reglas de autorización para adquisiciones significativas en entidades financieras y de seguros, manteniendo la obligación de solicitar autorización cuando se adquiera más del 10% del capital social, pero incorporando una evaluación reforzada para operaciones que impliquen toma de control. Las adquisiciones superiores al 10% y hasta el 50% tendrían un plazo de evaluación de 45 días hábiles, mientras que las que superen el 50% o impliquen control con una participación menor podrían ser evaluadas hasta en 90 días hábiles, frente al plazo único de 30 días vigente anteriormente. Además, quienes busquen superar el 50% de participación deberán presentar proyecciones financieras para los tres años posteriores a la adquisición, incluyendo estados financieros, flujo de caja, indicadores y capital, así como posibles superávits o déficits y variables como tipo de cambio, inflación y crecimiento del PBI. La SBS señaló que la modificación busca realizar evaluaciones más exhaustivas en operaciones complejas y relevantes y dar mayor previsibilidad al proceso, mientras que las solicitudes podrán ser observadas, declaradas en abandono o denegadas si la información presentada resulta insuficiente o no cumple los requisitos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "adquisiciones bancarias",
+    "toma de control",
+    "autorización"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/habra-mas-exigencias-para-grupos-que-quieran-controlar-bancos-que-pasa-si-no-cumplen-noticia/",
+   "publicado": "2026-09-21T12:00:00-05:00",
+   "id": "2026-09-21-01"
+  },
+  {
+   "titulo": "Cofide proyecta financiar US$ 10 000 millones en infraestructura durante los próximos cinco años",
+   "resumen": "Cofide estima que en los próximos cinco años existirán proyectos de infraestructura por más de US$ 100 000 millones y proyecta financiar alrededor del 10% de ese monto, equivalente a unos US$ 10 000 millones. La entidad busca actuar como inversionista ancla en fondos de inversión, emisiones de bonos de empresas y proyectos estratégicos, usualmente con una participación inicial de entre 20% y 25%, con el objetivo de atraer capital privado. Además, mantiene un programa de US$ 500 millones para participar como inversionista directo en emisiones de bonos de empresas medianas y emergentes hasta por el 25% de cada operación. Cofide también invierte en fondos de deuda y equity y cumple funciones de market maker en determinados instrumentos del mercado de capitales, como el ETF de bonos soberanos lanzado en 2025. Según su gerente general, la entidad busca contribuir al financiamiento de infraestructura, cerrar brechas de inclusión financiera e inversión productiva y movilizar recursos privados hacia proyectos de largo plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Cofide",
+    "infraestructura",
+    "inversión privada",
+    "bonos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/cofide-sera-ancla-en-proyectos-por-us-100000-millones-como-se-movilizara-noticia/",
+   "publicado": "2026-09-21T12:00:00-05:00",
+   "id": "2026-09-21-02"
+  }
+ ],
+ "fecha": "2026-09-21",
+ "generado": ""
+}

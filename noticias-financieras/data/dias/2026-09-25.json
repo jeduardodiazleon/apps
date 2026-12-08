@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Banco Bci Perú supera S/ 1 000 millones en emisiones en soles tras nueva colocación de bonos",
+   "resumen": "Banco Bci Perú realizó una nueva emisión de bonos corporativos por S/ 56 millones, con lo que superó los S/ 1 000 millones colocados en moneda local durante los últimos tres años. La entidad señaló que en 2026 viene siguiendo una estrategia de crecimiento selectivo, con énfasis en la rentabilidad de sus operaciones, la calidad de su cartera y la diversificación de sus fuentes de ingresos. Durante el primer semestre mantuvo prácticamente estable su cartera de colocaciones directas, priorizando operaciones con una adecuada relación entre riesgo y retorno frente a un entorno de fuerte competencia y spreads reducidos. Asimismo, su cartera de créditos indirectos, conformada por cartas fianza y cartas de crédito, creció 116% respecto al cierre de 2025.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco Bci Perú",
+    "bonos corporativos",
+    "mercado de capitales",
+    "emisiones en soles"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-25T12:00:00-05:00",
+   "id": "2026-09-25-01"
+  },
+  {
+   "titulo": "SBS refuerza controles para evitar el sobreendeudamiento de socios de las Coopac",
+   "resumen": "La SBS reforzará los controles de las cooperativas de ahorro y crédito (Coopac) para prevenir que sus socios asuman deudas por encima de su capacidad de pago, incorporando un seguimiento posterior al otorgamiento de los créditos y permitiendo que las entidades restrinjan o condicionen nuevos préstamos cuando detecten señales de sobreendeudamiento. La evaluación deberá considerar todas las obligaciones del socio, incluidos créditos en otras entidades financieras o Coopac, así como avales y fianzas otorgados a terceros, utilizando información de centrales de riesgo y otras fuentes disponibles. En el caso de créditos a micro y pequeñas empresas, también deberá analizarse el endeudamiento personal y familiar cuando los miembros participen activamente en el negocio. Además, las Coopac deberán elaborar al menos trimestralmente un informe sobre su exposición al riesgo de sobreendeudamiento y mantener el monitoreo durante toda la relación crediticia, con el objetivo de identificar a tiempo deterioros en la capacidad de pago y actuar antes de que se produzca el incumplimiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Coopac",
+    "sobreendeudamiento",
+    "capacidad de pago"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-25T12:00:00-05:00",
+   "id": "2026-09-25-02"
+  }
+ ],
+ "fecha": "2026-09-25",
+ "generado": ""
+}

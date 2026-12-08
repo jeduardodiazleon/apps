@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS respalda prorrogar hasta 2029 exoneraciones tributarias para depósitos, COOPAC y seguros de vida",
+   "resumen": "La SBS emitió opinión favorable para extender hasta el 31 de diciembre de 2029 las exoneraciones del Impuesto a la Renta aplicables a los intereses de depósitos del sistema financiero y a las operaciones entre las COOPAC y sus socios, y recomendó incorporar también determinados beneficios de seguros de vida y contratos dotales. El regulador sostiene que gravar los intereses de depósitos podría desincentivar el ahorro formal, especialmente entre pequeños ahorristas, considerando que a agosto de 2026 el 87,9% de los depositantes mantenía saldos inferiores a S/ 1 220 y que los depósitos representaban 70,9% de los activos del sistema financiero. En las COOPAC, la SBS advierte que eliminar la exoneración podría traducirse en créditos más caros o menores rendimientos para los socios; el sector reúne cerca de 2,9 millones de socios, S/ 9 857 millones en créditos y S/ 8 265 millones en depósitos. Además, propone mantener la exoneración para seguros de vida de largo plazo por su aporte al ahorro, la protección familiar y la inversión institucional. La aprobación definitiva dependerá del trámite legislativo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "exoneraciones tributarias",
+    "depósitos",
+    "COOPAC"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/sbs-respalda-prorrogar-hasta-2029-exoneraciones-tributarias-para-depositos-cooperativas-y-seguros-de-vida/",
+   "publicado": "2026-11-25T12:00:00-05:00",
+   "id": "2026-11-25-01"
+  },
+  {
+   "titulo": "SBS rechaza proyecto que busca eliminar comisiones por transferencias interbancarias y pagos de tarjetas vía terceros",
+   "resumen": "La SBS emitió opinión desfavorable sobre el proyecto de ley que propone eliminar las comisiones por transferencias entre entidades financieras y por pagos de tarjetas de crédito realizados a través de instituciones distintas a las que otorgaron el producto. El regulador sostiene que estos servicios generan costos operativos, tecnológicos, de autenticación, seguridad, compensación y liquidación, por lo que su cobro puede justificarse siempre que sea informado y pactado con el usuario. Actualmente, trece entidades ya ofrecen transferencias gratuitas en al menos un canal para montos de hasta S/ 500 o US$ 135, mientras que las transferencias interbancarias de bajo valor aumentaron de 82,2 millones en enero de 2024 a 314,9 millones en julio de 2026. En el caso de las tarjetas, la normativa ya prohíbe cobrar por pagos efectuados mediante los canales propios de la entidad acreedora; el cobro solo puede aplicarse cuando se utiliza una entidad o tercero distinto. La SBS advierte que una prohibición general podría reducir la oferta de canales, desincentivar inversiones digitales y favorecer un mayor uso de efectivo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "transferencias interbancarias",
+    "comisiones",
+    "tarjetas de crédito"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/proyecto-de-ley-propone-eliminar-comisiones-por-transferencias-interbancarias-y-pagos-de-tarjetas-de-credito/",
+   "publicado": "2026-11-25T12:00:00-05:00",
+   "id": "2026-11-25-02"
+  },
+  {
+   "titulo": "SBS plantea limitar a seis años la reelección consecutiva de directores de cajas municipales",
+   "resumen": "La SBS aprobó los Lineamientos sobre Buen Gobierno Corporativo para las cajas municipales, orientados a fortalecer la profesionalización, independencia y transparencia de sus directorios. Entre las principales recomendaciones figura limitar la permanencia de los directores a un máximo de dos periodos consecutivos, equivalentes a seis años, tras lo cual solo podrían ser considerados nuevamente luego de una desvinculación mínima de tres años. También se propone implementar matrices de competencias, evaluaciones integrales de candidatos, programas de inducción, evaluaciones periódicas del desempeño y políticas de conflictos de interés. La SBS recomienda además separar con claridad las funciones del Directorio de la gestión ejecutiva, fortalecer el rol de la Secretaría del Directorio y publicar información sobre composición, comités y determinados gastos de gestión. Los lineamientos serán de aplicación voluntaria bajo el principio de “Cumplir o Explicar”, aunque la SBS hará seguimiento de su implementación y podrá publicar indicadores individuales y agregados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "cajas municipales",
+    "gobierno corporativo",
+    "directorios"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-plantea-limitar-la-reeleccion-de-directores-y-fortalecer-el-gobierno-corporativo-de-cajas-municipales/",
+   "publicado": "2026-11-25T12:00:00-05:00",
+   "id": "2026-11-25-03"
+  }
+ ],
+ "fecha": "2026-11-25",
+ "generado": ""
+}

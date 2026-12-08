@@ -1,0 +1,297 @@
+"""Recolecta noticias del sistema financiero peruano, las resume con Gemini y las publica.
+
+Lo corre GitHub Actions una vez al día. También se puede correr a mano:
+    export GEMINI_API_KEY=...
+    pip install -r noticias-financieras/scripts/requirements.txt
+    python noticias-financieras/scripts/actualizar_noticias.py
+
+Salidas (en noticias-financieras/data/):
+    dias/AAAA-MM-DD.json  -> noticias resumidas de ese día
+    indice.json           -> lista de días publicados (lo lee la página)
+    busqueda.json         -> índice de búsqueda (titular, entidad, fuente y etiquetas de cada noticia)
+    vistos.json           -> enlaces ya procesados (para no repetir)
+"""
+
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import feedparser
+import requests
+
+AQUI = Path(__file__).resolve().parent
+DATA = AQUI.parent / "data"
+DIAS = DATA / "dias"
+INDICE = DATA / "indice.json"
+VISTOS = DATA / "vistos.json"
+BUSQUEDA = DATA / "busqueda.json"
+LIMA = ZoneInfo("America/Lima")
+
+HORAS_ATRAS = 36            # ventana de recolección
+MAX_CANDIDATAS = 45         # notas que se envían a Gemini
+MAX_NOTICIAS = 10           # notas publicadas por día
+CARACTERES_POR_NOTA = 3500  # texto de cada nota que se envía a Gemini
+DIAS_VISTOS = 45
+MODELOS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
+UA = "Mozilla/5.0 (compatible; PulsoFinanciero/1.0; +https://jeduardodiazleon.github.io/apps/)"
+
+CATEGORIAS = {
+    "credito": "Crédito", "microfinanzas": "Microfinanzas", "calidad": "Calidad de cartera",
+    "solvencia": "Solvencia y capital", "rentabilidad": "Rentabilidad", "fondeo": "Depósitos y fondeo",
+    "regulacion": "Regulación", "innovacion": "Innovación y digital", "pagos": "Sistema de pagos",
+    "inclusion": "Inclusión financiera", "mercado": "Mercado de capitales", "politica_monetaria": "Política monetaria",
+    "pensiones_seguros": "Pensiones y seguros", "internacional": "Internacional",
+}
+ENTIDADES = ["Banca", "Cajas municipales", "Cajas rurales", "Financieras", "Cooperativas", "SBS", "BCRP",
+             "Fintech", "AFP y seguros", "Estado", "Sistema financiero"]
+
+# Filtro previo barato (antes de gastar IA): términos del sistema financiero
+CLAVE = re.compile(r"\b(" + "|".join([
+    r"bancos?", r"banca", r"bancari\w+", r"sbs", r"superintendencia", r"bcr\w*", r"banco central",
+    r"cajas?", r"cmac", r"crac", r"coopac", r"cooperativas? de ahorro", r"financieras?", r"microfinanc\w+",
+    r"cr[eé]ditos?", r"pr[eé]stamos?", r"morosidad", r"mora", r"cartera", r"dep[oó]sitos?", r"ahorros?",
+    r"tasas? de inter[eé]s", r"tasa de referencia", r"encaje", r"liquidez", r"solvencia", r"utilidades",
+    r"fintech", r"billeteras? digitales?", r"yape", r"plin", r"pagos? digitales?", r"tarjetas? de cr[eé]dito",
+    r"inclusi[oó]n financiera", r"bancarizaci[oó]n", r"finanzas abiertas", r"factoring", r"leasing",
+    r"bonos?", r"emisi[oó]n", r"bvl", r"bolsa de valores", r"smv", r"cofide", r"fogapi", r"mivivienda",
+    r"afp", r"seguros?", r"aseguradoras?", r"hipotecari\w+", r"reprogramaci\w+", r"mypes?",
+    r"bcp", r"bbva", r"interbank", r"scotiabank", r"mibanco",
+]) + r")\b", re.I)
+EXCLUIR = re.compile(r"precio del d[oó]lar hoy|tipo de cambio (hoy|baj[oó] hoy|subi[oó] hoy)|"
+                     r"a cu[aá]nto est[aá] el tipo de cambio|en cu[aá]nto cerr[oó] el d[oó]lar|"
+                     r"hor[oó]scopo|resultados? de la loter", re.I)
+
+
+def limpiar_html(texto: str) -> str:
+    texto = re.sub(r"(?is)<(script|style|figure|iframe).*?</\1>", " ", texto or "")
+    texto = re.sub(r"<[^>]+>", " ", texto)
+    texto = html.unescape(texto)
+    return re.sub(r"\s+", " ", texto).strip()
+
+
+def normalizar(t: str) -> str:
+    t = unicodedata.normalize("NFKD", t.lower())
+    return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in t if not unicodedata.combining(c)))
+
+
+def recolectar(fuentes: list[dict], vistos: set[str]) -> list[dict]:
+    limite = datetime.now(timezone.utc) - timedelta(hours=HORAS_ATRAS)
+    notas, titulos = [], set()
+    for f in fuentes:
+        try:
+            r = requests.get(f["url"], headers={"User-Agent": UA}, timeout=40)
+            r.raise_for_status()
+            feed = feedparser.parse(r.content)
+        except Exception as e:
+            print(f"  ! {f['nombre']} ({f['url']}): {e}")
+            continue
+        n = 0
+        for e in feed.entries:
+            link = (e.get("link") or "").split("?")[0]
+            fecha = e.get("published_parsed") or e.get("updated_parsed")
+            if not link or not fecha or link in vistos:
+                continue
+            publicado = datetime(*fecha[:6], tzinfo=timezone.utc)
+            if publicado < limite:
+                continue
+            titulo = limpiar_html(e.get("title", ""))
+            clave_t = normalizar(titulo)[:80]
+            if clave_t in titulos or EXCLUIR.search(titulo):
+                continue
+            cuerpo = ""
+            if e.get("content"):
+                cuerpo = limpiar_html(e.content[0].get("value", ""))
+            resumen = limpiar_html(e.get("summary", ""))
+            texto = cuerpo if len(cuerpo) > len(resumen) else resumen
+            if not CLAVE.search(f"{titulo} {texto[:1500]}"):
+                continue
+            titulos.add(clave_t)
+            notas.append({"titulo": titulo, "texto": texto[:CARACTERES_POR_NOTA], "url": link,
+                          "fuente": f["nombre"], "publicado": publicado.isoformat()})
+            n += 1
+        print(f"  {f['nombre']}: {n} candidatas")
+    # Las que más mencionan términos financieros primero
+    notas.sort(key=lambda x: len(CLAVE.findall(x["titulo"] + " " + x["texto"][:1500])), reverse=True)
+    return notas[:MAX_CANDIDATAS]
+
+
+ESQUEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "panorama": {"type": "STRING"},
+        "noticias": {"type": "ARRAY", "items": {
+            "type": "OBJECT",
+            "properties": {
+                "id": {"type": "INTEGER"},
+                "titulo": {"type": "STRING"},
+                "resumen": {"type": "STRING"},
+                "dato_cifra": {"type": "STRING"},
+                "dato_contexto": {"type": "STRING"},
+                "categorias": {"type": "ARRAY", "items": {"type": "STRING", "enum": list(CATEGORIAS)}},
+                "entidad": {"type": "STRING", "enum": ENTIDADES},
+                "importancia": {"type": "INTEGER"},
+                "etiquetas": {"type": "ARRAY", "items": {"type": "STRING"}},
+            },
+            "required": ["id", "titulo", "resumen", "dato_cifra", "dato_contexto", "categorias", "entidad", "importancia"],
+        }},
+    },
+    "required": ["panorama", "noticias"],
+}
+
+
+def prompt(notas: list[dict]) -> str:
+    bloques = "\n\n".join(
+        f"[{i}] FUENTE: {n['fuente']}\nTÍTULO: {n['titulo']}\nTEXTO: {n['texto']}" for i, n in enumerate(notas))
+    return f"""Eres analista del sistema financiero peruano y preparas un boletín diario breve.
+
+Abajo hay {len(notas)} notas de prensa numeradas. Tu tarea:
+1. Elige como máximo {MAX_NOTICIAS} notas que traten del SISTEMA FINANCIERO PERUANO: banca, cajas municipales y rurales,
+   financieras, cooperativas (Coopac), fintech, pagos digitales, SBS, BCRP (política monetaria, crédito, liquidez),
+   crédito, morosidad, depósitos, solvencia, rentabilidad, inclusión financiera, regulación financiera, mercado de
+   capitales local, AFP y seguros cuando afecten al sistema. Descarta notas de otros sectores (minería, consumo,
+   retail, política general), notas de servicio sin datos ("cómo sacar tu reporte") y publicidad.
+   Si dos notas cuentan lo mismo, elige solo una. Si ninguna califica, devuelve la lista vacía.
+2. Para cada nota elegida:
+   - id: el número entre corchetes.
+   - titulo: titular informativo en español, máx. 110 caracteres, con la cifra principal si existe. No uses preguntas.
+   - resumen: 2 o 3 oraciones (45 a 75 palabras) con lo esencial: qué pasó, cifras clave y por qué importa.
+     Redáctalo con tus palabras; no copies frases de la nota. No agregues datos que no estén en el texto.
+   - dato_cifra: la cifra más relevante, solo el número con su unidad (ej. "11,6%", "S/ 3 000 millones"), o "" si no hay.
+   - dato_contexto: 2 a 5 palabras que expliquen esa cifra (ej. "crecimiento del crédito"), o "".
+   - categorias: 1 o 2 de la lista permitida.
+   - entidad: el tipo de entidad principal.
+   - importancia: 1 a 5 según relevancia para quien sigue el sistema financiero (5 = muy relevante).
+   - etiquetas: hasta 4 palabras clave cortas (nombres de entidades, temas).
+3. panorama: 2 oraciones (máx. 55 palabras) que resuman los temas del día en el sistema financiero.
+   Si no hay noticias, "".
+
+Usa formato numérico peruano (S/ 1 200 millones, 11,6%). Ordena las noticias de mayor a menor importancia.
+
+NOTAS:
+{bloques}"""
+
+
+def llamar_gemini(texto: str) -> dict:
+    clave = os.environ.get("GEMINI_API_KEY")
+    if not clave:
+        sys.exit("Falta el secreto GEMINI_API_KEY.")
+    cuerpo = {
+        "contents": [{"role": "user", "parts": [{"text": texto}]}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": ESQUEMA},
+    }
+    ultimo = None
+    for modelo in MODELOS:
+        for intento in range(4):
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                headers={"x-goog-api-key": clave, "Content-Type": "application/json"},
+                json=cuerpo, timeout=180)
+            if r.status_code == 200:
+                partes = r.json()["candidates"][0]["content"]["parts"]
+                print(f"  Gemini OK ({modelo})")
+                return json.loads("".join(p.get("text", "") for p in partes))
+            ultimo = f"{modelo}: HTTP {r.status_code} {r.text[:300]}"
+            print("  !", ultimo)
+            if r.status_code in (429, 500, 502, 503, 504):
+                time.sleep(20 * (intento + 1))
+                continue
+            break  # 400/404: probar el siguiente modelo
+    sys.exit(f"Gemini no respondió: {ultimo}")
+
+
+def validar(res: dict, notas: list[dict], fecha: str) -> dict:
+    vistos_id, salida = set(), []
+    for n in res.get("noticias", []):
+        i = n.get("id")
+        if not isinstance(i, int) or not 0 <= i < len(notas) or i in vistos_id:
+            continue
+        vistos_id.add(i)
+        src = notas[i]
+        cats = [c for c in n.get("categorias", []) if c in CATEGORIAS][:2] or ["regulacion"]
+        salida.append({
+            "id": f"{fecha}-{len(salida) + 1:02d}",
+            "titulo": n["titulo"].strip()[:140],
+            "resumen": n["resumen"].strip(),
+            "dato_cifra": (n.get("dato_cifra") or "").strip()[:30],
+            "dato_contexto": (n.get("dato_contexto") or "").strip()[:60] if n.get("dato_cifra") else "",
+            "categorias": cats,
+            "entidad": n.get("entidad") if n.get("entidad") in ENTIDADES else "Sistema financiero",
+            "importancia": max(1, min(5, int(n.get("importancia", 3)))),
+            "etiquetas": [e.strip() for e in n.get("etiquetas", []) if e.strip()][:4],
+            "fuente": src["fuente"],          # siempre de la fuente real, nunca de la IA
+            "url": src["url"],
+            "publicado": src["publicado"],
+        })
+    salida.sort(key=lambda x: -x["importancia"])
+    return {"panorama": (res.get("panorama") or "").strip(), "noticias": salida[:MAX_NOTICIAS]}
+
+
+def construir_indices() -> list[dict]:
+    """Escribe indice.json (lista de días) y busqueda.json (una línea corta por noticia)."""
+    dias, busqueda = [], []
+    for p in sorted(DIAS.glob("*.json"), reverse=True):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        dias.append({"fecha": d["fecha"], "n": len(d["noticias"]), "panorama": d.get("panorama", ""),
+                     "categorias": sorted({c for n in d["noticias"] for c in n["categorias"]})})
+        for n in d["noticias"]:
+            # [id, titular, entidad, fuente, etiquetas, categorías]
+            busqueda.append([n["id"], n["titulo"], n["entidad"], n["fuente"],
+                             " · ".join(n.get("etiquetas", [])), " ".join(n["categorias"])])
+    ahora = datetime.now(LIMA).strftime("%Y-%m-%d %H:%M")
+    INDICE.write_text(json.dumps({"actualizado": ahora, "categorias": CATEGORIAS, "dias": dias},
+                                 ensure_ascii=False, indent=1), encoding="utf-8")
+    BUSQUEDA.write_text(json.dumps(busqueda, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return dias
+
+
+def main():
+    DIAS.mkdir(parents=True, exist_ok=True)
+    hoy = datetime.now(LIMA).strftime("%Y-%m-%d")
+    vistos = json.loads(VISTOS.read_text(encoding="utf-8")) if VISTOS.exists() else {}
+    corte = (datetime.now(LIMA) - timedelta(days=DIAS_VISTOS)).strftime("%Y-%m-%d")
+    vistos = {u: d for u, d in vistos.items() if d >= corte}
+
+    fuentes = json.loads((AQUI / "fuentes.json").read_text(encoding="utf-8"))["fuentes"]
+    print("Recolectando…")
+    notas = recolectar(fuentes, set(vistos))
+    print(f"{len(notas)} candidatas tras el filtro")
+
+    if notas:
+        res = validar(llamar_gemini(prompt(notas)), notas, hoy)
+        for n in notas:  # todas las revisadas cuentan como vistas, se publiquen o no
+            vistos[n["url"]] = hoy
+    else:
+        res = {"panorama": "", "noticias": []}
+
+    # Si ya hay un archivo de hoy (segunda corrida), se suman las nuevas
+    archivo = DIAS / f"{hoy}.json"
+    if archivo.exists():
+        previo = json.loads(archivo.read_text(encoding="utf-8"))
+        urls = {n["url"] for n in previo["noticias"]}
+        extra = [n for n in res["noticias"] if n["url"] not in urls]
+        for k, n in enumerate(extra, start=len(previo["noticias"]) + 1):
+            n["id"] = f"{hoy}-{k:02d}"
+        res = {"panorama": previo.get("panorama") or res["panorama"],
+               "noticias": sorted(previo["noticias"] + extra, key=lambda x: -x["importancia"])}
+
+    if res["noticias"]:
+        res.update({"fecha": hoy, "generado": datetime.now(LIMA).strftime("%Y-%m-%d %H:%M")})
+        archivo.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    VISTOS.write_text(json.dumps(vistos, ensure_ascii=False, indent=0), encoding="utf-8")
+
+    dias = construir_indices()
+    print(f"Publicadas hoy: {len(res['noticias'])} | días en el índice: {len(dias)}")
+
+
+if __name__ == "__main__":
+    if "--solo-indices" in sys.argv:
+        construir_indices()
+    else:
+        main()

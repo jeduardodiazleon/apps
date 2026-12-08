@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Fintech y bancos desarrollan modelos para ampliar el crédito a clientes con mayor riesgo",
+   "resumen": "La banca y las fintech vienen desarrollando alianzas para ampliar el acceso al crédito formal a personas y negocios que suelen quedar fuera de los esquemas tradicionales de evaluación crediticia. La fintech R2 señaló que su modelo permite utilizar información transaccional de los negocios para construir modelos que ayuden a identificar nuevos clientes y evaluar su capacidad de pago, actuando como plataforma complementaria para las entidades financieras. La empresa indicó que mantiene conversaciones con un banco para llegar a segmentos adicionales y que además negocia una alianza con uno de los principales procesadores de pagos del país para aprovechar información transaccional en la evaluación de potenciales prestatarios; asimismo, R2 ya trabaja con el BCP en el otorgamiento de créditos a pymes. Especialistas citados señalan que, si bien prestar a segmentos con menor historial financiero puede implicar mayores riesgos, el seguimiento continuo del comportamiento de los usuarios permitiría evaluar con mayor precisión su capacidad para acceder a financiamiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "fintech",
+    "banca",
+    "crédito",
+    "evaluación crediticia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-08T12:00:00-05:00",
+   "id": "2026-09-08-01"
+  },
+  {
+   "titulo": "Scotiabank destina más de US$ 150 millones para empresas expuestas a El Niño",
+   "resumen": "Scotiabank activó un programa de resiliencia ante el Fenómeno El Niño mediante el cual pondrá a disposición soluciones financieras por más de US$ 150 millones para empresas del sector pesquero, compañías agrícolas y otras actividades estratégicas expuestas al fenómeno. La iniciativa busca fortalecer la capacidad de respuesta de las empresas ante posibles interrupciones, facilitar recursos para sostener sus operaciones, atender compromisos durante periodos de menor actividad y preservar su capacidad productiva. Las soluciones serán evaluadas de acuerdo con las necesidades y condiciones particulares de cada empresa, con el propósito de brindar mayor flexibilidad para planificar, gestionar su liquidez y tomar decisiones ante distintos escenarios operativos. Sebastián Arcuri, CEO de Scotiabank, señaló que el banco busca acompañar a las empresas con herramientas que les permitan prepararse, proteger su capacidad productiva y afrontar con mayor resiliencia los posibles impactos de El Niño.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Scotiabank",
+    "Fenómeno El Niño",
+    "financiamiento empresarial",
+    "pesca"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-08T12:00:00-05:00",
+   "id": "2026-09-08-02"
+  },
+  {
+   "titulo": "Scotiabank colocará certificados de depósitos por hasta S/ 130 millones",
+   "resumen": "Scotiabank Perú realizará la colocación de la serie B de la Primera Emisión de su Primer Programa de Certificados de Depósito Negociables, por un monto máximo en circulación de S/ 80 millones, ampliable hasta S/ 130 millones. La colocación está prevista para el 9 de septiembre de 2026, la emisión para el 10 de septiembre de 2026 y la redención para el 5 de septiembre de 2027, con un plazo de 360 días. El banco podrá emitir hasta 8,000 certificados, ampliables a 13,000, con un valor nominal de S/ 10,000 cada uno y colocados bajo la par. La emisión no contará con opción de rescate, salvo en los supuestos contemplados por la Ley General de Sociedades y la Ley del Mercado de Valores, y el monto definitivo será informado por Scotiabank a la SMV antes de la fecha de emisión.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Scotiabank",
+    "certificados de depósito negociables",
+    "emisión",
+    "colocación"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/que-esta-pasando/articulos/scotiabank-colocara-certificados-de-depositos-por-hasta-s130-millones",
+   "publicado": "2026-09-08T12:00:00-05:00",
+   "id": "2026-09-08-03"
+  }
+ ],
+ "fecha": "2026-09-08",
+ "generado": ""
+}

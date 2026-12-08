@@ -1,0 +1,91 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos amplían oferta de notas estructuradas con retornos de hasta 10% como alternativa a depósitos",
+   "resumen": "Los bancos vienen ampliando la oferta de notas estructuradas para clientes de banca patrimonial, instrumentos que combinan protección total o parcial del capital con una rentabilidad vinculada al desempeño de activos financieros. BanBif señaló que recientemente emitió una nota con un objetivo de rentabilidad de 10% en el escenario más probable y que realiza nuevas emisiones cada dos o tres meses, con tickets de inversión desde US$ 100,000. Estas estructuras pueden asegurar la devolución de una parte del monto invertido —por ejemplo, 70% u 80%— y ofrecer una rentabilidad multiplicada respecto al desempeño de un índice como el S&P 500, aunque generalmente incorporan un techo máximo de ganancia. La protección del capital se obtiene destinando una parte del patrimonio administrado a instrumentos financieros y otra a opciones, mientras que el producto está orientado principalmente a inversionistas de alto patrimonio y puede incluir comisiones consideradas elevadas por algunos gestores.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "notas estructuradas",
+    "banca patrimonial",
+    "BanBif",
+    "depósitos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-ahora-ofrecen-notas-que-rinden-10-como-alternativa-a-depositos-cuanto-se-invierte-noticia/",
+   "publicado": "2026-09-02T12:00:00-05:00",
+   "id": "2026-09-02-01"
+  },
+  {
+   "titulo": "MEF descarta gravar con Impuesto a la Renta los intereses de las cuentas de ahorro",
+   "resumen": "El Ministerio de Economía y Finanzas (MEF) aclaró que no tiene previsto ni ha planteado gravar con el Impuesto a la Renta los intereses generados por las cuentas de ahorro, luego de que el Marco Macroeconómico Multianual 2027-2030 incluyera entre los beneficios tributarios próximos a vencer la exoneración aplicable a estos rendimientos. El documento señala que la vigencia de este beneficio culmina el 31 de diciembre de 2026 y estima un costo fiscal de S/ 268 millones para 2027, equivalente a alrededor de 0,02% del PBI. También contempla la exoneración sobre los intereses generados por depósitos en las Cooperativas de Ahorro y Crédito (Coopac), con un costo fiscal estimado de S/ 25 millones. En conjunto, ambos beneficios representan alrededor de S/ 293 millones anuales de recaudación que el Estado deja de percibir, pero el MEF precisó que cualquier información que señale que se busca aplicar dicho impuesto no corresponde a una medida planteada por el sector.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "MEF",
+    "Impuesto a la Renta",
+    "cuentas de ahorro",
+    "intereses"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/que-esta-pasando/articulos/mef-descarta-que-gravara-con-impuesto-a-la-renta-los-intereses-generados-por-las-cuentas-de-ahorro",
+   "publicado": "2026-09-02T12:00:00-05:00",
+   "id": "2026-09-02-02"
+  },
+  {
+   "titulo": "SBS propone mayor control sobre oficinas de las Coopac y nuevo reporte de resultados por establecimiento",
+   "resumen": "La SBS puso en consulta pública un proyecto que modifica las reglas aplicables a las Coopac para fortalecer el control sobre sus oficinas y contar con información financiera más detallada por establecimiento. La propuesta, contenida en la Resolución SBS N.° 02147-2026, incorpora códigos únicos de oficina, datos de ubicación como latitud y longitud y nuevas exigencias de reporte sobre apertura, traslado, conversión y cierre de oficinas, además de crear el Anexo N.° 10-A “Resultados por Oficinas” para que las Coopac de Nivel 2 y Nivel 3 informen ingresos por intereses, gastos financieros, provisiones, gastos de administración, márgenes y resultado neto de cada oficina. La periodicidad será trimestral para Coopac de Nivel 2 con activos de hasta 32 200 UIT y mensual para las de mayor tamaño y las de Nivel 3. Asimismo, el proyecto reemplaza el “Código de Agencia” por “Código de Oficina” en el Reporte de Deudores para mejorar la trazabilidad de los créditos y establece criterios de causalidad, objetividad, consistencia y materialidad para distribuir los gastos directos e indirectos entre oficinas. La consulta pública tendrá un plazo de 30 días calendario.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Coopac",
+    "oficinas",
+    "resultados por oficina"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-plantea-mayor-control-sobre-las-oficinas-de-las-coopac-y-exigira-reportar-sus-resultados-financieros/",
+   "publicado": "2026-09-02T12:00:00-05:00",
+   "id": "2026-09-02-03"
+  },
+  {
+   "titulo": "Depósitos en cajas municipales crecen 10,98% y superan los S/ 37 143 millones a julio de 2026",
+   "resumen": "Los depósitos totales del sistema de cajas municipales alcanzaron S/ 37 143,2 millones a julio de 2026, 10,98% más que un año antes, impulsados principalmente por los depósitos de ahorro, que crecieron 22,46% hasta S/ 11 612,9 millones, mientras que los depósitos a plazo aumentaron 6,43% hasta S/ 25 528,4 millones y continuaron representando 68,73% del total. CMAC Arequipa mantuvo el liderazgo en depósitos de ahorro con S/ 3 148,8 millones, seguida por CMAC Cusco, que aumentó sus captaciones 42,56% hasta S/ 2 737 millones y desplazó a CMAC Huancayo al tercer lugar; en conjunto, estas tres entidades concentraron más de 70% del ahorro del sistema. A nivel geográfico, Lima, Arequipa, Cusco y Junín reunieron 74,71% de los depósitos totales. Además, el número de personas naturales con cuentas de ahorro común aumentó 9% hasta 6,05 millones, mientras que los clientes con depósitos a plazo crecieron 7,25% hasta 2,27 millones y las cuentas CTS aumentaron 4,19% hasta 651 448 personas.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "cajas municipales",
+    "depósitos",
+    "ahorro",
+    "depósitos a plazo"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/depositos-en-cajas-municipales-crecen-10-98-y-superan-los-s-37143-millones-a-julio-de-2026/",
+   "publicado": "2026-09-02T12:00:00-05:00",
+   "id": "2026-09-02-04"
+  }
+ ],
+ "fecha": "2026-09-02",
+ "generado": ""
+}

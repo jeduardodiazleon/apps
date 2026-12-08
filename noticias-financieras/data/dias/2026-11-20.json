@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "BCP usa hasta 80,000 variables por cliente para anticipar productos y personalizar ofertas",
+   "resumen": "El BCP viene fortaleciendo su modelo predictivo para banca personal mediante el análisis de hasta 80 000 variables por cliente y prevé llegar a 100 000 durante el primer trimestre de 2027. La herramienta utiliza información histórica y señales de comportamiento para anticipar qué producto y canal podrían ser más relevantes para cada usuario y así personalizar las ofertas. El banco actualiza estas variables varias veces al mes y también emplea “hot signals” que pueden activar acciones automáticas; por ejemplo, si un cliente intenta realizar un pago sin saldo suficiente, podría recibir una oferta de microcrédito o adelanto de sueldo. Rafael Lemor, head de inteligencia artificial de Credicorp, señaló que el objetivo es aumentar el conocimiento de los clientes para enviar mensajes más específicos, aunque la entidad todavía no puede predecir con precisión cuál será el mensaje exacto que concretará una venta. El banco también destacó la necesidad de gestionar los riesgos asociados al uso de inteligencia artificial y proteger adecuadamente los datos de los clientes.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BCP",
+    "inteligencia artificial",
+    "modelo predictivo",
+    "banca personal"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bcp-evalua-80000-variables-de-cada-cliente-que-senales-calientes-detecta-en-las-personas-noticia/",
+   "publicado": "2026-11-20T12:00:00-05:00",
+   "id": "2026-11-20-01"
+  },
+  {
+   "titulo": "Visa incorpora a Izipay y Niubiz en nueva fase de pagos iniciados por agentes de inteligencia artificial",
+   "resumen": "Visa anunció la segunda fase de su programa Agentic Ready en América Latina y el Caribe, incorporando a Izipay y Niubiz entre los socios que evaluarán la aceptación de transacciones iniciadas por agentes de inteligencia artificial. La nueva etapa reúne a adquirentes, proveedores de servicios de pago, pasarelas y comercios para revisar sus sistemas, probar operaciones en entornos reales e identificar ajustes necesarios para reconocer agentes autorizados y permitirles intervenir en procesos como búsqueda de productos, compras y gestiones posventa. Las evaluaciones incluirán credenciales tokenizadas, autenticación y procesamiento de transacciones. La primera fase del programa se lanzó en abril de 2026 y estuvo enfocada en emisores, con más de 55 participantes de 14 mercados. Además, Visa trabajará con Yuno y Getnet en soluciones de infraestructura y conectividad para este tipo de operaciones, como parte de Visa Intelligent Commerce.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Visa",
+    "Izipay",
+    "Niubiz",
+    "inteligencia artificial"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/que-esta-pasando/articulos/visa-amplia-agentic-ready-con-la-incorporacion-de-izipay-y-niubiz-para-escalar-el-comercio-impulsado-por-ia-en-latinoamerica-y-el-caribe",
+   "publicado": "2026-11-20T12:00:00-05:00",
+   "id": "2026-11-20-02"
+  },
+  {
+   "titulo": "SBS autoriza la organización de Financiera Santa Isabel, enfocada en créditos grupales para mypes",
+   "resumen": "La SBS autorizó la organización de Financiera Santa Isabel S. A. mediante la Resolución SBS N.° 02767-2026, como primera etapa de su proceso de ingreso al sistema financiero peruano. La nueva entidad estará orientada principalmente a otorgar créditos grupales a micro y pequeñas empresas, con especial atención a mujeres emprendedoras del norte del país, y posteriormente prevé ofrecer productos de ahorro y depósitos. Su modelo se apoyará en la experiencia y plataforma operativa de la Cooperativa de Ahorro y Crédito Santa Isabel Perúnorte, por lo que la transición será progresiva. Ronald Martin Sommer Seminario será el principal accionista con 54% de participación, seguido de Ricardo Ponce Salcedo con 27% y la cooperativa con 9,9%. La financiera aún no puede iniciar operaciones, pues deberá obtener la autorización de funcionamiento y demostrar que cumple con los requisitos de infraestructura, organización y control exigidos por la SBS.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "Financiera Santa Isabel",
+    "mypes",
+    "créditos grupales"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/que-esta-pasando/articulos/sbs-autoriza-la-organizacion-de-financiera-santa-isabel-s-a",
+   "publicado": "2026-11-20T12:00:00-05:00",
+   "id": "2026-11-20-03"
+  }
+ ],
+ "fecha": "2026-11-20",
+ "generado": ""
+}

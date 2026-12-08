@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Caja Huancayo cuestiona exigencias regulatorias y plantea medidas para impulsar el crédito en microfinanzas",
+   "resumen": "Jorge Solís, director de Caja Huancayo, sostuvo que las exigencias regulatorias de la SBS estarían limitando el crecimiento del crédito en el sistema microfinanciero, al considerar que las entidades enfrentan mayores requisitos y penalidades vinculadas al capital. Señaló que el sector mantiene indicadores de solvencia favorables, aunque sus tasas de crecimiento estarían por debajo de su potencial, y planteó que el regulador debería evaluar medidas que faciliten la expansión del financiamiento hacia segmentos no bancarizados. A julio, el índice de capital global de las cajas municipales se ubicó en 15,29%, por encima del mínimo regulatorio de 10% más los requerimientos adicionales según el perfil de riesgo de cada entidad. Solís también consideró que Cofide podría contribuir a mayores niveles de apalancamiento mediante fondos de garantía permanentes orientados a promover la inclusión financiera. En el mismo evento, una representante de BID Invest recomendó a las cajas municipales planificar con anticipación la designación, inducción y capacitación de sus directores, considerando además los desafíos vinculados con tecnología, innovación e inteligencia artificial.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Huancayo",
+    "SBS",
+    "microfinanzas",
+    "crédito"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/caja-municipal-critica-a-sbs-por-no-facilitar-entrega-de-creditos-que-penalidades-cuestiona-noticia/",
+   "publicado": "2026-09-30T12:00:00-05:00",
+   "id": "2026-09-30-01"
+  },
+  {
+   "titulo": "BBVA Perú coloca S/ 350 millones en bonos subordinados con demanda de S/ 524 millones",
+   "resumen": "BBVA Perú realizó una nueva colocación de bonos subordinados por S/ 350 millones en el mercado de capitales local, superando los S/ 300 millones emitidos en marzo y alcanzando, según el banco, el mayor monto colocado en este tipo de emisiones en el mercado peruano desde 2020. La emisión fue estructurada a un plazo de 12 años, con opción de rescate en el séptimo año, y recibió una demanda total de S/ 524 millones, equivalente a 1,5 veces el monto adjudicado. La operación se colocó a una tasa de 7,0625% y registró un spread de 123 puntos básicos a la fecha de rescate, 56 puntos básicos por debajo del observado en la colocación realizada por BBVA en marzo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BBVA Perú",
+    "bonos subordinados",
+    "mercado de capitales",
+    "emisión"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-30T12:00:00-05:00",
+   "id": "2026-09-30-02"
+  },
+  {
+   "titulo": "SBS propone nuevas reglas de capital para cubrir riesgos de derivados y contrapartes",
+   "resumen": "La SBS puso en consulta pública un proyecto que modifica el Reglamento para el Requerimiento de Patrimonio Efectivo por Riesgo de Crédito, incorporando el método estándar SA-CCR para calcular con mayor precisión la exposición frente al incumplimiento de contrapartes en operaciones con derivados, transacciones de liquidación a largo plazo, operaciones de reporte y operaciones con entidades de contrapartida central. La metodología considera el costo de reposición y la exposición potencial futura, diferencia entre operaciones con y sin margen e incorpora un tratamiento más detallado de colaterales, llamadas de margen y grupos de compensación. El proyecto también establece reglas específicas para exposiciones frente a contrapartidas centrales elegibles, con ponderadores de riesgo de 2% y 4% bajo determinadas condiciones, actualiza el tratamiento de fondos mutuos y fondos de inversión con derivados, incorpora nuevos reportes contables y fija factores de ponderación crecientes para operaciones con retrasos en su liquidación. La norma, alineada con estándares de Basilea, prevé entrar en vigencia el 1 de diciembre de 2027 y tendrá un periodo de consulta pública de 90 días calendario.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "riesgo de crédito de contraparte",
+    "SA-CCR",
+    "derivados"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-propone-nuevas-reglas-para-que-entidades-financieras-cubran-mejor-sus-riesgos/",
+   "publicado": "2026-09-30T12:00:00-05:00",
+   "id": "2026-09-30-03"
+  }
+ ],
+ "fecha": "2026-09-30",
+ "generado": ""
+}

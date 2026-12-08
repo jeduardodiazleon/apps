@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulso Financiero · Noticias del sistema financiero peruano</title>
+<meta name="description" content="Resumen diario y automático de las noticias del sistema financiero peruano: banca, cajas, cooperativas, SBS, BCRP y fintech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f5f0; --card:#ffffff; --ink:#15171c; --muted:#5f6470; --line:#e6e2d8; --soft:#f0ede5;
+  --acento:#1b4fd8; --acento-bg:#e8eefc; --hero:#101629; --hero-ink:#eef1fa;
+  --serif:'Source Serif 4',Georgia,serif; --sans:Manrope,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:14px; --sombra:0 1px 2px rgba(20,20,30,.05),0 6px 20px rgba(20,20,30,.05);
+}
+:root[data-tema="oscuro"]{
+  --bg:#0e1118; --card:#161a24; --ink:#e9ebf1; --muted:#9aa1b2; --line:#262c3a; --soft:#1c2130;
+  --acento:#7aa2ff; --acento-bg:#1d2742; --hero:#0a0d14; --sombra:none;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* barra */
+.barra{display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-size:14px}
+.barra a{text-decoration:none;color:var(--hero-ink);opacity:.8}
+.barra a:hover{opacity:1}
+.tema{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:var(--hero-ink);border-radius:99px;padding:6px 12px;font:600 13px var(--sans);cursor:pointer}
+header.hero{background:var(--hero);color:var(--hero-ink);padding-bottom:34px;position:relative;overflow:hidden}
+header.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 0%,rgba(70,120,255,.35),transparent 70%),radial-gradient(500px 260px at 0% 100%,rgba(70,224,127,.18),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative}
+.marca{display:flex;align-items:center;gap:10px;margin-top:18px}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#46E07F,#3b6cff);display:grid;place-items:center;font:800 15px var(--sans);color:#0b1020}
+.marca b{font:800 15px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+h1{font:700 clamp(30px,4.8vw,46px)/1.1 var(--serif);margin:14px 0 6px;letter-spacing:-.01em}
+.sub{color:#b9c0d4;margin:0;max-width:640px}
+.nav-dia{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+.nav-dia button,.nav-dia select{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:var(--hero-ink);border-radius:10px;padding:8px 12px;font:600 14px var(--sans);cursor:pointer}
+.nav-dia select option{color:#111}
+.nav-dia button:disabled{opacity:.35;cursor:default}
+.meta{font-size:13px;color:#aab2c8}
+.panorama{margin-top:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:16px 18px;max-width:820px}
+.panorama .lbl{font:800 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#7ee2a4}
+.panorama p{margin:6px 0 0;font:600 17px/1.5 var(--serif);color:#f1f3fa}
+main section{margin:30px 0}
+h2{font:700 22px/1.2 var(--serif);margin:0 0 4px}
+.lead{color:var(--muted);font-size:14px;margin:0 0 14px}
+/* destacadas */
+.top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:8px}
+.card h3{font:700 18px/1.3 var(--serif);margin:0}
+.top .card:first-child h3{font-size:23px}
+.card p{margin:0;color:var(--ink);opacity:.88;font-size:14.5px}
+.dato{font:800 26px/1.1 var(--sans);letter-spacing:-.02em;color:var(--c,var(--acento))}
+.dato small{display:block;font:600 12.5px var(--sans);color:var(--muted);letter-spacing:0;margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font:700 11px var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c)}
+.ent{font:600 12px var(--sans);color:var(--muted)}
+.estrellas{margin-left:auto;font-size:11px;letter-spacing:1px;color:#e0a100}
+.pie{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted)}
+.pie a{font-weight:700;color:var(--acento);text-decoration:none;white-space:nowrap}
+.pie a:hover{text-decoration:underline}
+.card p.largo{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.card p.largo.abierto{display:block}
+.mas{align-self:flex-start;background:none;border:0;padding:0;color:var(--acento);font:700 13px var(--sans);cursor:pointer}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{font-size:11.5px;background:var(--soft);color:var(--muted);padding:2px 7px;border-radius:5px}
+/* filtros + lista */
+.filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.fchip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;font:600 13px var(--sans);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.fchip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.fchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.buscar{flex:1;min-width:200px;display:flex;gap:8px}
+.buscar input,.filtros select{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;font:500 14px var(--sans)}
+.filtros select{flex:0 0 auto}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vacio{background:var(--card);border:1px dashed var(--line);border-radius:var(--r);padding:28px;text-align:center;color:var(--muted)}
+.fecha-tag{font:600 12px var(--sans);color:var(--muted)}
+/* semana */
+.semana{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sombra)}
+.semana ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.semana li{display:flex;gap:14px;padding:14px 18px;border-bottom:1px solid var(--line);counter-increment:n}
+.semana li:last-child{border-bottom:0}
+.semana li::before{content:counter(n);font:800 22px var(--serif);color:var(--acento);min-width:22px}
+.semana a{text-decoration:none;font:700 16px/1.35 var(--serif)}
+.semana a:hover{text-decoration:underline}
+.semana .ent{display:block;margin-top:3px}
+/* apoyo */
+.apoyo{background:var(--hero);color:var(--hero-ink);border-radius:18px;padding:24px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:16px;align-items:center}
+.apoyo h2{color:#fff}
+.apoyo p{color:#b9c0d4;margin:6px 0 0;font-size:14px}
+.pm{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.pm b{font-size:14px}
+.pm img{width:100%;max-width:150px;border-radius:10px;display:block}
+.btn{display:inline-block;border-radius:10px;padding:9px 12px;font:700 13.5px var(--sans);text-decoration:none}
+.btn.rev{background:#fff;color:#111}.btn.pp{background:#ffc439;color:#111}
+footer{color:var(--muted);font-size:13px;padding:6px 0 40px}
+footer p{margin:6px 0}
+@media (max-width:900px){.top{grid-template-columns:1fr}.lista{grid-template-columns:1fr}.apoyo{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.apoyo{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="barra"><a href="../">← Apps</a><button class="tema" id="tema">◐ Tema</button></div>
+    <div class="marca"><span class="logo">PF</span><b>Pulso Financiero</b></div>
+    <h1 id="titulo-dia">Noticias del sistema financiero peruano</h1>
+    <p class="sub">Banca, cajas, cooperativas, fintech, SBS y BCRP. Un boletín breve que se arma solo cada mañana.</p>
+    <div class="nav-dia">
+      <button id="ant" title="Día anterior">‹ Anterior</button>
+      <select id="sel-dia" aria-label="Elegir día"></select>
+      <button id="sig" title="Día siguiente">Siguiente ›</button>
+      <span class="meta" id="meta"></span>
+    </div>
+    <div class="panorama" id="panorama" hidden><div class="lbl">Panorama del día</div><p id="panorama-txt"></p></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="sec-top">
+    <h2>Lo más importante</h2>
+    <p class="lead">Las noticias con mayor impacto del día.</p>
+    <div class="top" id="top"></div>
+  </section>
+
+  <section id="sec-lista">
+    <h2>Todas las noticias</h2>
+    <p class="lead" id="lead-lista">Filtra por tema o entidad, o busca en todo el archivo.</p>
+    <div class="filtros">
+      <div class="buscar"><input id="q" type="search" placeholder="Buscar por titular, entidad o etiqueta: Caja Arequipa, morosidad, Yape…"></div>
+      <select id="f-ent"><option value="">Todas las entidades</option></select>
+    </div>
+    <div class="filtros" id="f-cats"></div>
+    <div class="lista" id="lista"></div>
+  </section>
+
+  <section id="sec-semana">
+    <h2>Lo más relevante de la semana</h2>
+    <p class="lead">Las 5 noticias de mayor importancia de los últimos 7 días.</p>
+    <div class="semana"><ol id="semana"></ol></div>
+  </section>
+
+  <section>
+    <div class="apoyo">
+      <div><h2>☕ ¿Te sirve este boletín?</h2><p>Es gratuito y se mantiene con aportes voluntarios. Cualquier apoyo ayuda a mantenerlo funcionando.</p></div>
+      <div class="pm"><b>Yape</b><img src="../assets/apoyo/qr-yape.jpg" alt="QR de Yape" loading="lazy"></div>
+      <div class="pm"><b>Revolut</b><img src="../assets/apoyo/qr-revolut.jpg" alt="QR de Revolut" loading="lazy"><a class="btn rev" href="https://revolut.me/joseeduardodiazleon" target="_blank" rel="noopener">Pagar con link ↗</a></div>
+      <div class="pm"><b>PayPal</b><p style="margin:0">Desde cualquier país</p><a class="btn pp" href="https://paypal.me/jeduardodiazleon" target="_blank" rel="noopener">Apoyar con PayPal ↗</a></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Aviso:</b> desde el 8 de diciembre de 2026 los resúmenes se generan automáticamente con inteligencia artificial (Gemini) a partir de notas de prensa públicas y pueden contener imprecisiones; los anteriores provienen del archivo del boletín original. Consulta siempre la nota original en el enlace de cada noticia. Las noticias pertenecen a sus respectivos medios. Información referencial; no constituye asesoría financiera.</p>
+    <p id="gen"></p>
+  </footer>
+</main>
+
+<script>
+const COLORES = {credito:"#2563eb",microfinanzas:"#0d9488",calidad:"#dc2626",solvencia:"#7c3aed",rentabilidad:"#16a34a",
+  fondeo:"#0891b2",regulacion:"#b45309",innovacion:"#db2777",pagos:"#9333ea",inclusion:"#059669",mercado:"#4f46e5",
+  politica_monetaria:"#0f766e",pensiones_seguros:"#a16207",internacional:"#475569"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fechaLarga = f => new Date(f + "T12:00:00-05:00").toLocaleDateString("es-PE", {weekday:"long", day:"numeric", month:"long", year:"numeric", timeZone:"America/Lima"});
+const fechaCorta = f => new Date(f + "T12:00:00-05:00").toLocaleDateString("es-PE", {day:"numeric", month:"short", timeZone:"America/Lima"});
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+
+let IDX, BUSQ = null, CATS = {}, cache = {}, diaActual = null, catSel = "", entSel = "", q = "";
+
+/* tema */
+(function () {
+  let t = null; try { t = localStorage.getItem("pf-tema"); } catch (e) {}
+  if (!t && matchMedia("(prefers-color-scheme: dark)").matches) t = "oscuro";
+  if (t) document.documentElement.dataset.tema = t;
+  $("tema").onclick = () => {
+    const n = document.documentElement.dataset.tema === "oscuro" ? "claro" : "oscuro";
+    document.documentElement.dataset.tema = n; try { localStorage.setItem("pf-tema", n); } catch (e) {}
+  };
+})();
+
+async function cargarDia(f) {
+  if (!cache[f]) cache[f] = fetch(`data/dias/${f}.json?v=${IDX.actualizado}`).then(r => r.ok ? r.json() : {noticias: []}).catch(() => ({noticias: []}));
+  return cache[f];
+}
+const chips = n => n.categorias.map(c => `<span class="chip" style="--c:${COLORES[c] || "#555"}">${esc(CATS[c] || c)}</span>`).join("");
+const estrellas = k => `<span class="estrellas" title="Importancia ${k}/5">${"★".repeat(k)}</span>`;
+const pie = (n, conFecha) => `<div class="pie"><span>${esc(n.fuente)}${conFecha ? " · " + fechaCorta(n._dia) : ""}</span>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">Leer nota ↗</a>` : ""}</div>`;
+
+function tarjeta(n, grande, conFecha) {
+  const c = COLORES[n.categorias[0]] || "#1b4fd8";
+  return `<article class="card" style="--c:${c}">
+    <div class="chips">${chips(n)}<span class="ent">${esc(n.entidad)}</span>${estrellas(n.importancia)}</div>
+    ${grande && n.dato_cifra ? `<div class="dato">${esc(n.dato_cifra)}<small>${esc(n.dato_contexto)}</small></div>` : ""}
+    <h3>${esc(n.titulo)}</h3>
+    <p class="${n.resumen.split(" ").length > 70 ? "largo" : ""}">${esc(n.resumen)}</p>${n.resumen.split(" ").length > 70 ? `<button class="mas" onclick="this.previousElementSibling.classList.toggle('abierto');this.textContent=this.textContent==='Leer más'?'Leer menos':'Leer más'">Leer más</button>` : ""}
+    ${n.etiquetas?.length ? `<div class="tags">${n.etiquetas.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
+    ${pie(n, conFecha)}
+  </article>`;
+}
+
+async function mostrarDia(f) {
+  diaActual = f; location.hash = f;
+  const i = IDX.dias.findIndex(d => d.fecha === f);
+  $("sel-dia").value = f; $("ant").disabled = i >= IDX.dias.length - 1; $("sig").disabled = i <= 0;
+  const d = await cargarDia(f);
+  d.noticias.forEach(n => n._dia = f);
+  $("titulo-dia").textContent = cap(fechaLarga(f));
+  $("meta").textContent = `${d.noticias.length} noticias${d.generado ? " · generado " + d.generado.slice(11) + " (hora Lima)" : ""}`;
+  $("panorama").hidden = !d.panorama; $("panorama-txt").textContent = d.panorama || "";
+  $("top").innerHTML = d.noticias.slice(0, 3).map((n, k) => tarjeta(n, true)).join("");
+  $("sec-top").hidden = !d.noticias.length;
+  // filtros de categoría disponibles ese día
+  const presentes = [...new Set(d.noticias.flatMap(n => n.categorias))];
+  $("f-cats").innerHTML = [`<button class="fchip ${catSel ? "" : "on"}" data-c="">Todos los temas</button>`]
+    .concat(presentes.map(c => `<button class="fchip ${catSel === c ? "on" : ""}" data-c="${c}" style="--c:${COLORES[c]}"><i></i>${esc(CATS[c] || c)}</button>`)).join("");
+  renderLista();
+}
+
+async function renderLista() {
+  let items, conFecha = false;
+  if (q.length >= 2) {           // búsqueda: primero en el índice, luego solo los días que coinciden
+    conFecha = true;
+    if (!BUSQ) BUSQ = fetch(`data/busqueda.json?v=${IDX.actualizado}`).then(r => r.json()).catch(() => []);
+    const norm = x => x.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
+    const palabras = norm(q).split(/\s+/).filter(Boolean);
+    const ids = new Set((await BUSQ).filter(r => { const t = norm(r.slice(1).join(" ")); return palabras.every(p => t.includes(p)); }).map(r => r[0]));
+    const fechas = [...new Set([...ids].map(id => id.slice(0, 10)))].sort().reverse();
+    const datos = await Promise.all(fechas.map(cargarDia));
+    items = datos.flatMap((d, k) => d.noticias.filter(n => ids.has(n.id)).map(n => (n._dia = fechas[k], n)));
+    $("lead-lista").textContent = `${items.length} resultados para “${q}” en todo el archivo.`;
+  } else {
+    items = (await cargarDia(diaActual)).noticias.slice(3);
+    $("lead-lista").textContent = "Filtra por tema o entidad, o busca en todo el archivo.";
+  }
+  if (catSel) items = items.filter(n => n.categorias.includes(catSel));
+  if (entSel) items = items.filter(n => n.entidad === entSel);
+  $("lista").innerHTML = items.length ? items.map(n => tarjeta(n, false, conFecha)).join("")
+    : `<div class="vacio">${q || catSel || entSel ? "No hay noticias con esos filtros." : "Las noticias principales del día están arriba."}</div>`;
+}
+
+async function renderSemana() {
+  const dias = IDX.dias.filter(d => new Date(d.fecha) >= new Date(new Date(IDX.dias[0].fecha) - 6 * 864e5));
+  const datos = await Promise.all(dias.map(d => cargarDia(d.fecha)));
+  const todo = datos.flatMap((d, k) => d.noticias.map(n => ({...n, _dia: dias[k].fecha})));
+  todo.sort((a, b) => b.importancia - a.importancia || b._dia.localeCompare(a._dia));
+  $("semana").innerHTML = todo.slice(0, 5).map(n => `<li><div>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>` : `<a href="#${n._dia}" onclick="mostrarDia('${n._dia}');return false">${esc(n.titulo)}</a>`}
+    <span class="ent">${fechaCorta(n._dia)} · ${esc(n.entidad)} · ${esc(n.fuente)}</span></div></li>`).join("");
+  $("sec-semana").hidden = !todo.length;
+}
+
+/* eventos */
+$("ant").onclick = () => { const i = IDX.dias.findIndex(d => d.fecha === diaActual); mostrarDia(IDX.dias[i + 1].fecha); };
+$("sig").onclick = () => { const i = IDX.dias.findIndex(d => d.fecha === diaActual); mostrarDia(IDX.dias[i - 1].fecha); };
+$("sel-dia").onchange = e => mostrarDia(e.target.value);
+$("f-cats").onclick = e => { const b = e.target.closest(".fchip"); if (!b) return; catSel = b.dataset.c;
+  [...$("f-cats").children].forEach(x => x.classList.toggle("on", x === b)); renderLista(); };
+$("f-ent").onchange = e => { entSel = e.target.value; renderLista(); };
+let tq; $("q").oninput = e => { clearTimeout(tq); tq = setTimeout(() => { q = e.target.value.trim(); renderLista(); }, 250); };
+
+fetch("data/indice.json?v=" + Date.now()).then(r => r.json()).then(async idx => {
+  IDX = idx; CATS = idx.categorias || {};
+  if (!IDX.dias.length) {
+    ["sec-top", "sec-semana"].forEach(id => $(id).hidden = true);
+    $("lista").innerHTML = `<div class="vacio">Todavía no hay boletines. El primero se publicará automáticamente en la próxima corrida diaria (07:41, hora Lima).</div>`;
+    $("ant").disabled = $("sig").disabled = true; return;
+  }
+  $("sel-dia").innerHTML = IDX.dias.map(d => `<option value="${d.fecha}">${cap(fechaLarga(d.fecha))} (${d.n})</option>`).join("");
+  ["Banca","Cajas municipales","Cajas rurales","Financieras","Cooperativas","SBS","BCRP","Fintech","AFP y seguros","Estado","Sistema financiero"]
+    .forEach(e => $("f-ent").insertAdjacentHTML("beforeend", `<option>${e}</option>`));
+  const h = location.hash.slice(1);
+  await mostrarDia(IDX.dias.some(d => d.fecha === h) ? h : IDX.dias[0].fecha);
+  renderSemana();
+  $("gen").textContent = "Última actualización: " + IDX.actualizado + " (hora Lima). Se actualiza solo todos los días.";
+}).catch(() => { $("lista").innerHTML = `<div class="vacio">No se pudieron cargar las noticias.</div>`; });
+</script>
+</body>
+</html>

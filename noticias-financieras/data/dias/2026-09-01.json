@@ -1,0 +1,113 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Mayor ahorro y liquidez elevan la capacidad de financiar inversión privada con recursos locales",
+   "resumen": "Las condiciones macroeconómicas favorables han impulsado una mayor acumulación de ahorro interno y liquidez en el sistema financiero y en las empresas, generando un mayor margen para financiar inversión privada con recursos locales. En el segundo trimestre de 2026, la brecha externa ahorro-inversión alcanzó 4,5% del PBI y acumuló 11 trimestres en terreno positivo, mientras que el ahorro interno aumentó en 2 puntos del PBI respecto al año anterior y la inversión privada se ubicó alrededor de 17% del PBI. Entre los segundos trimestres de 2025 y 2026, la liquidez del sistema financiero pasó de 43% a 45% del PBI, y en las empresas bancarias el stock de liquidez aumentó de S/ 364 763 millones en julio de 2025 a S/ 406 595 millones en julio de 2026. El mayor flujo de depósitos ha llevado además a bancos como BBVA Perú y Banco Pichincha a reducir la necesidad de realizar emisiones para financiar el crecimiento del crédito, mientras empresas de sectores como minería, pesca y agroexportación mantienen excedentes de caja en depósitos e instrumentos de bajo riesgo. La nota señala que estos recursos podrían trasladarse posteriormente hacia inversión y consumo, aunque para ello también se requiere mayor confianza, claridad sobre la rentabilidad esperada y un entorno que facilite la ejecución de proyectos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "ahorro interno",
+    "liquidez",
+    "inversión privada",
+    "depósitos"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/macroeconomia/ahorro-y-liquidez-el-colchon-que-podria-acelerar-la-inversion-privada",
+   "publicado": "2026-09-01T12:00:00-05:00",
+   "id": "2026-09-01-01"
+  },
+  {
+   "titulo": "BCP redimirá anticipadamente bonos subordinados por US$ 500 millones emitidos en 2021",
+   "resumen": "El Banco de Crédito del Perú (BCP) ejercerá el 30 de septiembre de 2026 la opción de redención anticipada sobre la totalidad de los bonos subordinados por US$ 500 millones emitidos en marzo de 2021 y con vencimiento original en septiembre de 2031, operación que ya cuenta con autorización de la SBS mediante la Resolución N.° 00167-2026. El banco pagará el 100% del principal, además de los intereses devengados y otros montos pendientes que correspondan según los términos de la emisión. Los bonos fueron colocados con una tasa fija de 3.25% anual y contemplaban desde su origen una primera fecha de “call” en septiembre de 2026; de no haberse ejercido, la tasa habría pasado a una referencia equivalente al rendimiento del Tesoro de Estados Unidos a cinco años más 245 puntos básicos. La decisión implica retirar anticipadamente esta obligación subordinada antes de que ingrese a su nueva etapa de remuneración, bajo las condiciones contractuales previstas desde la emisión.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BCP",
+    "bonos subordinados",
+    "redención anticipada",
+    "deuda subordinada"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/bcp-ejercera-opcion-de-redencion-anticipada-de-bonos-subordinados-por-us500-millones/",
+   "publicado": "2026-09-01T12:00:00-05:00",
+   "id": "2026-09-01-02"
+  },
+  {
+   "titulo": "Banca múltiple reduce en 15,5% los créditos castigados durante el primer semestre de 2026",
+   "resumen": "Las empresas de la banca múltiple castigaron S/ 3 320,8 millones en créditos incobrables entre enero y junio de 2026, monto 15,5% menor a los S/ 3 929,9 millones registrados en el mismo periodo de 2025. La reducción estuvo explicada principalmente por los créditos de consumo, cuyos castigos cayeron 20,3% hasta S/ 1 979,8 millones y representaron 59,6% del total, mientras que los créditos a pequeñas empresas disminuyeron 11,1% hasta S/ 954,7 millones; en conjunto, ambos segmentos concentraron 88,3% de los castigos del sistema. Entre los principales bancos, BBVA registró la mayor reducción, de 51,5% hasta S/ 243,1 millones, seguido por Interbank con una caída de 26,2%, mientras que el BCP mostró un comportamiento contrario al elevar sus castigos 19,1% hasta S/ 1 053,9 millones, aumentando su participación en el total de 22,5% a 31,7%. Asimismo, los castigos a microempresas crecieron 21%, los hipotecarios aumentaron 328,1% y los de medianas empresas disminuyeron 42,5%.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "banca múltiple",
+    "créditos castigados",
+    "BCP",
+    "BBVA"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/banca-multiple-castiga-s-3320-8-millones-en-creditos-incobrables-15-5-menos-que-en-2025/",
+   "publicado": "2026-09-01T12:00:00-05:00",
+   "id": "2026-09-01-03"
+  },
+  {
+   "titulo": "Depósitos de ahorro podrían empezar a pagar impuesto a la renta desde 2027",
+   "resumen": "El Ejecutivo evalúa no renovar la exoneración del impuesto a la renta sobre los intereses generados por los depósitos en el sistema financiero, beneficio que vence el 31 de diciembre de 2026, como parte de una revisión orientada a fortalecer la sostenibilidad de las finanzas públicas. Actualmente, más de 10 millones de personas mantienen cuentas de ahorro por alrededor de S/ 243,000 millones, y especialistas consultados advierten que gravar estos rendimientos podría reducir la rentabilidad real de los depósitos, desincentivar el ahorro formal y la bancarización, y generar presión al alza sobre las tasas pasivas si los clientes exigen mayores rendimientos para compensar el impuesto. La tasa promedio de los depósitos a plazo a un año se ubica en 3,7%, mientras que la inflación sería de 3,8%, por lo que una eventual tasa de impuesto de 5% o menor podría afectar especialmente a los ahorristas de menores ingresos. También se plantea evaluar una tasa escalonada que empiece a aplicarse solo a partir de determinado nivel de depósitos, mientras los especialistas señalan que parte de los ahorros podría migrar hacia alternativas como fondos mutuos, mercado de capitales o incluso esquemas informales si la medida reduce significativamente su atractivo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "depósitos de ahorro",
+    "impuesto a la renta",
+    "exoneración tributaria",
+    "tasas pasivas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/ahorros-pagarian-impuesto-a-la-renta-desde-2027-que-haran-depositantes-noticia/",
+   "publicado": "2026-09-01T12:00:00-05:00",
+   "id": "2026-09-01-04"
+  },
+  {
+   "titulo": "Empresas de crédito y emisoras de dinero electrónico podrán ingresar más rápido al sistema financiero",
+   "resumen": "La SBS modificó el proceso de autorización para nuevas empresas del sistema financiero, reduciendo los plazos y estableciendo procedimientos diferenciados según el nivel de riesgo y complejidad de cada entidad. La nueva regulación incorpora una etapa de precalificación de hasta 15 días calendario y fija para la autorización de organización plazos de 90 días para empresas no captadoras de depósitos, 70 días para las que accedan a la modalidad especial y 120 días para el procedimiento estándar, frente a un proceso que antes podía tomar alrededor de 240 días. Especialistas señalan que la medida podría facilitar especialmente el ingreso de empresas de crédito —antes edpymes— y emisoras de dinero electrónico, segmentos en los que ya existe un número importante de solicitudes, y favorecer una mayor competencia en créditos y una posible presión para reducir tasas de interés. La norma también simplifica el estudio de factibilidad requerido para obtener la autorización de organización, reduciendo y adecuando sus exigencias al tamaño y nivel de riesgo de cada empresa.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "empresas de crédito",
+    "dinero electrónico",
+    "autorización financiera"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/empresas-que-no-captan-depositos-aceleraran-ingreso-al-peru-que-ganaran-clientes-noticia/",
+   "publicado": "2026-09-01T12:00:00-05:00",
+   "id": "2026-09-01-05"
+  }
+ ],
+ "fecha": "2026-09-01",
+ "generado": ""
+}

@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos destacan mayor uso de tarjetas de crédito como medio de pago y buscan fortalecer sus ecosistemas digitales",
+   "resumen": "El crecimiento del uso de tarjetas de crédito en el Perú responde principalmente a un mayor uso como medio de pago cotidiano y a la tendencia de los clientes a cancelar la totalidad de sus deudas mensuales. Según BBVA, este comportamiento también se ve favorecido por una mayor liquidez proveniente de los retiros de fondos de AFP y CTS. Por su parte, Interbank señaló que el 86% de sus clientes utiliza su tarjeta al menos una vez al mes y el 26% ya la tiene vinculada a billeteras digitales. Asimismo, los beneficios como puntos y cashback incentivan su uso recurrente. Hacia adelante, los bancos identifican oportunidades de crecimiento mediante ofertas más personalizadas y el desarrollo de ecosistemas digitales que integren a consumidores y comercios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Tarjetas de crédito",
+    "BBVA",
+    "Interbank",
+    "uso transaccional"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/banca/tarjetas-de-credito-como-el-mayor-uso-transaccional-esta-impulsando-su-crecimiento",
+   "publicado": "2026-11-09T12:00:00-05:00",
+   "id": "2026-11-09-01"
+  },
+  {
+   "titulo": "SBS elevará entre 8% y 10% la reserva objetivo del Fondo de Seguro de Depósitos para reforzar protección a ahorristas",
+   "resumen": "La SBS dispuso cambios en el esquema de aportes al Fondo de Seguro de Depósitos (FSD) para que la prima pagada por las entidades financieras dependa no solo de su nivel de riesgo, sino también del tamaño objetivo del fondo. La nueva regulación establece que la reserva objetivo del FSD deberá ubicarse entre 8% y 10% de los depósitos asegurados, frente a un nivel de 6% registrado en septiembre de 2026, con el objetivo de contar con recursos suficientes para atender eventuales escenarios de estrés. Si el fondo se mantiene por debajo de esa banda durante dos trimestres consecutivos, las primas subirán al 80% de las tasas de aporte vigentes; si supera el rango durante dos trimestres, las primas se reducirán al 60%. El FSD cubre actualmente hasta S/ 123,000 por ahorrista y por entidad financiera y protege a personas e instituciones sin fines de lucro. La SBS revisará el rango objetivo cada cuatro años o antes si se presenta una situación de riesgo relevante.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo",
+    "solvencia"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "Fondo de Seguro de Depósitos",
+    "SBS",
+    "ahorristas",
+    "cobertura"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-y-cajas-habra-mas-proteccion-para-ahorristas-incluso-si-hay-crisis-noticia/",
+   "publicado": "2026-11-09T12:00:00-05:00",
+   "id": "2026-11-09-02"
+  },
+  {
+   "titulo": "Colocación de bonos corporativos crece 79% a septiembre por mayor demanda institucional",
+   "resumen": "La emisión de bonos corporativos en el mercado local registró un crecimiento de 79% a septiembre de 2026, impulsada por la recuperación de la demanda de inversionistas institucionales y por un mayor interés en instrumentos denominados tanto en soles como en dólares. La nota señala que aseguradoras y otros inversionistas institucionales vienen teniendo un papel relevante en las colocaciones, mientras el mayor apetito por bonos en moneda nacional responde en parte a la tendencia de apreciación del sol frente al dólar. El repunte refleja una mayor actividad de financiamiento de empresas mediante el mercado de capitales, luego de un periodo de menor dinamismo en las emisiones de deuda.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "bonos corporativos",
+    "mercado de capitales",
+    "emisiones",
+    "soles"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/empresas-aceleran-financiamiento-con-bonos-en-soles-y-dolares-que-las-incentiva-hoy-noticia/",
+   "publicado": "2026-11-09T12:00:00-05:00",
+   "id": "2026-11-09-03"
+  }
+ ],
+ "fecha": "2026-11-09",
+ "generado": ""
+}

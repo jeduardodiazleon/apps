@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos reducen hasta 5% la cuota inicial para créditos hipotecarios destinados a inversión",
+   "resumen": "Los bancos vienen ofreciendo menores cuotas iniciales en créditos hipotecarios destinados a la compra de viviendas con fines de inversión, especialmente para clientes del segmento afluente. Según el BCP, la cuota inicial suele ubicarse alrededor de 10%, aunque algunos clientes pueden acceder a 5%, lo que implica que la entidad financie hasta 95% del valor del inmueble. Estos clientes suelen presentar mayores ingresos, patrimonio y liquidez, por lo que también pueden acceder a tasas de interés inferiores al promedio del sistema, que se sitúa en 7,62% anual. El monto promedio de estos créditos fluctúa entre US$ 80 000 y US$ 120 000 y, en algunos casos, el ingreso generado por el alquiler de la propiedad se utiliza para pagar íntegramente la cuota hipotecaria. El BCP además mantiene acuerdos con empresas administradoras de departamentos para dar mayor certeza sobre los ingresos futuros por alquiler y reducir el riesgo de la operación. Entre las zonas con mayor dinamismo para este tipo de inversión se encuentran San Isidro, Miraflores, Surco, San Borja, San Miguel, Pueblo Libre y Jesús María.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "créditos hipotecarios",
+    "cuota inicial",
+    "inversión inmobiliaria",
+    "BCP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-bajan-cuota-inicial-de-creditos-hipotecarios-a-5-a-quienes-dan-facilidad-noticia/",
+   "publicado": "2026-10-15T12:00:00-05:00",
+   "id": "2026-10-15-01"
+  },
+  {
+   "titulo": "Mala gestión del flujo de caja lleva a empresas a endeudarse para cubrir gastos corrientes",
+   "resumen": "Una gestión inadecuada del flujo de caja puede llevar a las empresas a recurrir a deuda para cumplir obligaciones inmediatas como el pago de proveedores, servicios o planillas, aun cuando el negocio registre ventas o utilidades. Renzo Peche, CEO de Cuentas Claras, señaló que las empresas deben priorizar el efectivo disponible para cubrir compromisos de corto plazo y evitar que una parte excesiva de las ventas quede pendiente de cobro. Advirtió que algunos negocios terminan solicitando créditos con tasas de 25%, 30%, 35% o incluso 40% para afrontar sus pagos mensuales, situación que puede agravarse si se vuelve recurrente. También recomendó mantener un colchón adicional de efectivo, establecer estrategias y fechas claras de cobranza y aplicar filtros a los clientes para reducir retrasos. Además, destacó la importancia de que los empresarios conozcan conceptos básicos de contabilidad y sepan interpretar estados de resultados y balances para identificar problemas en la gestión del negocio.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "flujo de caja",
+    "endeudamiento",
+    "MYPE",
+    "liquidez"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/pago-de-sueldos-que-hacen-las-empresas-con-problemas-de-caja-para-cumplir-noticia/",
+   "publicado": "2026-10-15T12:00:00-05:00",
+   "id": "2026-10-15-02"
+  }
+ ],
+ "fecha": "2026-10-15",
+ "generado": ""
+}

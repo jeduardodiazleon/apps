@@ -1,0 +1,94 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "BCP eleva 12,6% su cartera de créditos y mejora sus indicadores de morosidad a setiembre",
+   "resumen": "El BCP alcanzó S/ 139 950 millones en créditos directos a setiembre de 2026, 12,6% más que al cierre de 2025, mientras la cartera vencida y en cobranza judicial disminuyó 6,3% y el ratio de morosidad bajó de 3,14% a 2,61%. El crecimiento estuvo impulsado principalmente por los préstamos, que aumentaron 15,2% hasta S/ 114 797 millones, y por la banca minorista, cuya cartera creció 16,1% y pasó a representar 52,9% del total. Dentro de este segmento, los créditos de consumo avanzaron 27,2% hasta S/ 26 007 millones, superando a los hipotecarios, mientras los créditos a microempresas crecieron 213%, aunque mantuvieron una participación reducida de 0,3%. En calidad de cartera, los créditos clasificados como normales aumentaron su participación de 92,35% a 93,72%, mientras la cartera deteriorada bajó de 5,10% a 4,34%. Las provisiones se mantuvieron prácticamente estables en S/ 6 855 millones y la cobertura sobre la cartera vencida y judicial subió a 187,7%. Además, 51% de la cartera de créditos directos se concentró en aproximadamente 880 clientes, frente a 639 clientes al cierre de 2025.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BCP",
+    "cartera de créditos",
+    "morosidad",
+    "banca minorista"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-11-03T12:00:00-05:00",
+   "id": "2026-11-03-01"
+  },
+  {
+   "titulo": "Fintech y bancos deberán cumplir estándares comunes para compartir datos de clientes en finanzas abiertas",
+   "resumen": "La SBS publicó un segundo bloque normativo para el desarrollo de las finanzas abiertas en Perú, que establece reglas comunes de interoperabilidad, seguridad y continuidad operativa para bancos, fintech y demás participantes que intercambien información de clientes. La propuesta define estándares mínimos para las API y busca evitar que cada entidad imponga requisitos técnicos propios o acuerdos bilaterales adicionales para acceder a los datos comprendidos en el sistema. También incorpora el principio de reciprocidad, por el cual los participantes deberán ajustarse a reglas comunes para suministrar y recibir información. Como salvaguarda, las entidades no podrán exigir a los usuarios que entreguen a terceros sus claves bancarias u otras credenciales ni utilizar mecanismos que simulen la interacción del cliente con los canales digitales de la entidad que administra los datos. La autenticación seguirá realizándose mediante los mecanismos de seguridad de cada proveedor de datos y la infraestructura común facilitará el intercambio autorizado sin centralizar la información financiera personal de los usuarios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "finanzas abiertas",
+    "open finance",
+    "fintech"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-11-03T12:00:00-05:00",
+   "id": "2026-11-03-02"
+  },
+  {
+   "titulo": "Caja Cusco refuerza protección de emprendedores frente a riesgos climáticos con seguro multiriesgo",
+   "resumen": "Caja Cusco incorporó a su campaña navideña una propuesta de protección patrimonial para emprendedores mediante su Seguro Multiriesgo, orientado a cubrir eventualidades como lluvias, inundaciones, deslizamientos, sismos e incendios. La entidad señaló que busca complementar el financiamiento con mecanismos de prevención que ayuden a proteger la mercadería y la continuidad de los pequeños negocios ante eventos climáticos adversos. A julio de 2026, Caja Cusco registraba una participación de 29,5% en los créditos del mercado cusqueño y, durante el año, incorporó a más de 26 000 nuevos clientes a través de su red de agencias a nivel nacional. La iniciativa forma parte de la campaña “Juntos somos imperio” y se enmarca en una estrategia orientada a fortalecer la relación con emprendedores mediante financiamiento y soluciones de protección frente a riesgos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "credito"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Cusco",
+    "seguro multiriesgo",
+    "riesgos climáticos",
+    "emprendedores"
+   ],
+   "fuente": "Business Empresarial",
+   "url": "https://www.businessempresarial.com.pe/caja-cusco-impulsa-la-proteccion-patrimonial-de-los-emprendedores-frente-a-riesgos-climaticos/",
+   "publicado": "2026-11-03T12:00:00-05:00",
+   "id": "2026-11-03-03"
+  },
+  {
+   "titulo": "BBVA Perú supera 543 millones de transacciones en su app y eleva 34% su uso interanual",
+   "resumen": "BBVA Perú registró más de 543 millones de transacciones en su aplicación entre enero y setiembre de 2026, 34% más que en el mismo periodo del año anterior, mientras la app concentró 86% de las operaciones monetarias y superó los 3 millones de usuarios activos. La digitalización también ganó peso en la contratación de productos: 81% de las ventas del banco se realizó por canales digitales, con una participación de 92% en operaciones de cambio de moneda, 56% en créditos de consumo, 52% en tarjetas de crédito y 33% en cuentas. Durante el tercer trimestre, la entidad incorporó funcionalidades como Tap on Phone, que permite recibir pagos con tarjeta directamente desde el celular sin utilizar un POS, además de mejoras en el modo discreto y en la gestión de pagos automáticos. BBVA también continuó desarrollando Blue Buddy, su copiloto comercial para apoyar a los asesores con argumentos personalizados, respuestas a objeciones y propuestas adaptadas a las necesidades de los clientes.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "rentabilidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BVA Perú",
+    "banca digital",
+    "aplicación móvil",
+    "transacciones"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/transformacion/bbva-peru-supera-los-543-millones-de-transacciones-en-su-app-y-crece-34/",
+   "publicado": "2026-11-03T12:00:00-05:00",
+   "id": "2026-11-03-04"
+  }
+ ],
+ "fecha": "2026-11-03",
+ "generado": ""
+}

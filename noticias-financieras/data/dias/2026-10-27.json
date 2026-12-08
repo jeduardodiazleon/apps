@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Préstamos rápidos en línea concentran demanda en montos de S/ 100 a S/ 500",
+   "resumen": "La demanda de préstamos rápidos en Perú se concentra principalmente en montos pequeños de entre S/ 100 y S/ 500, destinados a cubrir gastos cotidianos, servicios o emergencias, según un reporte de Acierto.pe. La mayoría de las consultas se realiza desde teléfonos móviles y suele provenir de usuarios que buscan procesos simples, pocos requisitos y desembolsos rápidos. Entre las búsquedas más frecuentes aparecen términos como “solo con DNI”, “sin historial crediticio” o “estando en Infocorp”, lo que refleja las dificultades de acceso al crédito formal de personas sin historial o con problemas crediticios y su mayor exposición a ofertas informales o fraudulentas. Acierto.pe recomienda comparar la TCEA, verificar que la entidad sea formal, revisar el monto neto recibido, el plazo y la fecha de pago, y evaluar varias alternativas antes de contratar. El reporte también señala que solo 13% de los adultos presenta un nivel alto de conocimientos financieros, mientras 41% tiene un nivel bajo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "préstamos rápidos",
+    "fintech",
+    "crédito digital",
+    "TCEA"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/prestamos-rapidos-que-buscan-los-peruanos-cuando-necesitan-dinero-urgente/",
+   "publicado": "2026-10-27T12:00:00-05:00",
+   "id": "2026-10-27-01"
+  },
+  {
+   "titulo": "Crédito al sector privado crece 10,3% en setiembre impulsado por préstamos a personas",
+   "resumen": "El crédito total al sector privado alcanzó S/ 469 363 millones en setiembre de 2026 y creció 10,3% interanual, manteniendo la misma tasa de agosto, aunque en términos mensuales avanzó apenas 0,1%. El principal impulso provino del financiamiento a personas, que aumentó 11% interanual hasta S/ 198 485 millones, con los créditos de consumo creciendo 13,2% y los hipotecarios 7,8%. En contraste, el crédito a empresas moderó su expansión anual de 10,2% a 9,8% y cayó 0,6% frente a agosto. Por monedas, los créditos en soles crecieron 9,2% interanual y los denominados en dólares 14,1%, mientras la dolarización total del crédito se mantuvo en 22,5%. Los depósitos del sector privado aumentaron 15,5% interanual, destacando los depósitos a la vista con 19,4%, los de ahorro con 16,6% y los depósitos a plazo con 11,1%.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito al sector privado",
+    "BCRP",
+    "crédito a personas",
+    "consumo"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/credito-al-sector-privado-crecio-103-en-setiembre-impulsado-por-prestamos-a-personas/",
+   "publicado": "2026-10-27T12:00:00-05:00",
+   "id": "2026-10-27-02"
+  }
+ ],
+ "fecha": "2026-10-27",
+ "generado": ""
+}

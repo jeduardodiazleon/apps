@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Cuentas de ahorro y corrientes serán los primeros productos en compartir información bajo el esquema de finanzas abiertas",
+   "resumen": "La SBS publicó el primer bloque de normas de su proyecto de finanzas abiertas, que permitirá compartir información financiera entre entidades con autorización previa del usuario. Desde el 1 de enero de 2028, las cuentas de ahorro y corrientes serán los primeros productos incorporados al esquema, mientras que las tarjetas de crédito se sumarán desde el 1 de julio de ese año. En la primera etapa podrán compartirse datos sobre tipo de cuenta, titularidad, tasas de interés, saldos y movimientos, incluidos depósitos, retiros, transferencias, pagos y compras, con un historial inicial de 12 meses que se ampliará gradualmente hasta tres años. La información podrá ayudar a los usuarios a comparar productos, gestionar mejor sus finanzas y facilitar que las entidades evalúen su capacidad de pago a partir de ingresos y gastos reales, incluso sin una relación previa con el cliente. El intercambio requerirá consentimiento expreso, en el que deberá precisarse qué información se compartirá, con qué entidades, para qué finalidad y por cuánto tiempo, y podrá ser revocado por el usuario.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "finanzas abiertas",
+    "SBS",
+    "cuentas de ahorro",
+    "cuentas corrientes"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-10-20T12:00:00-05:00",
+   "id": "2026-10-20-01"
+  },
+  {
+   "titulo": "SBS plantea estándares obligatorios de API y ciberseguridad para implementar las finanzas abiertas en Perú",
+   "resumen": "La SBS puso en consulta pública un nuevo bloque del proyecto de Reglamento General del Sistema de Finanzas Abiertas, que establece reglas sobre infraestructura digital común, marco de confianza, estándares técnicos, ciberseguridad y calidad de los datos. La propuesta dispone que el intercambio de información se realice directamente entre las entidades proveedoras y receptoras, sin centralizar los datos de los usuarios, y crea herramientas como un Directorio de Participantes, portal público, portal para desarrolladores y ambientes de prueba antes de operar en producción. También establece estándares obligatorios para las API, incluyendo OpenAPI, arquitectura REST, formato JSON y referencias a ISO 20022, además de exigencias para autenticación, autorización, cifrado, firmas, certificados y tokens. Las entidades deberán verificar permanentemente la identidad y habilitación de sus contrapartes, rechazar interacciones cuando no puedan validar esos elementos y mantener registros para auditoría y supervisión. Asimismo, los proveedores deberán entregar información consistente con sus registros oficiales, mientras que los receptores serán responsables por las transformaciones, agregaciones o inferencias que realicen sobre los datos recibidos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "finanzas abiertas",
+    "open finance",
+    "API"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/sbs-plantea-estandares-obligatorios-de-api-y-ciberseguridad-para-las-finanzas-abiertas/",
+   "publicado": "2026-10-20T12:00:00-05:00",
+   "id": "2026-10-20-02"
+  }
+ ],
+ "fecha": "2026-10-20",
+ "generado": ""
+}

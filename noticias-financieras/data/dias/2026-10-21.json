@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "ProEmpresa eleva su capital a S/ 82,76 millones y prepara nuevo plan de fortalecimiento patrimonial",
+   "resumen": "Financiera ProEmpresa incrementó su capital social de S/ 77,71 millones a S/ 82,76 millones tras ejecutar tres etapas de aumento de capital por un total de S/ 5,04 millones, como parte de su proceso de adecuación para cumplir con los niveles de solvencia requeridos por la SBS. La tercera etapa incorporó S/ 2,54 millones mediante la emisión de 254 005 nuevas acciones con valor nominal de S/ 10. Además, la junta de accionistas encargó al Directorio y a la Gerencia General la elaboración de un Plan de Fortalecimiento Patrimonial para 2026-2027, que podrá incluir nuevos aportes de capital de los accionistas actuales, la incorporación de terceros inversionistas y eventuales cambios en la composición accionaria. El Directorio deberá evaluar las alternativas de financiamiento y reportar a la junta, al menos cada seis meses, los avances de las medidas adoptadas, aunque todavía no se han definido montos adicionales, plazos específicos ni posibles nuevos inversionistas.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Financieras",
+   "importancia": 3,
+   "etiquetas": [
+    "ProEmpresa",
+    "aumento de capital",
+    "fortalecimiento patrimonial",
+    "solvencia"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/proempresa-alista-nuevo-plan-de-fortalecimiento-patrimonial-para-2026-2027/",
+   "publicado": "2026-10-21T12:00:00-05:00",
+   "id": "2026-10-21-01"
+  },
+  {
+   "titulo": "SBS prevé ingreso de nuevos jugadores internacionales al sistema financiero peruano en 2027",
+   "resumen": "La SBS informó que varios actores internacionales han mostrado interés en ingresar al mercado financiero peruano y que algunos podrían iniciar sus procesos de licenciamiento en 2027. Sergio Espinosa, jefe de la SBS, señaló que en los últimos dos años tres financieras se convirtieron en bancos, dos cooperativas obtuvieron licencia para operar como financieras y un banco europeo con modelo 100% digital ya se encuentra en proceso de ingreso y comenzaría a operar el próximo año. La Superintendencia también redujo en 40% el tiempo de análisis de nuevas licencias y destacó que la legislación peruana ya permite bancos completamente digitales con una sola agencia física. Espinosa indicó además que el avance de la digitalización implica mayores exigencias de ciberseguridad y requiere que el regulador actúe con mayor rapidez. En el sistema previsional, adelantó una norma para permitir alianzas comerciales de las AFP y cambios en las reglas de inversión, mientras reiteró la posición contraria de la SBS a nuevos retiros de fondos previsionales.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "nuevos bancos",
+    "licencias financieras",
+    "banca digital"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/banca/sbs-preve-el-ingreso-de-nuevos-jugadores-internacionales-al-sistema-financiero-peruano-en-2027",
+   "publicado": "2026-10-21T12:00:00-05:00",
+   "id": "2026-10-21-02"
+  }
+ ],
+ "fecha": "2026-10-21",
+ "generado": ""
+}

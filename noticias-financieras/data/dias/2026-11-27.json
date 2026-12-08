@@ -1,0 +1,28 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Tapp entra en fase de certificación con 20 participantes antes de iniciar piloto en diciembre",
+   "resumen": "El BCRP avanza en la implementación de Tapp, su nueva Plataforma de Pagos Minoristas, y ya se encuentra en la etapa de certificación de los primeros participantes antes del piloto controlado previsto para el 23 de diciembre de 2026. La infraestructura permitirá que los usuarios inicien pagos desde aplicaciones distintas de aquellas de las entidades donde mantienen sus fondos, mediante una arquitectura que separa al Proveedor de Cuenta, el Proveedor de Accesos y Conexiones y el Tercero Proveedor de Aplicaciones de Pagos. Tapp permitirá operaciones P2P, pagos a comercios, solicitudes de pago, códigos QR y pagos integrados en aplicaciones y comercio electrónico, además de incorporar el Tapp ID junto con el número de celular como identificadores. La plataforma se conectará con la CCE y con los directorios existentes para aprovechar la interoperabilidad ya desarrollada. El proyecto contempla 20 entidades financieras y no financieras, que se incorporarán progresivamente en tres grupos conforme superen pruebas funcionales, de integración, APIs, conectividad y procesamiento de pagos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "Tapp",
+    "BCRP",
+    "pagos digitales",
+    "interoperabilidad"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/pagos-digitales/tapp-entra-en-fase-de-certificacion-antes-de-iniciar-su-piloto-en-diciembre/",
+   "publicado": "2026-11-27T12:00:00-05:00",
+   "id": "2026-11-27-01"
+  }
+ ],
+ "fecha": "2026-11-27",
+ "generado": ""
+}

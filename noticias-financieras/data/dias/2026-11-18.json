@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Financiera Confianza busca ampliar atención a población vulnerable y reforzar medidas frente a El Niño",
+   "resumen": "La Fundación Microfinanzas BBVA señaló que su objetivo en Perú es ampliar la escala de clientes de Financiera Confianza y llegar al mayor número posible de personas vulnerables, con la meta de que al menos 7 de cada 10 nuevos clientes sean pobres o tengan ingresos inferiores a tres veces la línea de pobreza monetaria. Javier M. Flores, director general de la Fundación, indicó que la operación peruana es la más grande del grupo por balance y la segunda por número de clientes, y que Financiera Confianza atiende a un segmento de microempresarios distinto al del banco BBVA. La entidad mantendrá el fortalecimiento de su capital mediante la reinversión de utilidades. Frente al Fenómeno El Niño, viene geolocalizando a los emprendedores más expuestos, reforzando su resiliencia mediante seguros paramétricos, apoyando a agricultores con técnicas de diversificación de cultivos y evaluando líneas de crédito que se activen ante eventos climáticos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Financieras",
+   "importancia": 3,
+   "etiquetas": [
+    "Financiera Confianza",
+    "Fundación Microfinanzas BBVA",
+    "microfinanzas",
+    "población vulnerable"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/microfinanzas/fundacion-microfinanzas-bbva-queremos-llegar-al-mayor-numero-de-personas-vulnerables",
+   "publicado": "2026-11-18T12:00:00-05:00",
+   "id": "2026-11-18-01"
+  },
+  {
+   "titulo": "ROE de la banca peruana supera niveles prepandemia y alcanza 20,17% a septiembre de 2026",
+   "resumen": "La utilidad conjunta de los 20 bancos que operan en Perú alcanzó S/ 12 446 millones a septiembre de 2026, 16,6% más que en el mismo periodo del año anterior, mientras el ROE del sistema llegó a 20,17%, su nivel más alto desde diciembre de 2016 y el segundo mayor de la región después de Uruguay. La mejora estuvo impulsada por la expansión del margen financiero bruto, menores costos de riesgo y provisiones, crecimiento de los ingresos financieros, menor costo promedio de fondeo y mayores ingresos por servicios. El BCP concentra una parte importante de la rentabilidad del sistema. Para 2026, Moody’s Local Perú no espera un impacto material de El Niño sobre el ROE, aunque sí prevé una reducción en 2027 por un entorno de colocaciones más cautas; ante ese escenario, BCP e Interbank comenzaron a constituir provisiones adicionales durante el tercer trimestre. Moody’s también estima que el sistema podría llegar a alrededor de 22 bancos en 2027, mientras una mayor competencia podría presionar las rentabilidades a la baja en el largo plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "banca peruana",
+    "ROE",
+    "utilidades",
+    "provisiones"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/banca/bancos-banca-peruana-bcp-bbva-interbank-scotiabank-roe-cifras-record-superan-prepandemia-covid-espera-buen-2026",
+   "publicado": "2026-11-18T12:00:00-05:00",
+   "id": "2026-11-18-02"
+  },
+  {
+   "titulo": "BBVA Perú lanza tarjeta de crédito respaldada por depósito para ampliar el acceso al financiamiento",
+   "resumen": "BBVA Perú lanzó una tarjeta de crédito de fácil acceso dirigida a personas que no cuentan con historial crediticio suficiente para obtener una tarjeta convencional. Para acceder al producto, el cliente deberá realizar un depósito de entre S/ 500 y S/ 15 000, que funcionará como garantía y determinará inicialmente el monto de la línea de crédito; por ejemplo, un depósito de S/ 1 000 permitirá acceder a una línea por ese mismo importe. La solicitud se realiza de forma digital, se crea una cuenta de respaldo y posteriormente el cliente recoge la tarjeta en una oficina del banco. Si durante seis meses mantiene un buen comportamiento de pago y realiza consumos mínimos mensuales de S/ 100, podrá recuperar el 100% del depósito y migrar a una tarjeta de crédito convencional. El banco espera que este producto permita que más personas ingresen al sistema crediticio y construyan un historial financiero.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "inclusion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BBVA Perú",
+    "tarjeta de crédito",
+    "inclusión financiera",
+    "historial crediticio"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-11-18T12:00:00-05:00",
+   "id": "2026-11-18-03"
+  }
+ ],
+ "fecha": "2026-11-18",
+ "generado": ""
+}

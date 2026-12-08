@@ -1,0 +1,50 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Banco GNB Perú acuerda aumentar su capital en S/ 57,5 millones",
+   "resumen": "Banco GNB Perú acordó incrementar su capital social en S/ 57,5 millones mediante la ampliación de acciones comunes con derecho a voto, con lo que el capital pasaría a S/ 807,5 millones, equivalente a un aumento de 7,67%. Los fondos se destinarán a fortalecer patrimonialmente a la entidad, sostener y optimizar sus posiciones de riesgo, cumplir sus planes de crecimiento y expansión y continuar consolidando sus operaciones. Las nuevas acciones tendrán un valor nominal y precio de suscripción de S/ 1, sin prima, y la operación estará sujeta a las autorizaciones regulatorias correspondientes, incluida la de la Superintendencia Financiera de Colombia. El banco también aprobó la distribución de S/ 60,6 millones en dividendos provenientes de la reserva facultativa correspondiente a utilidades de 2025, equivalente a S/ 0,08076427 por acción. A junio de 2026, sus activos ascendieron a S/ 6 244 millones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco GNB Perú",
+    "aumento de capital",
+    "patrimonio",
+    "acciones"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-10-09T12:00:00-05:00",
+   "id": "2026-10-09-01"
+  },
+  {
+   "titulo": "BID Invest y Caja Arequipa acuerdan financiamiento por US$ 17 millones para ampliar crédito a MYPE",
+   "resumen": "Caja Arequipa y BID Invest firmaron un financiamiento de largo plazo por US$ 17 millones, equivalente en soles, destinado a ampliar el acceso al crédito de micro y pequeñas empresas en Perú, con especial énfasis en aquellas lideradas por mujeres. La operación busca fortalecer la inclusión financiera, diversificar las fuentes de fondeo de Caja Arequipa y ampliar su capacidad para otorgar recursos destinados a capital de trabajo e inversión. Ambas instituciones señalaron que el financiamiento también apunta a reducir brechas de acceso al crédito para empresas lideradas por mujeres y contribuir al desarrollo productivo, la generación de empleo y la integración de las MYPE a cadenas de valor.  Caja Arequipa registró una cartera de créditos superior a S/ 10 923 millones en Agosto, depósitos por más de S/ 9 927 millones, cerca de 650 000 clientes de crédito y alrededor de 1,7 millones de clientes de ahorro.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "inclusion",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Arequipa",
+    "BID Invest",
+    "MYPE",
+    "financiamiento"
+   ],
+   "fuente": "Microfinanzas",
+   "url": "https://microfinanzas.pe/bid-invest-y-caja-arequipa-fortalecen-su-alianza-estrategica-para-ampliar-el-financiamiento-a-las-mype-en-peru/",
+   "publicado": "2026-10-09T12:00:00-05:00",
+   "id": "2026-10-09-02"
+  }
+ ],
+ "fecha": "2026-10-09",
+ "generado": ""
+}

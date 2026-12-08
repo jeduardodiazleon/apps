@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos evalúan ofrecer cambio de divisas y envío de remesas mediante stablecoins",
+   "resumen": "Boston Consulting Group identificó entre las principales tendencias para la banca en Perú el uso creciente de inteligencia artificial, activos digitales y agentes de IA. En el caso de las stablecoins, la consultora señaló que los bancos podrían evaluar la conversión de soles a monedas digitales vinculadas al dólar, como tether, para generar ingresos por tipo de cambio y posteriormente gestionar envíos de remesas al exterior. El BCP ya introdujo en octubre de 2025 un piloto denominado “criptococos” dentro del sandbox regulatorio de la SBS, que permite comprar y vender bitcoin y USDC. BCG también indicó que las entidades financieras están incorporando inteligencia artificial para automatizar procesos, mejorar la atención al cliente, detectar fraudes y reducir gastos operativos. Según la consultora, la adopción de IA ha permitido a empresas de pago aumentar sus ingresos entre 5% y 10%, y podría elevar las utilidades entre 20% y 30% en el corto plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "bancos",
+    "stablecoins",
+    "remesas",
+    "tipo de cambio"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-10-13T12:00:00-05:00",
+   "id": "2026-10-13-01"
+  },
+  {
+   "titulo": "Depósitos a plazo crecen 9,8% y recuperan atractivo entre los ahorristas",
+   "resumen": "Los depósitos a plazo alcanzaron S/ 131 146 millones al cierre de agosto de 2026, con un crecimiento anualizado de 9,8%, el mayor desde mayo de 2024, luego de haber caído 3,1% durante 2025. La recuperación responde a un entorno de mayor estabilidad política, tasas de interés más atractivas y al interés de los bancos por fortalecer su fondeo de mediano y largo plazo. En agosto, los depósitos a plazo en dólares crecieron 16,2%, mientras que en soles aumentaron 6,7%, y en septiembre las entidades reportaron avances de dos dígitos frente al mes anterior. Las campañas comerciales también vienen impulsando el producto, con TREA máximas de hasta 5,85% en soles en Alfin Banco, 5,75% en Efectibank, 450% en Scotiabank y 4,25% en Banco Pichincha. Los bancos consultados señalaron que la evolución futura de estas tasas dependerá de las condiciones de mercado, la competencia, las tasas de referencia y las necesidades de fondeo de cada entidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "depósitos a plazo",
+    "ahorros",
+    "tasas de interés",
+    "fondeo"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/banca/los-depositos-a-plazo-vuelven-a-la-senda-del-crecimiento-y-ya-se-expanden-casi-10",
+   "publicado": "2026-10-13T12:00:00-05:00",
+   "id": "2026-10-13-02"
+  }
+ ],
+ "fecha": "2026-10-13",
+ "generado": ""
+}

@@ -1,0 +1,29 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bancos deberán reforzar controles y transparencia en créditos otorgados con inteligencia artificial",
+   "resumen": "Las entidades financieras deberán reforzar los controles sobre los sistemas de inteligencia artificial utilizados en procesos como evaluación crediticia, gestión de riesgos y otorgamiento de préstamos, de acuerdo con las nuevas disposiciones del reglamento de la Ley que promueve el uso de la IA. La norma exige informar de manera clara a los clientes cuando un sistema de IA intervenga en procesos que puedan afectar sus derechos y obliga a las entidades a contar con criterios de transparencia, supervisión humana y adecuada gobernanza; por ejemplo, si una solicitud de crédito es rechazada mediante IA, la institución deberá poder explicar los principales elementos que sustentaron la decisión. Especialistas señalan que uno de los principales riesgos es el uso de sistemas sesgados o que generen resultados discriminatorios, por lo que será necesario contar con mecanismos de control, supervisión y corrección de errores. Al mismo tiempo, el uso de IA permite agilizar procesos como el onboarding, el conocimiento del cliente, la gestión de riesgos y la evaluación crediticia; actualmente, más del 50% de los préstamos a personas se conceden mediante canales digitales, según la SBS, y una adecuada aplicación de estos modelos puede ayudar a identificar mejor el perfil de los solicitantes y reducir el incumplimiento.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "innovacion",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "inteligencia artificial",
+    "crédito bancario",
+    "evaluación crediticia",
+    "gestión de riesgos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-14T12:00:00-05:00",
+   "id": "2026-09-14-01"
+  }
+ ],
+ "fecha": "2026-09-14",
+ "generado": ""
+}
