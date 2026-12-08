@@ -1,0 +1,71 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "SBS flexibiliza reprogramaciones de créditos para deudores afectados por El Niño",
+   "resumen": "La SBS dispuso facilidades para que los deudores afectados por el Fenómeno El Niño puedan modificar temporalmente las condiciones originales de sus créditos cuando enfrenten una reducción de su capacidad de pago, sin afectar su clasificación crediticia siempre que la afectación sea coyuntural y la entidad realice una evaluación individual y documentada. En zonas o sectores declarados en emergencia podrán acogerse al tratamiento especial deudores con hasta 30 días de atraso, frente al límite de 15 días del régimen general. En los créditos minoristas, salvo los hipotecarios, bancos, cajas, financieras y empresas de crédito podrán extender el plazo original hasta seis meses y, según la evaluación, incluir periodos de gracia; en los hipotecarios podrán aplicarse otros mecanismos como cuotas balón o ampliaciones mayores. En el caso de las Coopac, también se permitirá una extensión de hasta seis meses para créditos minoristas, mientras que los créditos vinculados al sector agropecuario con periodicidad original de pago de seis meses o más, incluidos los de cuota única, podrán ampliar su plazo hasta nueve meses. Además, las modificaciones podrán realizarse más de una vez mientras se mantengan las condiciones exigidas y, para empresas o negocios afectados por emergencias, las Coopac podrán efectuar hasta dos reprogramaciones durante la vigencia del estado de emergencia.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "SBS",
+    "Fenómeno El Niño",
+    "reprogramación de créditos",
+    "Coopac"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-09-09T12:00:00-05:00",
+   "id": "2026-09-09-01"
+  },
+  {
+   "titulo": "Culqi y BCP lanzan créditos de hasta S/ 600 mil para capital de trabajo",
+   "resumen": "Culqi y el BCP lanzaron Crédito Capital de Trabajo, una solución dirigida a negocios de todos los tamaños que permitirá acceder a financiamiento de hasta S/ 600 mil para cubrir necesidades operativas de corto plazo, compra de mercadería, adquisición de equipamiento o ampliación de infraestructura. Durante el primer año, ambas empresas proyectan desembolsar más de S/ 318 millones mediante más de 2 mil créditos. Podrán solicitar el financiamiento los comercios que sean clientes tanto de Culqi como del BCP, sujetos a evaluación previa del banco, a través de la plataforma Mi Negocio BCP. La iniciativa forma parte de la integración entre ambas compañías y se complementa con herramientas de pagos, beneficios comerciales, acumulación y canje de Puntos QORE mediante POS Culqi, abonos el mismo día, atención 24/7 y herramientas de gestión para los comercios.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Culqi",
+    "BCP",
+    "capital de trabajo",
+    "crédito empresarial"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/culqi-y-bcp-ofreceran-creditos-de-hasta-s-600-mil-a-negocios-de-todos-los-tamanos/",
+   "publicado": "2026-09-09T12:00:00-05:00",
+   "id": "2026-09-09-02"
+  },
+  {
+   "titulo": "Tasas de cajas municipales suben ligeramente, mientras las cajas rurales reducen el costo promedio del crédito",
+   "resumen": "La tasa activa promedio ponderada en soles de las cajas municipales se ubicó en 21,6% anual, frente al 21,3% de julio de 2025, mientras que en las cajas rurales disminuyó de 32,0% a 30,9%, según datos del BCRP. En las cajas municipales, los créditos de hasta 360 días para pequeñas y microempresas registraron una tasa de 33,8%, frente a 33,5% un año antes, y los préstamos de consumo de corto plazo subieron de 56,9% a 57,8%, mientras que la tasa hipotecaria se mantuvo en 13,5%. En las cajas rurales, los créditos de consumo de hasta 360 días redujeron su tasa de 67,6% a 51,4%, los de consumo de mayor plazo de 46,9% a 41,9% y los préstamos de hasta 360 días para pequeñas y microempresas de 49,2% a 47,4%. Pese a estas reducciones, las tasas de las cajas rurales continúan por encima de las municipales en varios segmentos, con una diferencia de 13,6 puntos porcentuales en créditos de corto plazo para pequeñas y microempresas y de 9,4 puntos en los de mayor plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas",
+    "credito"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "cajas municipales",
+    "cajas rurales",
+    "tasas de interés",
+    "microfinanzas"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/tasas-de-interes-promedio-de-cajas-municipales-suben-a-216-mientras-en-cajas-rurales-bajan-a-309/",
+   "publicado": "2026-09-09T12:00:00-05:00",
+   "id": "2026-09-09-03"
+  }
+ ],
+ "fecha": "2026-09-09",
+ "generado": ""
+}

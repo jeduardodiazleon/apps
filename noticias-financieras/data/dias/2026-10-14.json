@@ -1,0 +1,51 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "BCR eleva topes de tasas para créditos de consumo y MYPE y supera 100% en dólares",
+   "resumen": "El BCR elevó los límites máximos de las tasas de interés aplicables a créditos de consumo y a micro y pequeñas empresas desde noviembre de 2026. El tope anual en soles subirá de 114,13% a 114,68%, mientras que el correspondiente a dólares aumentará de 99,84% a 103,14%, superando por primera vez el 100%. El ajuste podría ampliar ligeramente el margen para financiar a clientes de mayor riesgo, aunque especialistas citados sostienen que los topes continúan restringiendo el acceso al crédito formal, especialmente para jóvenes sin historial crediticio, personas de menores ingresos, trabajadores informales y MYPE que recién empiezan a operar. La nota señala además que el promedio mensual de nuevos deudores de consumo pasó de unos 46 000 entre 2015 y 2019 a alrededor de 41 000 después de la aplicación de la norma, una reducción de 11%, mientras el BCR estima que cerca de 500 000 personas dejaron de ser sujetos de crédito del sistema financiero a raíz de los topes. También se menciona que la propuesta del Ejecutivo para eliminar estos límites no avanzó en el Congreso.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "BCR",
+    "topes de tasas",
+    "créditos de consumo",
+    "MYPE"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-10-14T12:00:00-05:00",
+   "id": "2026-10-14-01"
+  },
+  {
+   "titulo": "Caja Los Andes prepara primera emisión de bonos subordinados por hasta S/ 12 millones",
+   "resumen": "La SMV inscribió el primer programa de bonos subordinados de Caja Los Andes por hasta S/ 60 millones y autorizó una primera emisión por un monto máximo de S/ 12 millones, con un plazo previsto de seis años y pagos trimestrales de intereses. La operación permitirá a la entidad diversificar sus fuentes de financiamiento y, al tratarse de deuda subordinada, los recursos podrán incorporarse al patrimonio efectivo, fortaleciendo sus indicadores de solvencia y su capacidad para ampliar la cartera de créditos. Entre enero y agosto de 2026, Caja Los Andes registró una utilidad neta de S/ 5,68 millones, mientras su cartera de créditos creció 10% hasta S/ 704 millones y los depósitos aumentaron 13,4%. La entidad atiende a cerca de 145 000 clientes, de los cuales 38% se encuentra en zonas rurales y 31% opera exclusivamente con Los Andes, sin mantener créditos ni productos con otras entidades financieras.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "fondeo",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Los Andes",
+    "bonos subordinados",
+    "SMV",
+    "patrimonio efectivo"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-los-andes-avanza-con-su-primera-emision-de-bonos-subordinados-por-hasta-s-12-millones/",
+   "publicado": "2026-10-14T12:00:00-05:00",
+   "id": "2026-10-14-02"
+  }
+ ],
+ "fecha": "2026-10-14",
+ "generado": ""
+}

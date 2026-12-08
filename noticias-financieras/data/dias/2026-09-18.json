@@ -1,0 +1,70 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Fed eleva su tasa de referencia a 3,75%-4% y anticipa una nueva alza antes de fin de año",
+   "resumen": "La Reserva Federal de Estados Unidos elevó su tasa de interés de referencia en 25 puntos básicos, hasta un rango de 3,75% a 4%, en su primera subida desde julio de 2023, ante una inflación que continúa por encima de la meta del 2%. La decisión fue aprobada de manera unánime por los 12 miembros con derecho a voto del FOMC y se produce luego de que el IPC registrara una variación interanual de 3,4% en agosto, en un contexto de mayores precios del petróleo. Las nuevas proyecciones de la Fed elevaron la estimación media de la tasa para fines de 2026 de 3,8% a 4,1%, y 16 funcionarios anticiparon al menos un incremento adicional durante el año. Para 2027, la proyección media no contempla nuevas alzas, aunque ocho responsables de política monetaria se mostraron a favor de un aumento adicional de 25 puntos básicos hacia finales de ese año.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "internacional"
+   ],
+   "entidad": "Estado",
+   "importancia": 4,
+   "etiquetas": [
+    "Reserva Federal",
+    "Fed",
+    "tasa de referencia",
+    "inflación"
+   ],
+   "fuente": "Semana Económica",
+   "url": "https://www.semanaeconomica.pe/economia-finanzas/macroeconomia/la-fed-sube-su-tasa-de-interes-despues-de-tres-anos-y-proyecta-otra-alza-antes-de-fin-de-ano",
+   "publicado": "2026-09-18T12:00:00-05:00",
+   "id": "2026-09-18-01"
+  },
+  {
+   "titulo": "Pichincha Perú recibe autorización de la SBS para adquirir el 100% de Diners Club Perú",
+   "resumen": "Pichincha Perú recibió la autorización de la Superintendencia de Banca, Seguros y AFP (SBS) para incorporar a Diners Club Perú como subsidiaria mediante la adquisición de hasta el 100% de las acciones representativas de su capital social, por un importe total de S/ 23,4 millones. La integración permitirá al banco realizar, a través de Diners Club, actividades vinculadas con servicios complementarios o auxiliares a las operaciones financieras. La decisión inicial del directorio de Pichincha contemplaba adquirir al menos el 94,77% de las acciones, pero en mayo amplió el objetivo hasta alcanzar la totalidad del accionariado. La resolución constituye un paso hacia la integración societaria de ambas compañías, aunque no detalla cambios en la marca Diners Club ni en sus productos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Pichincha Perú",
+    "Diners Club Perú",
+    "SBS",
+    "adquisición"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/banco-pichincha-obtiene-autorizacion-de-la-sbs-para-adquirir-diners-club-noticia/",
+   "publicado": "2026-09-18T12:00:00-05:00",
+   "id": "2026-09-18-02"
+  },
+  {
+   "titulo": "BCP obtiene autorización de Florida para adquirir el 100% de Helm Bank USA",
+   "resumen": "El Banco de Crédito del Perú (BCP) obtuvo de la Florida Office of Financial Regulation (OFR) la autorización final para avanzar con la adquisición del 100% de las acciones de Helm Bank USA, operación anunciada en diciembre de 2025 por un precio de US$ 180 millones. La transacción se realizará mediante Orange Perú Holding S.A. y Orange Financial Holding Inc. y aún está sujeta a la aprobación de la Reserva Federal de Estados Unidos y al cumplimiento de otras condiciones de cierre. Helm Bank USA, autorizado para operar en Florida y miembro de la FDIC, registraba a septiembre de 2025 una cartera de préstamos de US$ 648,2 millones, activos totales por US$ 1 141,8 millones y un patrimonio neto de US$ 106,8 millones. La operación forma parte de la estrategia del BCP para fortalecer su presencia internacional y ampliar la atención a clientes con operaciones entre Perú, Estados Unidos y otros mercados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "internacional"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BCP",
+    "Helm Bank USA",
+    "Florida",
+    "adquisición"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/bcp-obtiene-luz-verde-de-florida-para-adquirir-el-100-de-helm-bank-usa/",
+   "publicado": "2026-09-18T12:00:00-05:00",
+   "id": "2026-09-18-03"
+  }
+ ],
+ "fecha": "2026-09-18",
+ "generado": ""
+}

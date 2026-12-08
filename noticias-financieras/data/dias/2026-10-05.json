@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Caja Trujillo eleva 8,5% su número de deudores y mejora sus indicadores financieros",
+   "resumen": "Apoyo & Asociados elevó de CP-2+(pe) a CP-1-(pe) la clasificación de los depósitos de corto plazo de Caja Trujillo y ratificó el resto de sus clasificaciones, sustentada en mejoras de solvencia, liquidez, calidad de cartera, cobertura y rentabilidad. A junio de 2026, su Ratio de Capital Global alcanzó 17,3%, el segundo más alto entre las cajas municipales, mientras la cartera de alto riesgo ajustada bajó de 12,8% a 11,2% y la cartera pesada ajustada de 13,0% a 11,5%. La cobertura de la cartera de alto riesgo subió a 130% y la de cartera pesada a 124,1%, mientras la utilidad neta aumentó 80,6% interanual hasta S/ 40,1 millones, con un ROE de 13,1% y un ROA de 2,3%. Las colocaciones brutas crecieron 5.9% hasta S/ 3 095 millones y el número de deudores aumentó 8,5% hasta 228 802, lo que redujo el crédito promedio de S/ 13 948 a S/ 13 611.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "rentabilidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Trujillo",
+    "deudores",
+    "colocaciones",
+    "capital global"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-trujillo-aumenta-8-5-su-numero-de-deudores-mientras-el-credito-promedio-baja-a-s-13611/",
+   "publicado": "2026-10-05T12:00:00-05:00",
+   "id": "2026-10-05-01"
+  },
+  {
+   "titulo": "Caja Cencosud Scotia eleva tarjetas activas y mejora sus indicadores de capital y cartera",
+   "resumen": "Apoyo & Asociados ratificó la clasificación de fortaleza financiera A- de Caja Cencosud Scotia, con perspectiva estable, destacando el respaldo de Scotiabank y Cencosud, así como la mejora de sus indicadores de capitalización, liquidez y calidad de cartera. A junio de 2026, la entidad alcanzó 354 mil tarjetas activas, 6,6% más que un año antes, con una producción mensual aproximada de 11,9 mil tarjetas y un crédito promedio que bajó de S/ 2 011 a S/ 1 933. Su Ratio de Capital Global aumentó a 17,5%, frente a 15,2% en junio de 2025, mientras los depósitos del público pasaron a representar 50,1% de los activos y los adeudados redujeron su participación de 17,3% a 8,0%. Aunque la cartera total se redujo 5,8% interanual hasta S/ 452 millones, la cartera de alto riesgo bajó a 5,7% y la cartera pesada a 10,5%, mientras la cobertura de la cartera de alto riesgo subió a 166,4%. La utilidad alcanzó S/ 7 millones, frente a S/ 4 millones un año antes, y el ROA y ROE aumentaron a 2,1% y 8,3%, respectivamente.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Cencosud Scotia",
+    "tarjetas activas",
+    "capital global",
+    "liquidez"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-cencosud-scotia-eleva-6-6-sus-tarjetas-activas-y-alcanza-354-mil-al-primer-semestre/",
+   "publicado": "2026-10-05T12:00:00-05:00",
+   "id": "2026-10-05-02"
+  },
+  {
+   "titulo": "Ganancias cambiarias de los bancos aumentan 12% por volatilidad del dólar",
+   "resumen": "Los bancos registraron ganancias cambiarias conjuntas por S/ 2 005 millones en el primer semestre de 2026, 12% más que un año antes, favorecidas por la volatilidad del tipo de cambio y por operaciones al contado y con derivados financieros. Estas ganancias representaron alrededor de 23,5% de las utilidades totales del sistema bancario, que ascendieron a S/ 8 494,9 millones y crecieron 20% interanual. Durante el periodo, el dólar estuvo influido por las tensiones geopolíticas, la incertidumbre electoral y los movimientos del precio del petróleo, pasando de una tendencia descendente a inicios del año a niveles cercanos a S/ 3,50 y luego moderándose hasta alrededor de S/ 3,43. La mejora de la rentabilidad también estuvo apoyada por una reducción de 5,44% en los gastos financieros y de 18,8% en las provisiones, aunque el crecimiento de las utilidades se moderó frente a periodos previos por un menor dinamismo de los ingresos financieros y mayores gastos operativos y tecnológicos.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "ganancias cambiarias",
+    "dólar",
+    "banca",
+    "tipo de cambio"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-10-05T12:00:00-05:00",
+   "id": "2026-10-05-03"
+  }
+ ],
+ "fecha": "2026-10-05",
+ "generado": ""
+}

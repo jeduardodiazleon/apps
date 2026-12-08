@@ -1,0 +1,49 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "El Niño encuentra a la banca más sólida, pero eleva los riesgos para cajas municipales y pequeños negocios",
+   "resumen": "El sistema financiero llega al Fenómeno El Niño con mejores indicadores que antes del episodio de 2023-2024, aunque la vulnerabilidad se concentra en las cajas municipales y en los segmentos MYPE. A setiembre de 2026, la cartera atrasada de la banca múltiple se ubicó en 2,76%, frente a 3,95% en diciembre de 2022, mientras que en las cajas municipales alcanzó 5,00%, por encima del 4,78% comparable de 2022. La cartera de alto riesgo ajustada también muestra una brecha: 6,22% en banca, 11,11% en cajas municipales, 12,64% en financieras y 14,78% en cajas rurales. En las cajas, 75,8% de la cartera corresponde a pequeñas y microempresas, frente a 14,9% en la banca múltiple, y 59,1% de sus créditos se concentra en departamentos del norte y sur expuestos a distintos efectos climáticos. El sistema de cajas mantiene una cobertura promedio de S/ 1,63 en provisiones por cada sol atrasado, aunque existen diferencias importantes entre entidades. Caja Trujillo, por ejemplo, reportó una cobertura de 172,45% y un ratio de capital global de 17,13%, mientras viene aplicando provisiones preventivas, seguros agrícolas y mayores controles crediticios. El ENFEN prevé que El Niño costero mantenga una magnitud extraordinaria hasta febrero de 2027, por lo que los reportes de la SBS de diciembre de 2026 a marzo de 2027 serán claves para observar posibles efectos en refinanciados y morosidad.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "microfinanzas"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Fenómeno El Niño",
+    "cajas municipales",
+    "banca múltiple",
+    "morosidad"
+   ],
+   "fuente": "Microfinanzas",
+   "url": "https://microfinanzas.pe/el-nino-llega-a-un-sistema-mas-solido-pero-el-riesgo-se-concentra-en-las-cajas-y-en-el-pequeno-negocio/",
+   "publicado": "2026-11-19T12:00:00-05:00",
+   "id": "2026-11-19-01"
+  },
+  {
+   "titulo": "SBS obliga a entidades financieras a ofrecer planes de servicios sin costo y un canal gratuito para retirar efectivo",
+   "resumen": "La SBS modificó la regulación de conducta de mercado y comisiones para establecer nuevas reglas aplicables a los planes de servicios que agrupan prestaciones financieras y no financieras. Las entidades podrán cobrar una comisión por estos paquetes, pero deberán ofrecer obligatoriamente una alternativa libre de costo e informar al cliente sobre su existencia antes de la contratación. Además, deberán garantizar al menos un canal gratuito para disponer de efectivo en productos activos como créditos y tarjetas de crédito, independientemente del canal por el que se haya contratado el producto. La norma también redefine el alcance de la membresía anual de las tarjetas, incorpora formalmente la comisión por “plan de servicios” y prohíbe cobrar de manera individual por servicios financieros que ya estén incluidos dentro del paquete, siempre que el usuario se mantenga dentro de sus límites y condiciones. Cualquier modificación de los servicios financieros incorporados en estos planes requerirá aprobación previa de la SBS, y las entidades tendrán 180 días para adecuarse a las nuevas disposiciones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "SBS",
+   "importancia": 3,
+   "etiquetas": [
+    "SBS",
+    "comisiones",
+    "planes de servicios",
+    "canal gratuito"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/sbs-obliga-a-entidades-financieras-a-ofrecer-planes-de-servicios-sin-costo-y-un-canal-gratuito-para-retirar-efectivo/",
+   "publicado": "2026-11-19T12:00:00-05:00",
+   "id": "2026-11-19-02"
+  }
+ ],
+ "fecha": "2026-11-19",
+ "generado": ""
+}

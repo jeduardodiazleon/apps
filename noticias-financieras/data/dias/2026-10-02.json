@@ -1,0 +1,29 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Banca múltiple eleva utilidades 18,4% a agosto, apoyada por menores provisiones y mayor margen financiero",
+   "resumen": "Los 20 bancos de la banca múltiple peruana acumularon una utilidad neta de S/ 11 282 millones entre enero y agosto de 2026, 18,4% más que los S/ 9 529,7 millones del mismo periodo de 2025, con una mejora impulsada principalmente por menores provisiones y un mayor margen financiero. El BCP concentró 45,6% de las ganancias del sistema con S/ 5 140,6 millones, seguido por BBVA con S/ 1 922 millones, Interbank con S/ 1,185.1 millones y Scotiabank con S/ 1 116,2 millones; en conjunto, los cuatro bancos reunieron 83% de las utilidades. Los ingresos financieros crecieron 5,8%, los gastos financieros disminuyeron 3,9% y las provisiones por créditos directos cayeron 14,1%, mientras que el margen financiero bruto avanzó 8,9% y el margen financiero neto 14,8%. La eficiencia del sistema también mejoró, con el ratio de gastos administrativos sobre margen operacional bajando de 44,7% a 43,5%, y el costo del riesgo disminuyendo de 20,5% a 16,1%. Entre los grandes bancos, Interbank registró el mayor crecimiento de utilidad, con 27,3%, mientras que en microfinanzas destacaron Mibanco, con un avance de 44,1%, y Compartamos Banco, con 66,7%.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "rentabilidad",
+    "regulacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "banca múltiple",
+    "utilidades",
+    "provisiones",
+    "margen financiero"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/banca-multiple-bajo-la-lupa-utilidades-crecen-18-4-a-agosto-pero-la-recuperacion-no-es-pareja/",
+   "publicado": "2026-10-02T12:00:00-05:00",
+   "id": "2026-10-02-01"
+  }
+ ],
+ "fecha": "2026-10-02",
+ "generado": ""
+}

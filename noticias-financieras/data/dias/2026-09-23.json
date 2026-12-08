@@ -1,0 +1,72 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "Bank of China Perú mantiene alta solvencia, aunque sus 10 principales clientes concentran 41,5% de la cartera",
+   "resumen": "Apoyo & Asociados ratificó la clasificación de Fortaleza Financiera A+ de Bank of China Perú, con perspectiva estable, destacando el respaldo de Bank of China Ltd., sus elevados niveles de solvencia, la baja morosidad de su cartera corporativa y la recuperación de su rentabilidad, aunque señaló como principal riesgo la elevada concentración de deudores y acreedores. A junio de 2026, el Ratio de Capital Global alcanzó 48,8% y el CET1 48,0%, frente a 17,0% y 13,0% del sistema bancario, respectivamente, mientras que la Cartera de Alto Riesgo fue de 0% y la Cartera Pesada de 0,1%. La cartera total, incluyendo créditos directos e indirectos, ascendió a S/ 4 726,8 millones y estaba compuesta por 41 deudores, de los cuales los 10 principales concentraron 41,5% del portafolio, equivalente a 5,5 veces el patrimonio efectivo del banco. Por sectores, la cartera se concentró en minería y canteras con 40,8%, electricidad, gas, vapor y aire acondicionado con 27,2% y comercio con 32%. Asimismo, el resultado acumulado a junio fue de S/ 12,4 millones, mientras el ROA disminuyó de 1,4% a 1,1% y el ROE de 11,3% a 7,4% frente a junio de 2025.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad",
+    "solvencia"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Bank of China Perú",
+    "solvencia",
+    "concentración crediticia",
+    "Ratio de Capital Global"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/banca/bank-of-china-peru-sus-10-principales-clientes-representan-41-5-de-su-cartera/",
+   "publicado": "2026-09-23T12:00:00-05:00",
+   "id": "2026-09-23-01"
+  },
+  {
+   "titulo": "Fondo MIVIVIENDA cambia su estrategia hacia cobertura de riesgo ante menores tasas de mercado",
+   "resumen": "Moody’s Local Perú afirmó las clasificaciones de riesgo del Fondo MIVIVIENDA, manteniendo la categoría A como entidad y AAA.pe como emisor, ambas con perspectiva estable, y destacó el respaldo del Estado, la elevada solvencia y la calidad de las instituciones financieras intermediarias. A junio de 2026, el Ratio de Capital Global alcanzó 73,51% y la cartera crítica de los beneficiarios finales disminuyó de 7,71% a 7,41%. En un entorno de menores tasas de interés, el Fondo redujo el peso de su producto tradicional de intermediación, cuya Cartera COFIDE cayó 3,67% hasta S/ 10 877 millones, y orientó su estrategia hacia la Cobertura de Riesgo Crediticio (CRC) para créditos financiados con recursos propios de las IFI; así, 69,97% de las colocaciones realizadas en el periodo correspondió a operaciones con recursos propios de estas entidades, frente a 28,90% en 2025. La cartera continuó concentrada en bancos, que representaron 93,22% del total, mientras que la principal IFI concentró 38,78%. Asimismo, las reprogramaciones disminuyeron de S/ 971,2 millones a S/ 861,5 millones y los fondos disponibles aumentaron 7,92%, apoyados por una emisión internacional de US$ 400 millones.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "Fondo MIVIVIENDA",
+    "Moody’s Local",
+    "Cobertura de Riesgo Crediticio",
+    "Cartera COFIDE"
+   ],
+   "fuente": "+Finanz@s",
+   "url": "https://masfinanzas.com.pe/finanzas/fondo-mivivienda-cambia-estrategia-ante-menores-tasas-y-apuesta-por-cobertura-de-riesgo/",
+   "publicado": "2026-09-23T12:00:00-05:00",
+   "id": "2026-09-23-02"
+  },
+  {
+   "titulo": "Caja Cusco coloca S/ 29,5 millones en bonos subordinados con vencimiento en 2036",
+   "resumen": "Caja Cusco realizó una emisión privada de bonos subordinados por S/ 29,5 millones como parte de la Quinta Emisión de su Primer Programa de Bonos Subordinados, dirigida a inversionistas institucionales. La operación comprende 118 bonos con un valor nominal de S/ 250 000 cada uno, emitidos el 22 de septiembre de 2026 y con vencimiento el 15 de junio de 2036. Los intereses serán pagados semestralmente y el principal será amortizado íntegramente al vencimiento, mientras CAVALI actuará como agente de pago. La emisión está denominada en soles y permite a la entidad obtener financiamiento de largo plazo mediante un instrumento subordinado, que puede contribuir al fortalecimiento de su estructura patrimonial bajo las condiciones regulatorias aplicables. Caja Cusco no informó la tasa de interés de los bonos ni el destino específico de los recursos captados.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "calidad",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Cusco",
+    "bonos subordinados",
+    "emisión privada",
+    "financiamiento"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/caja-cusco-coloca-s-29-5-millones-en-bonos-subordinados-a-largo-plazo/",
+   "publicado": "2026-09-23T12:00:00-05:00",
+   "id": "2026-09-23-03"
+  }
+ ],
+ "fecha": "2026-09-23",
+ "generado": ""
+}

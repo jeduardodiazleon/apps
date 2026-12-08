@@ -1,0 +1,94 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "titulo": "El 37% de quienes salen de la banca tradicional son jóvenes de entre 26 y 35 años",
+   "resumen": "Las salidas del sistema financiero se concentran principalmente entre los jóvenes: el grupo de 26 a 35 años representa 37,2% de quienes dejan de registrar deuda por más de 12 meses consecutivos, seguido por el segmento de 18 a 25 años. Según la SBS, esta salida puede responder tanto a una decisión voluntaria como a una ausencia temporal de necesidad de financiamiento y no debe interpretarse automáticamente como exclusión financiera. Parte de estos jóvenes tuvo su primer contacto con el crédito mediante billeteras digitales y préstamos de bajo monto y corto plazo, que muchas veces no generan una relación crediticia continua. Además, las entidades vienen priorizando clientes con mayor estabilidad laboral y menor riesgo, lo que puede dificultar el acceso de jóvenes con ingresos menos consolidados. La reinserción también es limitada: solo 3 de cada 10 deudores potencialmente excluidos regresan al sistema, principalmente mediante créditos de consumo no revolvente, que representan 45% de los reingresos, y préstamos a mypes, con 40%.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "inclusion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "jóvenes",
+    "inclusión financiera",
+    "banca tradicional",
+    "crédito"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-12-07T12:00:00-05:00",
+   "id": "2026-12-07-01"
+  },
+  {
+   "titulo": "Bancos refuerzan tarjetas premium para clientes de alto patrimonio y BBVA lanzará nueva oferta en 2027",
+   "resumen": "Los bancos vienen ampliando su oferta para clientes de alto patrimonio mediante tarjetas premium con servicios personalizados y beneficios vinculados principalmente a viajes, gastronomía y entretenimiento. En ese contexto, Mastercard y BBVA preparan el lanzamiento en Perú de la tarjeta “World Legend”, prevista para febrero de 2027 y disponible únicamente por invitación. El producto formará parte de la estrategia de BBVA Global Wealth, que segmenta a sus clientes en UHN, Private Banking para patrimonios superiores a US$ 1 millón y Premium desde US$ 200 000. Entre sus beneficios se incluyen acceso a más de 1 500 salas VIP y servicios para agilizar controles aeroportuarios en más de 20 ciudades. BBVA señaló que en los últimos cuatro años triplicó sus activos bajo gestión en banca privada y que continuará fortaleciendo el acompañamiento a sus clientes en decisiones de inversión con una visión de mediano y largo plazo.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia",
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "BBVA",
+    "Mastercard",
+    "alto patrimonio",
+    "banca privada"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-12-07T12:00:00-05:00",
+   "id": "2026-12-07-02"
+  },
+  {
+   "titulo": "Caja Trujillo prevé captar hasta S/ 20 millones con su primera emisión de certificados de depósito negociables",
+   "resumen": "Caja Trujillo prepara un programa de Certificados de Depósito Negociables (CDN) por hasta S/ 100 millones y prevé realizar su primera emisión durante el primer trimestre de 2027, por un monto referencial de entre S/ 10 millones y S/ 20 millones, con un plazo de vencimiento de hasta 360 días. La operación busca ampliar su acceso al mercado de capitales, diversificar su estructura de fondeo y optimizar el costo de los recursos. A septiembre de 2026, la entidad registró un ratio de capital global de 17,1%, superior al promedio del sistema de cajas municipales. Asimismo, viene reforzando sus procesos de evaluación crediticia, modelos de segmentación y mecanismos de seguimiento de cartera, considerando el comportamiento de pago, nivel de endeudamiento, actividad económica y capacidad de generación de ingresos de sus clientes.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "solvencia"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Caja Trujillo",
+    "certificados de depósito negociables",
+    "emisiones",
+    "mercado de capitales"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "",
+   "publicado": "2026-12-07T12:00:00-05:00",
+   "id": "2026-12-07-03"
+  },
+  {
+   "titulo": "Tasas de créditos MYPE en cajas municipales caen a 33,9%, mientras las de consumo alcanzan 57,9%",
+   "resumen": "Según estadísticas del BCRP, las tasas de interés de los créditos MYPE en moneda nacional con plazos de hasta 360 días en las cajas municipales disminuyeron de 43,4% en enero de 2024 a 33,9% en octubre de 2026, una reducción de 9,5 puntos porcentuales. En contraste, las tasas de consumo de corto plazo aumentaron de 53,4% a 57,9%, mientras que las de tarjetas de crédito pasaron de 35,5% a 36,9%. Los préstamos MYPE a plazos superiores a 360 días registraron una tasa de 24%, mientras los créditos corporativos, a grandes y medianas empresas de corto plazo disminuyeron de 18,7% a 14,8%. Por su parte, la tasa hipotecaria se mantuvo relativamente estable en 13,5%. Pese a la reducción de las tasas empresariales, la tasa activa promedio de estructura constante aumentó de 20,3% a 21,6% en moneda nacional y de 10% a 12,7% en moneda extranjera durante el periodo analizado.",
+   "dato_cifra": "",
+   "dato_contexto": "",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "cajas municipales",
+    "tasas de interés",
+    "BCRP",
+    "créditos MYPE"
+   ],
+   "fuente": "Gan@Más",
+   "url": "https://revistaganamas.com.pe/tasas-de-interes-de-creditos-mype-en-cajas-municipales-caen-a-339-mientras-las-de-consumo-llegan-a-579/",
+   "publicado": "2026-12-07T12:00:00-05:00",
+   "id": "2026-12-07-04"
+  }
+ ],
+ "fecha": "2026-12-07",
+ "generado": ""
+}
