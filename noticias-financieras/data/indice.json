@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 09:41",
+ "actualizado": "2026-12-09 12:54",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,23 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-09",
+   "n": 9,
+   "panorama": "Mientras las cajas y fintechs intensifican la captación de ahorros y giros al exterior, el sistema financiero enfrenta desafíos de reinserción y salidas de usuarios, evidenciando una creciente brecha entre la banca privada orientada a segmentos adinerados y la contracción en la vivienda de interés social.",
+   "categorias": [
+    "credito",
+    "fondeo",
+    "inclusion",
+    "innovacion",
+    "internacional",
+    "mercado",
+    "pagos",
+    "politica_monetaria",
+    "regulacion",
+    "rentabilidad"
+   ]
+  },
   {
    "fecha": "2026-12-07",
    "n": 4,

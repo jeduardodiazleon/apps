@@ -1,0 +1,195 @@
+{
+ "panorama": "Mientras las cajas y fintechs intensifican la captación de ahorros y giros al exterior, el sistema financiero enfrenta desafíos de reinserción y salidas de usuarios, evidenciando una creciente brecha entre la banca privada orientada a segmentos adinerados y la contracción en la vivienda de interés social.",
+ "noticias": [
+  {
+   "id": "2026-12-09-01",
+   "titulo": "Cajas y financieras lideran tasas para depósitos a plazo de gratificaciones",
+   "resumen": "Ante el pago de gratificaciones, los depósitos a plazo fijo en entidades financieras surgen como alternativa de ahorro frente a la incertidumbre. Las cajas y financieras ofrecen en promedio las mayores tasas de interés del mercado. Todas estas entidades están respaldadas por el Fondo de Seguro de Depósitos.",
+   "dato_cifra": "S/ 125 100",
+   "dato_contexto": "Fondo de Seguro de Depósito",
+   "categorias": [
+    "fondeo",
+    "rentabilidad"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "depósitos",
+    "gratificación",
+    "tasas",
+    "ahorro"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/viene-la-grati-donde-pagan-mas-intereses-si-ahorra-parte-de-este-fondo-noticia/",
+   "publicado": "2026-12-09T16:35:34+00:00"
+  },
+  {
+   "id": "2026-12-09-02",
+   "titulo": "Solo 3 de cada 10 personas logran reinsertarse al sistema financiero formal",
+   "resumen": "Dejar de registrar deudas en el sistema financiero dificulta el acceso posterior al crédito formal. Según la SBS, una minoría logra reinsertarse, siendo los créditos de consumo no revolvente y los préstamos MYPE las principales vías de retorno mediante historial garantizado.",
+   "dato_cifra": "3 de cada 10",
+   "dato_contexto": "reinsersión al sistema financiero",
+   "categorias": [
+    "credito",
+    "inclusion"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "crédito",
+    "SBS",
+    "reinsersión",
+    "deudas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/credito-formal-que-tan-dificil-es-reinsertarse-despues-de-salir-del-sistema-financiero-noticia/",
+   "publicado": "2026-12-09T13:37:02+00:00"
+  },
+  {
+   "id": "2026-12-09-03",
+   "titulo": "Jóvenes de 26 a 35 años lideran las salidas del sistema financiero formal",
+   "resumen": "Un reporte de la SBS revela que las salidas del sistema financiero afectan principalmente a deudores jóvenes y bancarizados recientes. Este fenómeno, impulsado por créditos pequeños en billeteras digitales, plantea desafíos para consolidar la inclusión financiera a largo plazo.",
+   "dato_cifra": "37,2%",
+   "dato_contexto": "salidas del grupo de 26 a 35 años",
+   "categorias": [
+    "inclusion",
+    "credito"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "bancarización",
+    "jóvenes",
+    "SBS",
+    "créditos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/jovenes-concentran-salidas-del-sistema-financiero-que-esta-pasando-con-nuevos-bancarizados-noticia/",
+   "publicado": "2026-12-09T01:55:48+00:00"
+  },
+  {
+   "id": "2026-12-09-04",
+   "titulo": "Peruanos enviaron USD 1,1 millones a brokers de EE.UU. mediante fintechs",
+   "resumen": "Las transferencias desde el Perú hacia intermediarios bursátiles en Estados Unidos a través de plataformas digitales crecieron un 80% entre enero y septiembre de 2026. Un total de 403 clientes utilizaron Global66 para canalizar inversiones internacionales con montos reducidos.",
+   "dato_cifra": "USD 1,1 millones",
+   "dato_contexto": "transferencias a brokers estadounidenses",
+   "categorias": [
+    "innovacion",
+    "mercado"
+   ],
+   "entidad": "Fintech",
+   "importancia": 4,
+   "etiquetas": [
+    "fintech",
+    "inversión internacional"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/09/una-nueva-ruta-de-peru-a-wall-street-peruanos-enviaron-usd-11-millones-a-brokers-de-eeuu-a-traves-de-fintechs/",
+   "publicado": "2026-12-09T17:29:02+00:00"
+  },
+  {
+   "id": "2026-12-09-05",
+   "titulo": "Venta tradicional de vivienda crece a doble dígito mientras VIS cae un 30%",
+   "resumen": "Las ventas de viviendas nuevas en el país crecerán un 3% al cierre de 2026, impulsadas por un avance superior al 20% en el canal tradicional financiado con créditos hipotecarios. En contraste, la vivienda de interés social retrocedió cerca de un 30% debido a la reducción presupuestal.",
+   "dato_cifra": "20%",
+   "dato_contexto": "crecimiento crédito hipotecario tradicional",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "crédito hipotecario",
+    "vivienda"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/sector-inmobiliario-en-peru-venta-tradicional-creceria-a-doble-digito-pero-vivienda-social-caeria-30-en-2026-que-pasara-en-2027-noticia/",
+   "publicado": "2026-12-08T18:03:00+00:00"
+  },
+  {
+   "id": "2026-12-09-06",
+   "titulo": "Perú alcanza 47,7 puntos en inclusión financiera y se ubica sexto en la región",
+   "resumen": "El país obtuvo 47,7 puntos en el Índice de Inclusión Financiera de Credicorp, ubicándose en el sexto puesto entre ocho economías evaluadas y siendo superado por Colombia. La brecha de tenencia de cuentas entre zonas urbanas y rurales alcanza los 26,5 puntos porcentuales.",
+   "dato_cifra": "47,7 puntos",
+   "dato_contexto": "índice de inclusión financiera",
+   "categorias": [
+    "inclusion",
+    "pagos"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "inclusión financiera",
+    "TAPP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/peru-mejora-en-inclusion-financiera-pero-pierde-terreno-en-la-region-como-puede-ayudar-tapp-noticia/",
+   "publicado": "2026-12-08T20:01:38+00:00"
+  },
+  {
+   "id": "2026-12-09-07",
+   "titulo": "BCRP mantiene exposición al oro por encima de los rangos de sus modelos",
+   "resumen": "El presidente del BCRP, Julio Velarde, indicó que la entidad no planea comprar más oro a corto plazo debido a su alta volatilidad. La tenencia actual supera el rango estimado por los modelos institucionales para las reservas netas del banco central.",
+   "dato_cifra": "7%",
+   "dato_contexto": "exposición de oro en reservas netas",
+   "categorias": [
+    "internacional",
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "BCRP",
+    "oro",
+    "reservas",
+    "Julio Velarde"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/09/cuanto-oro-hay-en-las-bovedas-del-banco-central-de-reserva-del-peru/",
+   "publicado": "2026-12-09T17:26:27+00:00"
+  },
+  {
+   "id": "2026-12-09-08",
+   "titulo": "Trabajadores del Banco de la Nación acatan huelga nacional de 24 horas",
+   "resumen": "Sindicatos del Banco de la Nación anunciaron una paralización de actividades en agencias a nivel nacional. La medida protesta contra metas comerciales de seguros, problemas informáticos y exigencias en la gestión administrativa de la entidad estatal.",
+   "dato_cifra": "5 000",
+   "dato_contexto": "trabajadores en huelga",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Banco de la Nación",
+    "huelga",
+    "protesta",
+    "trabajadores"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/09/banco-de-la-nacion-huelga-de-24-horas-alcanzara-agencias-este-jueves-10-de-diciembre-en-todo-el-pais/",
+   "publicado": "2026-12-09T17:27:02+00:00"
+  },
+  {
+   "id": "2026-12-09-09",
+   "titulo": "Bancos triplican activos en banca privada y refuerzan oferta para peruanos adinerados",
+   "resumen": "Las entidades financieras en el Perú compiten con propuestas exclusivas para clientes de altos ingresos ante una mayor demanda de gestión patrimonial y experiencias. BBVA triplicó sus activos bajo gestión en banca privada en los últimos cuatro años, destacando el valor de tarjetas premium con beneficios de viaje.",
+   "dato_cifra": "4 años",
+   "dato_contexto": "multiplicación de activos BBVA",
+   "categorias": [
+    "rentabilidad",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "banca privada",
+    "tarjetas premium"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-refuerzan-oferta-para-peruanos-adinerados-que-beneficios-les-demandan-mas-noticia/",
+   "publicado": "2026-12-09T04:28:00+00:00"
+  }
+ ],
+ "fecha": "2026-12-09",
+ "generado": "2026-12-09 12:54"
+}
