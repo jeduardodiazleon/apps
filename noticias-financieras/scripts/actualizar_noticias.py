@@ -127,33 +127,8 @@ def recolectar(fuentes: list[dict], vistos: set[str]) -> list[dict]:
     return notas[:MAX_CANDIDATAS]
 
 
-ESQUEMA = {
-    "type": "OBJECT",
-    "properties": {
-        "panorama": {"type": "STRING"},
-        "noticias": {"type": "ARRAY", "items": {
-            "type": "OBJECT",
-            "properties": {
-                "id": {"type": "INTEGER"},
-                "titulo": {"type": "STRING"},
-                "resumen": {"type": "STRING"},
-                "dato_cifra": {"type": "STRING"},
-                "dato_contexto": {"type": "STRING"},
-                "categorias": {"type": "ARRAY", "items": {"type": "STRING", "enum": list(CATEGORIAS)}},
-                "entidad": {"type": "STRING", "enum": ENTIDADES},
-                "importancia": {"type": "INTEGER"},
-                "etiquetas": {"type": "ARRAY", "items": {"type": "STRING"}},
-            },
-            "required": ["id", "titulo", "resumen", "dato_cifra", "dato_contexto", "categorias", "entidad", "importancia"],
-        }},
-    },
-    "required": ["panorama", "noticias"],
-}
-
-
 FORMATO = """Responde SOLO con JSON válido, sin texto adicional, con esta forma:
-{"noticias": [{"id": 0, "titulo": "...", "resumen": "...", "dato_cifra": "...", "dato_contexto": "...",
-  "categorias": ["credito"], "entidad": "Banca", "importancia": 4, "etiquetas": ["..."]}]}"""
+{"noticias": [{"id": 0, "titulo": "...", "resumen": "...", "categorias": ["credito"], "entidad": "Banca", "importancia": 4, "etiquetas": ["..."]}]}"""
 
 
 def prompt(notas: list[dict], base: int = 0, maximo: int = 5) -> str:
@@ -173,8 +148,6 @@ Para cada nota elegida:
 - titulo: titular informativo en español, máx. 110 caracteres, con la cifra principal si existe. Sin preguntas.
 - resumen: 2 o 3 oraciones (45 a 75 palabras): qué pasó, cifras clave y por qué importa. Con tus palabras, sin copiar
   frases de la nota y sin agregar datos que no estén en el texto.
-- dato_cifra: la cifra más relevante con su unidad (ej. "11,6%", "S/ 3 000 millones"), o "".
-- dato_contexto: 2 a 5 palabras que expliquen esa cifra, o "".
 - categorias: 1 o 2 de: {", ".join(CATEGORIAS)}.
 - entidad: una de: {", ".join(ENTIDADES)}.
 - importancia: 1 a 5 (5 = muy relevante para quien sigue el sistema financiero).
@@ -293,8 +266,6 @@ def validar(res: dict, notas: list[dict], fecha: str) -> dict:
             "id": f"{fecha}-{len(salida) + 1:02d}",
             "titulo": str(n.get("titulo", "")).strip()[:140],
             "resumen": str(n.get("resumen", "")).strip(),
-            "dato_cifra": (n.get("dato_cifra") or "").strip()[:30],
-            "dato_contexto": (n.get("dato_contexto") or "").strip()[:60] if n.get("dato_cifra") else "",
             "categorias": cats,
             "entidad": n.get("entidad") if n.get("entidad") in ENTIDADES else "Sistema financiero",
             "importancia": max(1, min(5, int(n.get("importancia") or 3))),
