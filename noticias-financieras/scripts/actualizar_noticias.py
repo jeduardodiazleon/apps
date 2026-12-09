@@ -35,11 +35,13 @@ BUSQUEDA = DATA / "busqueda.json"
 LIMA = ZoneInfo("America/Lima")
 
 HORAS_ATRAS = 36            # ventana de recolección
-MAX_CANDIDATAS = 45         # notas que se envían a Gemini
+MAX_CANDIDATAS = 30         # notas que se envían a Gemini
 MAX_NOTICIAS = 10           # notas publicadas por día
-CARACTERES_POR_NOTA = 3500  # texto de cada nota que se envía a Gemini
+CARACTERES_POR_NOTA = 1800  # texto de cada nota que se envía a Gemini (inicio de la nota)
 DIAS_VISTOS = 45
-MODELOS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
+# Primero 2.5 Flash sin "pensar" (rápido); luego alternativas
+MODELOS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"] if m]
+SIN_PENSAR = {"gemini-2.5-flash"}  # modelo donde se desactiva el razonamiento (más rápido)
 UA = "Mozilla/5.0 (compatible; PulsoFinanciero/1.0; +https://jeduardodiazleon.github.io/apps/)"
 
 CATEGORIAS = {
@@ -182,27 +184,41 @@ def llamar_gemini(texto: str) -> dict:
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave:
         sys.exit("Falta el secreto GEMINI_API_KEY.")
-    cuerpo = {
-        "contents": [{"role": "user", "parts": [{"text": texto}]}],
-        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": ESQUEMA},
-    }
     ultimo = None
     for modelo in MODELOS:
-        for intento in range(4):
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
-                headers={"x-goog-api-key": clave, "Content-Type": "application/json"},
-                json=cuerpo, timeout=180)
+        config = {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": ESQUEMA}
+        if modelo in SIN_PENSAR:
+            config["thinkingConfig"] = {"thinkingBudget": 0}
+        cuerpo = {"contents": [{"role": "user", "parts": [{"text": texto}]}], "generationConfig": config}
+        for intento in range(3):
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                    headers={"x-goog-api-key": clave, "Content-Type": "application/json"},
+                    json=cuerpo, timeout=300)
+            except requests.exceptions.RequestException as e:  # tiempo agotado o conexión caída
+                ultimo = f"{modelo}: {type(e).__name__}"
+                print("  !", ultimo)
+                if intento == 0:
+                    time.sleep(10)
+                    continue
+                break  # segundo fallo: probar el siguiente modelo
             if r.status_code == 200:
-                partes = r.json()["candidates"][0]["content"]["parts"]
-                print(f"  Gemini OK ({modelo})")
-                return json.loads("".join(p.get("text", "") for p in partes))
+                try:
+                    partes = r.json()["candidates"][0]["content"]["parts"]
+                    datos = json.loads("".join(p.get("text", "") for p in partes))
+                    print(f"  Gemini OK ({modelo})")
+                    return datos
+                except (KeyError, IndexError, ValueError) as e:
+                    ultimo = f"{modelo}: respuesta inválida ({e})"
+                    print("  !", ultimo)
+                    break
             ultimo = f"{modelo}: HTTP {r.status_code} {r.text[:300]}"
             print("  !", ultimo)
             if r.status_code in (429, 500, 502, 503, 504):
                 time.sleep(20 * (intento + 1))
                 continue
-            break  # 400/404: probar el siguiente modelo
+            break  # 400/401/403/404: probar el siguiente modelo
     sys.exit(f"Gemini no respondió: {ultimo}")
 
 
