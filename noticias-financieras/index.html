@@ -189,11 +189,10 @@ const chips = n => n.categorias.map(c => `<span class="chip" style="--c:${COLORE
 const estrellas = k => `<span class="estrellas" title="Importancia ${k}/5">${"★".repeat(k)}</span>`;
 const pie = (n, conFecha) => `<div class="pie"><span>${esc(n.fuente)}${conFecha ? " · " + fechaCorta(n._dia) : ""}</span>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">Leer nota ↗</a>` : ""}</div>`;
 
-function tarjeta(n, grande, conFecha) {
+function tarjeta(n, grande, conFecha) {  // grande: tarjetas de "Lo más importante"
   const c = COLORES[n.categorias[0]] || "#1b4fd8";
   return `<article class="card" style="--c:${c}">
     <div class="chips">${chips(n)}<span class="ent">${esc(n.entidad)}</span>${estrellas(n.importancia)}</div>
-    ${grande && n.dato_cifra ? `<div class="dato">${esc(n.dato_cifra)}<small>${esc(n.dato_contexto)}</small></div>` : ""}
     <h3>${esc(n.titulo)}</h3>
     <p class="${n.resumen.split(" ").length > 70 ? "largo" : ""}">${esc(n.resumen)}</p>${n.resumen.split(" ").length > 70 ? `<button class="mas" onclick="this.previousElementSibling.classList.toggle('abierto');this.textContent=this.textContent==='Leer más'?'Leer menos':'Leer más'">Leer más</button>` : ""}
     ${n.etiquetas?.length ? `<div class="tags">${n.etiquetas.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
