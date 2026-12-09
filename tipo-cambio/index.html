@@ -176,7 +176,7 @@ footer p{margin:6px 0}
 
   <section>
     <h2>Evolución del tipo de cambio</h2>
-    <p class="lead">Mejor compra y mejor venta del mercado en cada actualización, con el promedio de todas las casas. Puedes sumar una casa para compararla.</p>
+    <p class="lead">Mejor compra y mejor venta del mercado en cada actualización (hora de Lima), con el promedio de todas las casas. Puedes sumar una casa para compararla.</p>
     <div class="card">
       <div class="toolbar">
         <div class="seg" id="rango">
@@ -223,7 +223,9 @@ const APOYO = {
 const fmt = (x, d = 3) => x == null || isNaN(x) ? "—" : Number(x).toFixed(d);
 const money = x => "S/ " + Number(x).toLocaleString("es-PE", {minimumFractionDigits: 2, maximumFractionDigits: 2});
 const usd = x => "US$ " + Number(x).toLocaleString("es-PE", {minimumFractionDigits: 2, maximumFractionDigits: 2});
-const lima = s => new Date(s.replace(" ", "T") + ":00-05:00");
+const lima = s => new Date(s.replace(" ", "T") + ":00-05:00");   // instante real (para "hace cuánto")
+// Hora de Lima "de pared": el gráfico la muestra tal cual, esté donde esté quien lo mira
+const pared = s => { const [f, h = "00:00"] = s.split(" "); const [y, m, d] = f.split("-").map(Number); const [hh, mm] = h.split(":").map(Number); return new Date(y, m - 1, d, hh, mm); };
 const hora = s => lima(s).toLocaleString("es-PE", {timeZone: "America/Lima", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"});
 const $ = id => document.getElementById(id);
 
@@ -345,7 +347,7 @@ function renderAlertas() {
 const GAP = 4 * 864e5;
 const gapDash = ctx => (ctx.p1.parsed.x - ctx.p0.parsed.x > GAP ? [5, 5] : undefined);
 function renderChart() {
-  const ag = D.agregado.map(r => ({t: lima(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
+  const ag = D.agregado.map(r => ({t: pared(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
   const fin = ag[ag.length - 1].t, ini = rangoDias ? fin - rangoDias * 864e5 : -Infinity;
   const f = ag.filter(r => r.t >= ini);
   const ds = [
@@ -355,7 +357,7 @@ function renderChart() {
     {label: "Promedio compra", data: f.map(r => ({x: r.t, y: r.pc})), borderColor: "rgba(15,122,85,.45)", borderWidth: 1.2, borderDash: [2, 3]},
   ];
   if (casaExtra && D.series[casaExtra]) {
-    const s = D.series[casaExtra].map(r => ({t: lima(r[0]).getTime(), c: r[1], v: r[2]})).filter(r => r.t >= ini);
+    const s = D.series[casaExtra].map(r => ({t: pared(r[0]).getTime(), c: r[1], v: r[2]})).filter(r => r.t >= ini);
     ds.push({label: casaExtra + " · venta", data: s.map(r => ({x: r.t, y: r.v})), borderColor: "#2b5fab", borderWidth: 1.8});
     ds.push({label: casaExtra + " · compra", data: s.map(r => ({x: r.t, y: r.c})), borderColor: "#7aa2df", borderWidth: 1.8});
   }
@@ -367,7 +369,7 @@ function renderChart() {
     options: {
       responsive: true, maintainAspectRatio: false, interaction: {mode: "index", intersect: false},
       scales: {
-        x: {type: "time", time: {unit, tooltipFormat: "dd MMM yyyy, HH:mm", displayFormats: {hour: "HH:mm", day: "dd MMM", month: "MMM yy"}}, grid: {display: false}, ticks: {color: "#5d6762", maxRotation: 0, autoSkipPadding: 18}},
+        x: {type: "time", time: {unit, tooltipFormat: "dd MMM yyyy, HH:mm '(hora Lima)'", displayFormats: {hour: "HH:mm", day: "dd MMM", month: "MMM yy"}}, grid: {display: false}, ticks: {color: "#5d6762", maxRotation: 0, autoSkipPadding: 18}},
         y: {grid: {color: "#ece7db"}, ticks: {color: "#5d6762", callback: v => v.toFixed(3)}},
       },
       plugins: {
