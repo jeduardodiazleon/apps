@@ -8,6 +8,7 @@ from tqdm import tqdm                          # <-- tqdm estandar (no notebook)
 from program.utilidades import obtener_driver, obtener_fecha_uid, obtener_tiempo_transcurrido
 from program.models import TipoCambio
 from program.helpers import MATRIZ, DATA_DIR, SCREENSHOTS_DIR, extractor
+from program.lectura_texto import esperar_tc_texto, diagnostico
 
 logger = logging.getLogger('FIN120_2630_CasasDeCambio')
 
@@ -71,31 +72,36 @@ class CasasScraper:
         """
         extraccion_inicio = datetime.now()
         self.driver.get(self.matriz.loc[casa, 'Link'])
-        sleep(self.matriz.loc[casa, 'Sleep'])
 
-        # Compra
-        try:
-            tc_compra = self.driver.find_elements(
-                self.matriz.loc[casa, "Tipo_Find"],
-                self.matriz.loc[casa, "Palabra_buy"]
-            )[self.matriz.loc[casa, "No_buy"]].text
-            tc_compra = float(extractor(tc_compra))
-        except Exception as e:
-            logger.debug(f'Error TC compra [{casa}]: {e}')
-            self.capturar_pantalla()
-            raise
+        # 1) Selector HTML de siempre, esperando a que cargue (en vez de una pausa fija)
+        tc_compra = tc_venta = None
+        limite = time() + self.matriz.loc[casa, 'Sleep'] + 8
+        while time() < limite:
+            try:
+                c = float(extractor(self.driver.find_elements(
+                    self.matriz.loc[casa, "Tipo_Find"], self.matriz.loc[casa, "Palabra_buy"]
+                )[self.matriz.loc[casa, "No_buy"]].text))
+                v = float(extractor(self.driver.find_elements(
+                    self.matriz.loc[casa, "Tipo_Find"], self.matriz.loc[casa, "Palabra_sell"]
+                )[self.matriz.loc[casa, "No_sell"]].text))
+                if 2.5 <= c <= 5 and 2.5 <= v <= 5 and c < v and v - c <= 0.25:
+                    tc_compra, tc_venta, metodo = c, v, "selector"
+                    break
+            except Exception:
+                pass
+            sleep(1)
 
-        # Venta
-        try:
-            tc_venta = self.driver.find_elements(
-                self.matriz.loc[casa, "Tipo_Find"],
-                self.matriz.loc[casa, "Palabra_sell"]
-            )[self.matriz.loc[casa, "No_sell"]].text
-            tc_venta = float(extractor(tc_venta))
-        except Exception as e:
-            logger.debug(f'Error TC venta [{casa}]: {e}')
-            self.capturar_pantalla()
-            raise
+        # 2) Respaldo: leer el texto visible de la página ("Compra 3.45 / Venta 3.48")
+        if tc_compra is None:
+            par = esperar_tc_texto(self.driver, espera=15)
+            if par:
+                tc_compra, tc_venta = par
+                metodo = "texto"
+            else:
+                logger.info(f'[{casa}] sin tipo de cambio. {diagnostico(self.driver)}')
+                self.capturar_pantalla()
+                raise ValueError(f'No se encontró el tipo de cambio de {casa}')
+        logger.info(f'[{casa}] compra={tc_compra} venta={tc_venta} ({metodo})')
 
         tiempo   = extraccion_inicio.strftime('%d-%m-%y %I:%M %p')
         spread   = f'{(tc_venta - tc_compra):.4f}'

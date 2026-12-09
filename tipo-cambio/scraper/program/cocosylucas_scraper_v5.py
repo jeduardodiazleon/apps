@@ -8,6 +8,7 @@ from selenium.webdriver.common.by import By
 from program.utilidades import obtener_driver, obtener_fecha_uid, obtener_tiempo_transcurrido
 from program.models import TipoCambio
 from program.helpers import DATA_DIR, SCREENSHOTS_DIR, extractor
+from program.lectura_texto import esperar_tc_texto, diagnostico
 
 logger = logging.getLogger('FIN120_2630_CasasDeCambio')
 
@@ -68,47 +69,54 @@ class CocosyLucasScraper:
         try:
             extraccion_inicio = datetime.now()
             self.driver.get(self.url)
-            sleep(2)
 
-            # Aceptar cookies
-            try:
-                self.driver.find_elements(By.CLASS_NAME, "bcp_btn_aceptar")[0].click()
-            except Exception:
-                pass  # El banner puede no aparecer siempre
+            def esperar(by, nombre, segundos=20):
+                fin = time() + segundos
+                while time() < fin:
+                    el = self.driver.find_elements(by, nombre)
+                    if el:
+                        return el
+                    sleep(1)
+                return []
 
-            # Ingresar DNI
-            try:
-                self.driver.find_elements(By.NAME, "bcp-input-2")[0].send_keys(87654322)
-                sleep(3)
-                self.driver.find_elements(By.TAG_NAME, "button")[0].click()
-                sleep(5)
-            except Exception as e:
-                logger.debug(f'Error al ingresar DNI: {e}')
-                self.capturar_pantalla()
+            # Banner de cookies (puede no aparecer)
+            for b in esperar(By.CLASS_NAME, "bcp_btn_aceptar", 6)[:1]:
+                try:
+                    b.click()
+                except Exception:
+                    pass
+            # DNI de ejemplo para ver la cotización
+            campo = esperar(By.NAME, "bcp-input-2", 20)
+            if campo:
+                try:
+                    campo[0].send_keys(87654322)
+                    sleep(2)
+                    self.driver.find_elements(By.TAG_NAME, "button")[0].click()
+                except Exception as e:
+                    logger.info(f'Cocos y Lucas: no se pudo ingresar el DNI ({e})')
+            else:
+                logger.info('Cocos y Lucas: no apareció el campo de DNI; se intenta leer la página igual')
 
-            # TC Venta
-            try:
-                tc_venta = self.driver.find_elements(
-                    By.NAME, "exchange-rate-type-div-change-sale")[1].text
-                tc_venta = extractor(tc_venta)
-                logger.debug(f'TC Venta extraido: {tc_venta}')
-            except Exception as e:
-                logger.debug(f'Error al extraer TC Venta: {e}')
-                self.capturar_pantalla()
-                raise
-
-            # TC Compra
-            try:
-                tc_compra = self.driver.find_elements(
-                    By.NAME, "exchange-rate-type-div-change-purchase")[0].text
-                tc_compra = extractor(tc_compra)
-                logger.debug(f'TC Compra extraido: {tc_compra}')
-            except Exception as e:
-                logger.debug(f'Error al extraer TC Compra: {e}')
-                self.capturar_pantalla()
-                raise
-
-            # Guardar resultado
+            # 1) Selector de siempre (esperando a que carguen los montos)
+            tc_compra = tc_venta = None
+            fin = time() + 20
+            while time() < fin and tc_compra is None:
+                try:
+                    v = extractor(self.driver.find_elements(By.NAME, "exchange-rate-type-div-change-sale")[1].text)
+                    c = extractor(self.driver.find_elements(By.NAME, "exchange-rate-type-div-change-purchase")[0].text)
+                    if 2.5 <= c <= 5 and 2.5 <= v <= 5 and c < v:
+                        tc_compra, tc_venta = c, v
+                except Exception:
+                    sleep(1)
+            # 2) Respaldo: leer el texto visible
+            if tc_compra is None:
+                par = esperar_tc_texto(self.driver, espera=10)
+                if not par:
+                    logger.info(f'Cocos y Lucas sin tipo de cambio. {diagnostico(self.driver)}')
+                    self.capturar_pantalla()
+                    raise ValueError('No se encontró el tipo de cambio de Cocos y Lucas')
+                tc_compra, tc_venta = par
+            logger.info(f'Cocos y Lucas: compra={tc_compra} venta={tc_venta}')
             tiempo   = extraccion_inicio.strftime('%d-%m-%y %I:%M %p')
             spread   = f'{(tc_venta - tc_compra):.4f}'
             duracion = obtener_tiempo_transcurrido(extraccion_inicio, datetime.now())

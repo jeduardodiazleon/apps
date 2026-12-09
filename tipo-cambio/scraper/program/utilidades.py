@@ -14,7 +14,7 @@ from selenium.webdriver.chrome.options import Options
 # from selenium.webdriver.chrome.service import Service
 # from webdriver_manager.chrome import ChromeDriverManager
 
-USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36'
+USER_AGENT = None  # None = usar el del Chrome instalado (sin 'Headless'); un UA viejo delata al bot
 #configuracion=Service(ChromeDriverManager().install())
 
 def obtener_driver(headless=True, imagenes=False, notificaciones=False, user_agent=USER_AGENT, user_data=False, wire=False, wait=0):
@@ -51,7 +51,9 @@ def obtener_driver(headless=True, imagenes=False, notificaciones=False, user_age
     options.add_argument('--disable-blink-features=AutomationControlled')
     options.add_argument('--no-sandbox')
     options.add_argument('--window-size=1920,1080')
-    options.add_argument(f'user-agent={user_agent}')
+    if user_agent:
+        options.add_argument(f'user-agent={user_agent}')
+    options.add_argument('--lang=es-PE')
     # Mantener sesion de navegador
     if user_data:
         ruta_user_data = Path(Path.cwd(), 'data', 'user_data')
@@ -79,6 +81,17 @@ def obtener_driver(headless=True, imagenes=False, notificaciones=False, user_age
         driver.implicitly_wait(wait)
     # Page load timeout
     driver.set_page_load_timeout(60)
+    # Parecer un navegador normal: UA real sin "HeadlessChrome" y sin navigator.webdriver
+    try:
+        if not user_agent:
+            ua = driver.execute_script("return navigator.userAgent").replace("HeadlessChrome", "Chrome")
+            driver.execute_cdp_cmd("Network.setUserAgentOverride",
+                                   {"userAgent": ua, "acceptLanguage": "es-PE,es;q=0.9,en;q=0.8", "platform": "Windows"})
+        driver.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument", {"source":
+            "Object.defineProperty(navigator,'webdriver',{get:()=>undefined});"
+            "Object.defineProperty(navigator,'languages',{get:()=>['es-PE','es','en']});"})
+    except Exception:
+        pass
     return driver
 
 def obtener_logger(nombre, ruta=None, max_dias=14):
