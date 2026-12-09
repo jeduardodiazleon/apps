@@ -26,6 +26,8 @@ from zoneinfo import ZoneInfo
 import feedparser
 import requests
 
+sys.stdout.reconfigure(line_buffering=True)  # que el log de Actions muestre cada paso al momento
+
 AQUI = Path(__file__).resolve().parent
 DATA = AQUI.parent / "data"
 DIAS = DATA / "dias"
@@ -36,6 +38,7 @@ LIMA = ZoneInfo("America/Lima")
 
 HORAS_ATRAS = 36            # ventana de recolección
 MAX_CANDIDATAS = 30         # notas que se envían a Gemini
+TANDA = 10                  # notas por petición a Gemini
 MAX_NOTICIAS = 10           # notas publicadas por día
 CARACTERES_POR_NOTA = 1800  # texto de cada nota que se envía a Gemini (inicio de la nota)
 DIAS_VISTOS = 45
@@ -148,99 +151,130 @@ ESQUEMA = {
 }
 
 
-def prompt(notas: list[dict]) -> str:
+FORMATO = """Responde SOLO con JSON válido, sin texto adicional, con esta forma:
+{"noticias": [{"id": 0, "titulo": "...", "resumen": "...", "dato_cifra": "...", "dato_contexto": "...",
+  "categorias": ["credito"], "entidad": "Banca", "importancia": 4, "etiquetas": ["..."]}]}"""
+
+
+def prompt(notas: list[dict], base: int = 0, maximo: int = 5) -> str:
     bloques = "\n\n".join(
-        f"[{i}] FUENTE: {n['fuente']}\nTÍTULO: {n['titulo']}\nTEXTO: {n['texto']}" for i, n in enumerate(notas))
+        f"[{base + i}] FUENTE: {n['fuente']}\nTÍTULO: {n['titulo']}\nTEXTO: {n['texto']}" for i, n in enumerate(notas))
     return f"""Eres analista del sistema financiero peruano y preparas un boletín diario breve.
 
-Abajo hay {len(notas)} notas de prensa numeradas. Tu tarea:
-1. Elige como máximo {MAX_NOTICIAS} notas que traten del SISTEMA FINANCIERO PERUANO: banca, cajas municipales y rurales,
-   financieras, cooperativas (Coopac), fintech, pagos digitales, SBS, BCRP (política monetaria, crédito, liquidez),
-   crédito, morosidad, depósitos, solvencia, rentabilidad, inclusión financiera, regulación financiera, mercado de
-   capitales local, AFP y seguros cuando afecten al sistema. Descarta notas de otros sectores (minería, consumo,
-   retail, política general), notas de servicio sin datos ("cómo sacar tu reporte") y publicidad.
-   Si dos notas cuentan lo mismo, elige solo una. Si ninguna califica, devuelve la lista vacía.
-2. Para cada nota elegida:
-   - id: el número entre corchetes.
-   - titulo: titular informativo en español, máx. 110 caracteres, con la cifra principal si existe. No uses preguntas.
-   - resumen: 2 o 3 oraciones (45 a 75 palabras) con lo esencial: qué pasó, cifras clave y por qué importa.
-     Redáctalo con tus palabras; no copies frases de la nota. No agregues datos que no estén en el texto.
-   - dato_cifra: la cifra más relevante, solo el número con su unidad (ej. "11,6%", "S/ 3 000 millones"), o "" si no hay.
-   - dato_contexto: 2 a 5 palabras que expliquen esa cifra (ej. "crecimiento del crédito"), o "".
-   - categorias: 1 o 2 de la lista permitida.
-   - entidad: el tipo de entidad principal.
-   - importancia: 1 a 5 según relevancia para quien sigue el sistema financiero (5 = muy relevante).
-   - etiquetas: hasta 4 palabras clave cortas (nombres de entidades, temas).
-3. panorama: 2 oraciones (máx. 55 palabras) que resuman los temas del día en el sistema financiero.
-   Si no hay noticias, "".
+Abajo hay {len(notas)} notas de prensa numeradas. Elige como máximo {maximo} que traten del SISTEMA FINANCIERO PERUANO:
+banca, cajas municipales y rurales, financieras, cooperativas (Coopac), fintech, pagos digitales, SBS, BCRP (política
+monetaria, crédito, liquidez), crédito, morosidad, depósitos, solvencia, rentabilidad, inclusión financiera, regulación
+financiera, mercado de capitales local, AFP y seguros cuando afecten al sistema. Descarta otros sectores (minería,
+consumo, retail, política general), notas de servicio sin datos y publicidad. Si dos notas cuentan lo mismo, elige una.
+Si ninguna califica, devuelve {{"noticias": []}}.
 
-Usa formato numérico peruano (S/ 1 200 millones, 11,6%). Ordena las noticias de mayor a menor importancia.
+Para cada nota elegida:
+- id: el número entre corchetes.
+- titulo: titular informativo en español, máx. 110 caracteres, con la cifra principal si existe. Sin preguntas.
+- resumen: 2 o 3 oraciones (45 a 75 palabras): qué pasó, cifras clave y por qué importa. Con tus palabras, sin copiar
+  frases de la nota y sin agregar datos que no estén en el texto.
+- dato_cifra: la cifra más relevante con su unidad (ej. "11,6%", "S/ 3 000 millones"), o "".
+- dato_contexto: 2 a 5 palabras que expliquen esa cifra, o "".
+- categorias: 1 o 2 de: {", ".join(CATEGORIAS)}.
+- entidad: una de: {", ".join(ENTIDADES)}.
+- importancia: 1 a 5 (5 = muy relevante para quien sigue el sistema financiero).
+- etiquetas: hasta 4 palabras clave cortas.
+Usa formato numérico peruano (S/ 1 200 millones, 11,6%).
+
+{FORMATO}
 
 NOTAS:
 {bloques}"""
 
 
-def llamar_gemini(texto: str) -> dict:
+def pedir(texto: str, modelo: str, clave: str, espera: int) -> dict:
+    config = {"temperature": 0.2, "responseMimeType": "application/json"}
+    if modelo in SIN_PENSAR:
+        config["thinkingConfig"] = {"thinkingBudget": 0}
+    r = requests.post(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+        headers={"x-goog-api-key": clave, "Content-Type": "application/json"},
+        json={"contents": [{"role": "user", "parts": [{"text": texto}]}], "generationConfig": config},
+        timeout=espera)
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code} {r.text[:300]}")
+    partes = r.json()["candidates"][0]["content"]["parts"]
+    t = "".join(p.get("text", "") for p in partes).strip()
+    t = re.sub(r"^```(?:json)?|```$", "", t).strip()
+    return json.loads(t)
+
+
+def elegir_modelo(clave: str) -> str:
+    """Prueba rápida: qué modelo responde con esta clave y en cuánto tiempo."""
+    for modelo in MODELOS:
+        t0 = time.time()
+        try:
+            pedir('Responde exactamente {"ok": true}', modelo, clave, 45)
+            print(f"  Prueba de Gemini: {modelo} respondió en {time.time() - t0:.1f} s")
+            return modelo
+        except Exception as e:
+            print(f"  Prueba de Gemini: {modelo} falló tras {time.time() - t0:.1f} s -> {type(e).__name__}: {str(e)[:250]}")
+    sys.exit("Ningún modelo de Gemini respondió. Revisa la clave GEMINI_API_KEY (debe ser de aistudio.google.com/apikey).")
+
+
+def llamar_gemini(notas: list[dict]) -> dict:
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave:
         sys.exit("Falta el secreto GEMINI_API_KEY.")
-    ultimo = None
-    for modelo in MODELOS:
-        config = {"temperature": 0.2, "responseMimeType": "application/json", "responseSchema": ESQUEMA}
-        if modelo in SIN_PENSAR:
-            config["thinkingConfig"] = {"thinkingBudget": 0}
-        cuerpo = {"contents": [{"role": "user", "parts": [{"text": texto}]}], "generationConfig": config}
+    modelo = elegir_modelo(clave)
+    elegidas = []
+    for base in range(0, len(notas), TANDA):
+        grupo = notas[base:base + TANDA]
         for intento in range(3):
+            t0 = time.time()
             try:
-                r = requests.post(
-                    f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
-                    headers={"x-goog-api-key": clave, "Content-Type": "application/json"},
-                    json=cuerpo, timeout=300)
-            except requests.exceptions.RequestException as e:  # tiempo agotado o conexión caída
-                ultimo = f"{modelo}: {type(e).__name__}"
-                print("  !", ultimo)
-                if intento == 0:
-                    time.sleep(10)
-                    continue
-                break  # segundo fallo: probar el siguiente modelo
-            if r.status_code == 200:
-                try:
-                    partes = r.json()["candidates"][0]["content"]["parts"]
-                    datos = json.loads("".join(p.get("text", "") for p in partes))
-                    print(f"  Gemini OK ({modelo})")
-                    return datos
-                except (KeyError, IndexError, ValueError) as e:
-                    ultimo = f"{modelo}: respuesta inválida ({e})"
-                    print("  !", ultimo)
-                    break
-            ultimo = f"{modelo}: HTTP {r.status_code} {r.text[:300]}"
-            print("  !", ultimo)
-            if r.status_code in (429, 500, 502, 503, 504):
-                time.sleep(20 * (intento + 1))
-                continue
-            break  # 400/401/403/404: probar el siguiente modelo
-    sys.exit(f"Gemini no respondió: {ultimo}")
+                res = pedir(prompt(grupo, base), modelo, clave, 120)
+                n = [x for x in res.get("noticias", []) if isinstance(x, dict)]
+                print(f"  Tanda {base // TANDA + 1}: {len(n)} elegidas ({time.time() - t0:.0f} s)")
+                elegidas += n
+                break
+            except Exception as e:
+                print(f"  ! Tanda {base // TANDA + 1}, intento {intento + 1}: {type(e).__name__}: {str(e)[:250]}")
+                time.sleep(15 * (intento + 1))
+    if not elegidas:
+        sys.exit("Gemini no devolvió noticias en ninguna tanda.")
+    elegidas.sort(key=lambda x: -int(x.get("importancia", 3) or 3))
+    elegidas = elegidas[:MAX_NOTICIAS]
+    # Panorama del día a partir de lo elegido (petición corta)
+    panorama = ""
+    try:
+        lista = "\n".join(f"- {x.get('titulo', '')}" for x in elegidas)
+        r = pedir('Con estos titulares del sistema financiero peruano de hoy, escribe un panorama de 2 oraciones '
+                  '(máx. 55 palabras). Responde SOLO JSON: {"panorama": "..."}\n' + lista, modelo, clave, 60)
+        panorama = r.get("panorama", "")
+    except Exception as e:
+        print(f"  ! Panorama: {type(e).__name__}")
+    return {"panorama": panorama, "noticias": elegidas}
 
 
 def validar(res: dict, notas: list[dict], fecha: str) -> dict:
     vistos_id, salida = set(), []
     for n in res.get("noticias", []):
         i = n.get("id")
+        if isinstance(i, str) and i.strip().isdigit():
+            i = int(i)
         if not isinstance(i, int) or not 0 <= i < len(notas) or i in vistos_id:
+            continue
+        if not str(n.get("titulo", "")).strip() or not str(n.get("resumen", "")).strip():
             continue
         vistos_id.add(i)
         src = notas[i]
-        cats = [c for c in n.get("categorias", []) if c in CATEGORIAS][:2] or ["regulacion"]
+        cats = [c for c in (n.get("categorias") or []) if c in CATEGORIAS][:2] or ["regulacion"]
         salida.append({
             "id": f"{fecha}-{len(salida) + 1:02d}",
-            "titulo": n["titulo"].strip()[:140],
-            "resumen": n["resumen"].strip(),
+            "titulo": str(n.get("titulo", "")).strip()[:140],
+            "resumen": str(n.get("resumen", "")).strip(),
             "dato_cifra": (n.get("dato_cifra") or "").strip()[:30],
             "dato_contexto": (n.get("dato_contexto") or "").strip()[:60] if n.get("dato_cifra") else "",
             "categorias": cats,
             "entidad": n.get("entidad") if n.get("entidad") in ENTIDADES else "Sistema financiero",
-            "importancia": max(1, min(5, int(n.get("importancia", 3)))),
-            "etiquetas": [e.strip() for e in n.get("etiquetas", []) if e.strip()][:4],
+            "importancia": max(1, min(5, int(n.get("importancia") or 3))),
+            "etiquetas": [str(e).strip() for e in (n.get("etiquetas") or []) if str(e).strip()][:4],
             "fuente": src["fuente"],          # siempre de la fuente real, nunca de la IA
             "url": src["url"],
             "publicado": src["publicado"],
@@ -280,7 +314,7 @@ def main():
     print(f"{len(notas)} candidatas tras el filtro")
 
     if notas:
-        res = validar(llamar_gemini(prompt(notas)), notas, hoy)
+        res = validar(llamar_gemini(notas), notas, hoy)
         for n in notas:  # todas las revisadas cuentan como vistas, se publiquen o no
             vistos[n["url"]] = hoy
     else:
