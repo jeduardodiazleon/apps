@@ -42,9 +42,9 @@ TANDA = 10                  # notas por petición a Gemini
 MAX_NOTICIAS = 10           # notas publicadas por día
 CARACTERES_POR_NOTA = 1800  # texto de cada nota que se envía a Gemini (inicio de la nota)
 DIAS_VISTOS = 45
-# Primero 2.5 Flash sin "pensar" (rápido); luego alternativas
-MODELOS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-2.5-flash", "gemini-flash-latest", "gemini-2.0-flash"] if m]
-SIN_PENSAR = {"gemini-2.5-flash"}  # modelo donde se desactiva el razonamiento (más rápido)
+# Modelos preferidos si no se puede consultar la lista (el script descubre los disponibles solo)
+MODELOS = [m for m in [os.getenv("GEMINI_MODEL"), "gemini-3.5-flash-lite", "gemini-3.8-flash",
+                       "gemini-flash-lite-latest", "gemini-flash-latest"] if m]
 UA = "Mozilla/5.0 (compatible; PulsoFinanciero/1.0; +https://jeduardodiazleon.github.io/apps/)"
 
 CATEGORIAS = {
@@ -187,29 +187,53 @@ NOTAS:
 {bloques}"""
 
 
-def pedir(texto: str, modelo: str, clave: str, espera: int) -> dict:
+def pedir(texto: str, modelo: str, clave: str, espera: int, pensar_poco: bool = True) -> dict:
     config = {"temperature": 0.2, "responseMimeType": "application/json"}
-    if modelo in SIN_PENSAR:
-        config["thinkingConfig"] = {"thinkingBudget": 0}
+    if pensar_poco:  # respuestas rápidas: razonamiento mínimo
+        config["thinkingConfig"] = {"thinkingLevel": "low"}
     r = requests.post(
         f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
         headers={"x-goog-api-key": clave, "Content-Type": "application/json"},
         json={"contents": [{"role": "user", "parts": [{"text": texto}]}], "generationConfig": config},
         timeout=espera)
+    if r.status_code == 400 and pensar_poco and "think" in r.text.lower():
+        return pedir(texto, modelo, clave, espera, pensar_poco=False)  # el modelo no admite ese ajuste
     if r.status_code != 200:
         raise RuntimeError(f"HTTP {r.status_code} {r.text[:300]}")
     partes = r.json()["candidates"][0]["content"]["parts"]
-    t = "".join(p.get("text", "") for p in partes).strip()
+    t = "".join(p.get("text", "") for p in partes if not p.get("thought")).strip()
     t = re.sub(r"^```(?:json)?|```$", "", t).strip()
     return json.loads(t)
 
 
+def modelos_disponibles(clave: str) -> list[str]:
+    """Pregunta a Gemini qué modelos 'flash' hay para esta clave, del más rápido al más capaz."""
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                         headers={"x-goog-api-key": clave}, timeout=30)
+        r.raise_for_status()
+        nombres = [m["name"].split("/", 1)[1] for m in r.json().get("models", [])
+                   if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except Exception as e:
+        print(f"  ! No se pudo listar modelos ({type(e).__name__}); uso la lista fija")
+        return MODELOS
+    def version(n):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        return float(v.group(1)) if v else 0.0
+    flash = [n for n in nombres if "flash" in n and not re.search(r"image|tts|audio|live|exp|preview|thinking", n)]
+    lite = sorted([n for n in flash if "lite" in n], key=version, reverse=True)
+    normal = sorted([n for n in flash if "lite" not in n], key=version, reverse=True)
+    lista = ([os.getenv("GEMINI_MODEL")] if os.getenv("GEMINI_MODEL") else []) + lite + normal
+    print(f"  Modelos flash disponibles: {', '.join(lista[:6]) or 'ninguno'}")
+    return lista or MODELOS
+
+
 def elegir_modelo(clave: str) -> str:
     """Prueba rápida: qué modelo responde con esta clave y en cuánto tiempo."""
-    for modelo in MODELOS:
+    for modelo in modelos_disponibles(clave)[:5]:
         t0 = time.time()
         try:
-            pedir('Responde exactamente {"ok": true}', modelo, clave, 45)
+            pedir('Responde exactamente {"ok": true}', modelo, clave, 60)
             print(f"  Prueba de Gemini: {modelo} respondió en {time.time() - t0:.1f} s")
             return modelo
         except Exception as e:
