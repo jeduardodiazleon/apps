@@ -1,0 +1,123 @@
+{
+ "panorama": "El sistema financiero peruano enfrenta la propuesta de la SBS sobre riesgos de aseguradoras y la prórroga de beneficios tributarios para fondos inmobiliarios hasta 2029. En paralelo, la Comisión de Economía pausó el debate sobre el noveno retiro AFP, mientras el dólar subió a S/ 3,47 y el Fondo 3 registró pérdidas.",
+ "noticias": [
+  {
+   "id": "2026-12-10-01",
+   "titulo": "SBS propone incluir riesgos de aseguradoras en capital de conglomerados",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP inició una consulta pública para modificar la supervisión de conglomerados financieros. La medida exige que los grupos con bancos y aseguradoras mantengan un mayor respaldo patrimonial por inversiones en el sector real. Esto busca mitigar riesgos cruzados y fortalecer la solvencia del sistema financiero local.",
+   "categorias": [
+    "solvencia",
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 5,
+   "etiquetas": [
+    "SBS",
+    "conglomerados",
+    "capital",
+    "seguros"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/10/sbs-grandes-grupos-bancarios-deberan-incluir-riesgos-de-sus-aseguradoras-en-su-capital/",
+   "publicado": "2026-12-10T12:33:17+00:00"
+  },
+  {
+   "id": "2026-12-10-02",
+   "titulo": "Comisión de Economía envía a cuarto intermedio debate sobre noveno retiro AFP",
+   "resumen": "Con seis votos a favor, se decidió retornar a comisión el dictamen que evaluaba un nuevo retiro de fondos previsionales de hasta 4 UIT. El Banco Central advirtió que los ocho retiros anteriores sumaron S/ 139 779 millones y generan graves problemas intergeneracionales. La medida buscaba mitigar efectos de El Niño, pero genera preocupación por el futuro de las pensiones.",
+   "categorias": [
+    "pensiones_seguros"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 5,
+   "etiquetas": [
+    "retiro AFP",
+    "fondos de pensiones",
+    "BCRP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/noveno-retiro-de-afp-pasa-a-cuarto-intermedio-en-comision-de-economia-noticia/",
+   "publicado": "2026-12-10T15:40:26+00:00"
+  },
+  {
+   "id": "2026-12-10-03",
+   "titulo": "Fondo 3 de las AFP registra pérdidas acumuladas tras caídas en noviembre",
+   "resumen": "El fondo de mayor riesgo de las administradoras de fondos de pensiones cerró noviembre con rentabilidad negativa en el acumulado anual. Las caídas mensuales oscilaron entre 6,20% y 6,94% debido a correcciones en los mercados internacionales y precios de metales. Esto borró las ganancias previas obtenidas por los afiliados en dicho portafolio.",
+   "categorias": [
+    "pensiones_seguros",
+    "rentabilidad"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "Fondo 3",
+    "rentabilidad AFP",
+    "SBS"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/10/afp-el-fondo-3-queda-en-terreno-negativo-y-los-afiliados-no-ganaron-nada-en-lo-que-va-del-ano-e-incluso-perdieron/",
+   "publicado": "2026-12-10T17:32:35+00:00"
+  },
+  {
+   "id": "2026-12-10-04",
+   "titulo": "Fitch mantiene perspectiva neutral para la banca peruana ante riesgos de El Niño",
+   "resumen": "La agencia calificadora mantuvo una perspectiva sectorial neutral para los bancos peruanos de cara al próximo año. Destacó que las entidades mantienen políticas de crédito prudentes y suficientes provisiones para enfrentar posibles impactos del fenómeno climático. Asimismo, proyecta que la economía crecerá 2,7% apoyada por la construcción y los precios de materias primas.",
+   "categorias": [
+    "credito",
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Fitch Ratings",
+    "banca peruana",
+    "provisiones",
+    "FEN"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/fitch-mantiene-perspectiva-neutral-para-la-banca-peruana-en-el-2027-que-riesgos-advierte-ante-el-fen-fenomeno-de-el-nino-noticia/",
+   "publicado": "2026-12-10T17:00:08+00:00"
+  },
+  {
+   "id": "2026-12-10-05",
+   "titulo": "El dólar asciende a S/ 3,47 tras alza de tasas de la Fed y a la espera del BCRP",
+   "resumen": "El tipo de cambio inició la jornada en S/ 3,47 tras el incremento de 25 puntos básicos en la tasa de la Reserva Federal de Estados Unidos, que la ubicó entre 4,00% y 4,25%. En el plano local, el mercado se mantiene a la expectativa de la decisión de política monetaria del BCRP ante una inflación anual que alcanzó 6,27% en noviembre. Este escenario internacional fortalece al dólar e impacta en las proyecciones financieras.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "tipo de cambio",
+    "FED",
+    "inflación",
+    "tasas de interés"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-sube-a-s347-tras-alza-de-tasas-de-la-fed-y-a-la-espera-de-la-decision-del-bcr-l-ultimas-noticia/",
+   "publicado": "2026-12-10T14:48:15+00:00"
+  },
+  {
+   "id": "2026-12-10-06",
+   "titulo": "Prorroggan beneficios tributarios para fondos de inversión inmobiliaria FIBRA y FIRBI hasta 2029",
+   "resumen": "La Comisión de Economía aprobó extender por tres años los incentivos fiscales para los Fondos de Inversión en Renta de Bienes Inmuebles y Fideicomisos de Titulización. La medida busca dinamizar el mercado de capitales local y apoyar al sector construcción manteniendo una tasa efectiva de impuesto a la renta de 5%.",
+   "categorias": [
+    "mercado",
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "FIBRA",
+    "FIRBI",
+    "mercado de valores"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/beneficio-tributario-a-quienes-invierten-en-inmuebles-diputados-dan-luz-verde-para-extender-este-incentivo-en-peru-noticia/",
+   "publicado": "2026-12-10T17:07:27+00:00"
+  }
+ ],
+ "fecha": "2026-12-10",
+ "generado": "2026-12-10 12:54"
+}

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 22:42",
+ "actualizado": "2026-12-10 12:54",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,22 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-10",
+   "n": 6,
+   "panorama": "El sistema financiero peruano enfrenta la propuesta de la SBS sobre riesgos de aseguradoras y la prórroga de beneficios tributarios para fondos inmobiliarios hasta 2029. En paralelo, la Comisión de Economía pausó el debate sobre el noveno retiro AFP, mientras el dólar subió a S/ 3,47 y el Fondo 3 registró pérdidas.",
+   "categorias": [
+    "calidad",
+    "credito",
+    "internacional",
+    "mercado",
+    "pensiones_seguros",
+    "politica_monetaria",
+    "regulacion",
+    "rentabilidad",
+    "solvencia"
+   ]
+  },
   {
    "fecha": "2026-12-09",
    "n": 13,
