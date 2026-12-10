@@ -2,6 +2,46 @@
  "panorama": "Mientras las cajas y fintechs intensifican la captación de ahorros y giros al exterior, el sistema financiero enfrenta desafíos de reinserción y salidas de usuarios, evidenciando una creciente brecha entre la banca privada orientada a segmentos adinerados y la contracción en la vivienda de interés social.",
  "noticias": [
   {
+   "id": "2026-12-09-10",
+   "titulo": "Comisión de Economía propone archivar proyectos de nuevo retiro de AFP",
+   "resumen": "La Comisión de Economía recomendó archivar dos proyectos que buscaban un nuevo retiro de hasta 4 UIT de las AFP para afrontar el fenómeno El Niño. La SBS advirtió que 4,46 millones de afiliados podrían retirar S/ 19 330 millones, afectando la sostenibilidad previsional. Esta medida busca proteger los fondos de jubilación.",
+   "categorias": [
+    "pensiones_seguros",
+    "regulacion"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 5,
+   "etiquetas": [
+    "AFP",
+    "retiro",
+    "pensiones",
+    "Congreso"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/comision-de-economia-de-diputados-propone-archivar-proyectos-de-nuevo-retiro-de-ahorros-de-las-afp-noticia/",
+   "publicado": "2026-12-09T23:45:00+00:00"
+  },
+  {
+   "id": "2026-12-09-11",
+   "titulo": "Expectativas de inflación superan el 5% este 2026 según el BCRP",
+   "resumen": "El INEI informó que la inflación anual subió a 6,27% en noviembre debido a choques de oferta y combustibles. Ante esto, las expectativas del sistema financiero y analistas superan el 5% para este año, proyectando retornar al rango meta del BCRP recién hacia finales de 2027.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "inflación",
+    "BCRP",
+    "precios",
+    "expectativas"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/expectativas-sobre-la-inflacion-superan-el-5-este-2026-que-se-espera-para-el-2027-l-ultimas-noticia/",
+   "publicado": "2026-12-09T20:14:10+00:00"
+  },
+  {
    "id": "2026-12-09-01",
    "titulo": "Cajas y financieras lideran tasas para depósitos a plazo de gratificaciones",
    "resumen": "Ante el pago de gratificaciones, los depósitos a plazo fijo en entidades financieras surgen como alternativa de ahorro frente a la incertidumbre. Las cajas y financieras ofrecen en promedio las mayores tasas de interés del mercado. Todas estas entidades están respaldadas por el Fondo de Seguro de Depósitos.",
@@ -127,6 +167,25 @@
    "publicado": "2026-12-08T20:01:38+00:00"
   },
   {
+   "id": "2026-12-09-12",
+   "titulo": "Sistema de pensiones de Peru se ubica en el puesto 46 global y enfrenta riesgo por posible noveno retiro",
+   "resumen": "El indice global de pensiones ubica al Peru en el puesto 46 de 55 sistemas evaluados con una nota de 55,7 puntos, el segundo peor resultado de America Latina. El informe advierte sobre los riesgos de aprobar un noveno retiro de fondos previsionales promovido en el Congreso. La medida agravaria la sostenibilidad del sistema de pensiones frente al envejecimiento poblacional.",
+   "categorias": [
+    "pensiones_seguros"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "pensiones",
+    "AFP",
+    "retiro",
+    "Marsh"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/sistema-de-pensiones-del-peru-se-situa-en-el-penultimo-lugar-de-la-region-segun-indice-de-marsh-que-implicaria-un-noveno-retiro-de-afp-noticia/",
+   "publicado": "2026-12-09T22:13:10+00:00"
+  },
+  {
    "id": "2026-12-09-07",
    "titulo": "BCRP mantiene exposición al oro por encima de los rangos de sus modelos",
    "resumen": "El presidente del BCRP, Julio Velarde, indicó que la entidad no planea comprar más oro a corto plazo debido a su alta volatilidad. La tenencia actual supera el rango estimado por los modelos institucionales para las reservas netas del banco central.",
@@ -188,8 +247,28 @@
    "fuente": "Diario Gestión",
    "url": "https://gestion.pe/tu-dinero/bancos-refuerzan-oferta-para-peruanos-adinerados-que-beneficios-les-demandan-mas-noticia/",
    "publicado": "2026-12-09T04:28:00+00:00"
+  },
+  {
+   "id": "2026-12-09-13",
+   "titulo": "Pacífico integra sus negocios de Seguros y Salud bajo una estrategia común",
+   "resumen": "Credicorp anunció la integración de los negocios de Seguros y Salud de Pacífico bajo un modelo compartido para generar sinergias. Eduardo Montero asumirá la conducción integral de la compañía en reemplazo de Guillermo Garrido Lecca, cuya salida se hará efectiva a mediados de 2027.",
+   "categorias": [
+    "pensiones_seguros",
+    "innovacion"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 3,
+   "etiquetas": [
+    "Pacífico",
+    "seguros",
+    "salud",
+    "Credicorp"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/pacifico-integrara-sus-negocios-de-seguros-y-salud-bajo-el-liderazgo-de-eduardo-montero-l-ultimas-noticia/",
+   "publicado": "2026-12-09T18:46:20+00:00"
   }
  ],
  "fecha": "2026-12-09",
- "generado": "2026-12-09 12:54"
+ "generado": "2026-12-09 22:42"
 }
