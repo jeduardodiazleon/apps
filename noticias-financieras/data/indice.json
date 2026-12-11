@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10 12:54",
+ "actualizado": "2026-12-11 01:11",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,18 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-11",
+   "n": 3,
+   "panorama": "El BCRP mantuvo la tasa de interés en 4,5% frente a presiones inflacionarias, mientras el dólar cerró al alza en S/ 3,478. Además, se recuerda que el plazo para el retiro del 100% de la CTS vence el 31 de diciembre de 2026.",
+   "categorias": [
+    "credito",
+    "internacional",
+    "mercado",
+    "politica_monetaria",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-10",
    "n": 6,

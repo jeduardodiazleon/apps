@@ -1,0 +1,66 @@
+{
+ "panorama": "El BCRP mantuvo la tasa de interés en 4,5% frente a presiones inflacionarias, mientras el dólar cerró al alza en S/ 3,478. Además, se recuerda que el plazo para el retiro del 100% de la CTS vence el 31 de diciembre de 2026.",
+ "noticias": [
+  {
+   "id": "2026-12-11-01",
+   "titulo": "BCRP mantuvo la tasa de interés de referencia en 4,5% ante presiones inflacionarias",
+   "resumen": "El Directorio del Banco Central de Reserva decidió mantener su tasa de interés en 4,5% frente a una inflación interanual que subió a 6,3% en noviembre. La medida busca equilibrar el buen desempeño de la actividad económica con los riesgos inflacionarios derivados de choques de oferta como los alimentos y el transporte.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "tasa de referencia",
+    "inflacion",
+    "BCRP",
+    "politica monetaria"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bcrp-mantuvo-su-tasa-de-referencia-en-45-pese-a-alta-inflacion-por-que-noticia/",
+   "publicado": "2026-12-11T03:15:00+00:00"
+  },
+  {
+   "id": "2026-12-11-02",
+   "titulo": "Plazo para retiro excepcional del 100% de la CTS vence el 31 de diciembre de 2026",
+   "resumen": "El plazo excepcional para retirar el 100% de los depósitos de CTS en las entidades financieras concluye el 31 de diciembre de 2026. Aunque el Congreso evalúa una propuesta para extender esta libre disponibilidad hasta fines de 2028, la medida actual sigue vigente solo hasta este cierre de año. Mantener los fondos en las cuentas no garantiza futuros retiros totales sin una nueva norma.",
+   "categorias": [
+    "credito",
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "CTS",
+    "retiros",
+    "depósitos",
+    "Congreso"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/10/solo-podras-retirar-la-cts-hasta-el-jueves-31-de-diciembre-aunque-hay-propuesta-para-extender-el-desembolso-hasta-2028/",
+   "publicado": "2026-12-10T20:37:20+00:00"
+  },
+  {
+   "id": "2026-12-11-03",
+   "titulo": "Dólar cierra la semana al alza en S/ 3,478 y analistas recomiendan cautela para 2027",
+   "resumen": "El tipo de cambio en el mercado local finalizó la semana al alza al cotizarse en S/ 3,478, acumulando un avance de 3,39% en el año. Especialistas sugieren a empresas y personas mantener posiciones cambiarias cerradas y evitar la especulación ante la volatilidad esperada por las decisiones de tasas de la Reserva Federal. Esta estrategia busca mitigar riesgos financieros frente a las presiones al alza sobre la moneda extranjera.",
+   "categorias": [
+    "mercado",
+    "internacional"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "dólar",
+    "tipo de cambio",
+    "inversión",
+    "volatilidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/dolar-repunta-como-deben-planificar-empresas-y-personas-el-2027-noticia/",
+   "publicado": "2026-12-10T17:16:26+00:00"
+  }
+ ],
+ "fecha": "2026-12-11",
+ "generado": "2026-12-11 01:11"
+}
