@@ -181,7 +181,7 @@ footer p{margin:6px 0}
     <div class="card">
       <div class="toolbar">
         <div class="seg" id="rango">
-          <button data-d="1">24 h</button>
+          <button data-d="1">Hoy</button>
           <button data-d="7" class="on">7 días</button>
           <button data-d="30">30 días</button>
           <button data-d="90">90 días</button>
@@ -190,7 +190,7 @@ footer p{margin:6px 0}
         <select id="casa-sel"><option value="">+ Comparar una casa…</option></select>
       </div>
       <div class="chart-box"><canvas id="chart"></canvas></div>
-      <div class="legend-note">La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora.</div>
+      <div class="legend-note">La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora de 9:00 a 17:00 (hora Lima). En las vistas de 7 y 30 días se omiten las noches.</div>
     </div>
   </section>
 
@@ -357,7 +357,12 @@ const GAP = 4 * 864e5;
 const gapDash = ctx => (ctx.p1.parsed.x - ctx.p0.parsed.x > GAP ? [5, 5] : undefined);
 function renderChart() {
   const ag = D.agregado.map(r => ({t: pared(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
-  const fin = ag[ag.length - 1].t, ini = rangoDias ? fin - rangoDias * 864e5 : -Infinity;
+  const fin = ag[ag.length - 1].t;
+  // "Hoy": el último día con datos, solo en horario de mercado (8:30–17:30, hora Lima)
+  const diaFin = new Date(fin); diaFin.setHours(0, 0, 0, 0);
+  const ini = rangoDias === 1 ? diaFin.getTime() : rangoDias ? fin - rangoDias * 864e5 : -Infinity;
+  // 7 y 30 días: se saltan las noches (espaciado por lectura, como en la bolsa)
+  const saltarNoches = rangoDias > 1 && rangoDias <= 30;
   const f = ag.filter(r => r.t >= ini);
   const ds = [
     {label: "Mejor venta (comprar $)", data: f.map(r => ({x: r.t, y: r.mv})), borderColor: "#c2412d", backgroundColor: "rgba(194,65,45,.08)", fill: "+1", borderWidth: 2.2},
@@ -378,7 +383,16 @@ function renderChart() {
     options: {
       responsive: true, maintainAspectRatio: false, interaction: {mode: "index", intersect: false},
       scales: {
-        x: {type: "time", time: {unit, tooltipFormat: "dd MMM yyyy, HH:mm '(hora Lima)'", displayFormats: {hour: "HH:mm", day: "dd MMM", month: "MMM yy"}}, grid: {display: false}, ticks: {color: "#5d6762", maxRotation: 0, autoSkipPadding: 18}},
+        x: {type: saltarNoches ? "timeseries" : "time",
+            min: rangoDias === 1 ? diaFin.getTime() + 8.5 * 36e5 : undefined,
+            max: rangoDias === 1 ? diaFin.getTime() + 17.5 * 36e5 : undefined,
+            time: {unit, tooltipFormat: "dd MMM yyyy, HH:mm '(hora Lima)'", displayFormats: {hour: "HH:mm", day: "dd MMM", month: "MMM yy"}}, grid: {display: false}, ticks: {color: "#5d6762", maxRotation: 0, autoSkipPadding: 18,
+              // Sin noches (7/30 días): mostrar cada fecha una sola vez
+              callback: saltarNoches ? (v, i, t) => {
+                const dia = new Date(t[i].value).toLocaleDateString("es-PE", {day: "2-digit", month: "short"});
+                const ant = i > 0 ? new Date(t[i - 1].value).toLocaleDateString("es-PE", {day: "2-digit", month: "short"}) : null;
+                return dia === ant ? null : dia;
+              } : undefined}},
         y: {grid: {color: "#ece7db"}, ticks: {color: "#5d6762", callback: v => v.toFixed(3)}},
       },
       plugins: {
