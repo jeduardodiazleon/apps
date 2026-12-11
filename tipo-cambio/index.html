@@ -386,18 +386,20 @@ function renderChart() {
         x: {type: saltarNoches ? "timeseries" : "time",
             min: rangoDias === 1 ? diaFin.getTime() + 8.5 * 36e5 : undefined,
             max: rangoDias === 1 ? diaFin.getTime() + 17.5 * 36e5 : undefined,
-            time: {unit, tooltipFormat: "dd MMM yyyy, HH:mm '(hora Lima)'", displayFormats: {hour: "HH:mm", day: "dd MMM", month: "MMM yy"}}, grid: {display: false}, ticks: {color: "#5d6762", maxRotation: 0, autoSkipPadding: 18,
-              // Sin noches (7/30 días): mostrar cada fecha una sola vez
-              callback: saltarNoches ? (v, i, t) => {
+            time: {unit, tooltipFormat: "dd MMM yyyy, HH:mm '(hora Lima)'", displayFormats: {hour: "HH:mm", day: "dd MMM", month: "MMM yy"}}, grid: {display: false}, ticks: Object.assign({color: "#5d6762", maxRotation: 0, autoSkipPadding: 18},
+              // Sin noches (7/30 días): mostrar cada fecha una sola vez. En las otras vistas, el formato normal.
+              saltarNoches ? {callback: (v, i, t) => {
                 const dia = new Date(t[i].value).toLocaleDateString("es-PE", {day: "2-digit", month: "short"});
                 const ant = i > 0 ? new Date(t[i - 1].value).toLocaleDateString("es-PE", {day: "2-digit", month: "short"}) : null;
                 return dia === ant ? null : dia;
-              } : undefined}},
+              }} : unit === "month" ? {callback: v => new Date(v).toLocaleDateString("es-PE", {month: "short", year: "2-digit"})} : {})},
         y: {grid: {color: "#ece7db"}, ticks: {color: "#5d6762", callback: v => v.toFixed(3)}},
       },
       plugins: {
         legend: {position: "bottom", labels: {usePointStyle: true, pointStyle: "line", boxWidth: 26, color: "#24332d", font: {family: "Manrope", weight: 600}}},
-        tooltip: {backgroundColor: "#16201c", padding: 10, titleFont: {family: "Manrope"}, bodyFont: {family: "JetBrains Mono"}, callbacks: {label: c => " " + c.dataset.label + ": " + c.parsed.y.toFixed(3)}},
+        tooltip: {backgroundColor: "#16201c", padding: 10, titleFont: {family: "Manrope"}, bodyFont: {family: "JetBrains Mono"}, callbacks: {
+          title: it => it.length ? new Date(it[0].parsed.x).toLocaleString("es-PE", {day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit"}) + " (hora Lima)" : "",
+          label: c => " " + c.dataset.label + ": " + c.parsed.y.toFixed(3)}},
       },
     },
   });
