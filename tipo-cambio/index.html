@@ -111,10 +111,11 @@ footer p{margin:6px 0}
   <div class="wrap">
     <div class="eyebrow"><a href="../" style="text-decoration:none;color:inherit">← Apps</a> &nbsp;·&nbsp; Dólar · Sol peruano (USD/PEN)</div>
     <h1>Tipo de cambio hoy</h1>
-    <p class="sub">Precios de compra y venta de casas de cambio online en Perú, recogidos automáticamente cada hora desde sus webs.</p>
+    <p class="sub">Precios de compra y venta de casas de cambio online en Perú, recogidos automáticamente cada hora, de 9:00 a 17:00 (hora Lima), desde sus webs.</p>
     <div class="meta">
       <span class="chip ref">⚠ Información referencial</span>
       <span class="chip"><span class="dot"></span><span id="upd">Cargando…</span></span>
+      <span class="chip">🕘 Cada hora, de 9:00 a 17:00 (hora Lima)</span>
       <span class="chip" id="ncasas">—</span>
     </div>
   </div>
@@ -264,8 +265,16 @@ function renderKpis() {
   $("k-spread").textContent = fmt(bs.spread); $("k-spread-c").textContent = bs.casa;
   $("upd").textContent = "Actualizado " + hora(D.ultima_corrida) + " (hora Lima)";
   $("ncasas").textContent = a.length + " casas de cambio";
-  const horas = (Date.now() - lima(D.ultima_corrida)) / 36e5;
-  if (horas > 3) {
+  // Se actualiza cada hora de 9:00 a 17:00 (hora Lima). Fuera de ese horario no se considera desactualizado.
+  const ahoraLima = new Date(new Date().toLocaleString("en-US", {timeZone: "America/Lima"}));
+  const esperada = new Date(ahoraLima.getTime() - 2 * 36e5);   // tolera hasta 2 corridas que falten
+  const hl = esperada.getHours();
+  if (hl < 9) { esperada.setDate(esperada.getDate() - 1); esperada.setHours(17, 0, 0, 0); }
+  else if (hl > 17) esperada.setHours(17, 0, 0, 0);
+  else esperada.setHours(hl, 0, 0, 0);
+  const atraso = (esperada - pared(D.ultima_corrida)) / 36e5;   // >0: falta una corrida que ya debió hacerse
+  const horas = (ahoraLima - pared(D.ultima_corrida)) / 36e5;
+  if (atraso > 0.1) {
     const av = $("aviso"); av.classList.add("stale");
     av.innerHTML = `<b>Datos desactualizados:</b> la última lectura es de hace ${Math.round(horas)} h. Puede que las webs hayan cambiado o el proceso automático esté detenido. ` + av.innerHTML.replace(/^<b>Referencial:<\/b>/, "<b>Referencial:</b>");
   }
