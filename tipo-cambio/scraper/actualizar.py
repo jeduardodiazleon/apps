@@ -26,6 +26,7 @@ from program.casas_scraper_v1 import CasasScraper              # noqa: E402
 from program.cocosylucas_scraper_v5 import CocosyLucasScraper  # noqa: E402
 from program.bbvatcambio_scraper_v6 import BBVATCambioScraper  # noqa: E402
 from program.helpers import MATRIZ                             # noqa: E402
+from program.lectura_texto import DIAGNOSTICOS                 # noqa: E402
 
 LIMA = ZoneInfo("America/Lima")
 DATA_DIR = AQUI.parent / "data"
@@ -160,6 +161,10 @@ def main():
         log.error("No hay datos para publicar.")
         return
     datos = construir_json(hist, fallidas, ahora, len(nuevo))
+    # Qué se vio en las páginas que fallaron (para poder corregirlas sin revisar los logs)
+    (DATA_DIR / "diagnostico.json").write_text(json.dumps(
+        {"fecha_hora": ahora.strftime("%Y-%m-%d %H:%M"), "fallidas": sorted(set(fallidas)), "detalle": DIAGNOSTICOS},
+        ensure_ascii=False, indent=1), encoding="utf-8")
     JSON_WEB.write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log.info(f"Actualizado {JSON_WEB} ({len(hist)} filas en el histórico)")
 
