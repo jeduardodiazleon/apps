@@ -1,0 +1,9 @@
+# Instalar antes torch y torchaudio en versión CPU (ver el flujo noticias-financieras-video.yml):
+#   pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+-r ../scripts/requirements.txt
+chatterbox-tts==0.1.7
+num2words>=0.5.13
+cairocffi>=1.7
+pillow>=10
+soundfile>=0.12
+numpy>=2.0

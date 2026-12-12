@@ -1,0 +1,113 @@
+name: "Pulso Financiero: video del día"
+
+# Arranca solo cuando termina bien la rutina de noticias, y también a mano con "Run workflow".
+# El video queda en Releases (pestaña "Releases" del repo), con su descripción para YouTube.
+on:
+  workflow_run:
+    workflows: ["Pulso Financiero: noticias del día"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha AAAA-MM-DD (vacío = último día publicado)"
+        required: false
+        default: ""
+      rehacer:
+        description: "Rehacer aunque ya exista el video de esa fecha"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias-financieras-video
+  cancel-in-progress: false
+
+jobs:
+  video:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # incluye las noticias recién publicadas
+
+      - name: Elegir fecha
+        id: fecha
+        env:
+          FECHA_PEDIDA: ${{ github.event.inputs.fecha }}
+          REHACER: ${{ github.event.inputs.rehacer }}
+        run: |
+          FECHA="$FECHA_PEDIDA"
+          if [ -n "$FECHA" ] && ! [[ "$FECHA" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then echo "::error::Fecha inválida"; exit 1; fi
+          if [ -z "$FECHA" ]; then
+            FECHA=$(python3 -c "import json; print(max(d['fecha'] for d in json.load(open('noticias-financieras/data/indice.json'))['dias']))")
+          fi
+          echo "fecha=$FECHA" >> "$GITHUB_OUTPUT"
+          if gh release view "video-$FECHA" >/dev/null 2>&1 && [ "$REHACER" != "true" ]; then
+            echo "Ya existe el video de $FECHA; no hago nada."
+            echo "hacer=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "hacer=si" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Instalar ffmpeg y la fuente Inter
+        if: steps.fecha.outputs.hacer == 'si'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter gnupg > /dev/null
+
+      - uses: actions/setup-python@v6
+        if: steps.fecha.outputs.hacer == 'si'
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: noticias-financieras/video/requirements.txt
+
+      - name: Instalar dependencias
+        if: steps.fecha.outputs.hacer == 'si'
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r noticias-financieras/video/requirements.txt
+
+      - name: Modelo de voz en caché
+        if: steps.fecha.outputs.hacer == 'si'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-multilingual-v1
+
+      - name: Descifrar la muestra de voz
+        if: steps.fecha.outputs.hacer == 'si'
+        env:
+          VOZ_CLAVE: ${{ secrets.VOZ_CLAVE }}
+        run: |
+          if [ -z "$VOZ_CLAVE" ]; then echo "::error::Falta el secreto VOZ_CLAVE"; exit 1; fi
+          printf '%s' "$VOZ_CLAVE" > "$RUNNER_TEMP/clave"
+          gpg --batch --quiet --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
+              -d noticias-financieras/video/voz_ref.wav.gpg > "$RUNNER_TEMP/voz_ref.wav"
+          rm "$RUNNER_TEMP/clave"
+
+      - name: Generar el video
+        if: steps.fecha.outputs.hacer == 'si'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VOZ_REF: ${{ runner.temp }}/voz_ref.wav
+        run: python noticias-financieras/video/generar_video.py "${{ steps.fecha.outputs.fecha }}" salida_video
+
+      - name: Publicar en Releases
+        if: steps.fecha.outputs.hacer == 'si'
+        run: |
+          F="${{ steps.fecha.outputs.fecha }}"
+          gh release delete "video-$F" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "video-$F" "salida_video/Pulso_Financiero_$F.mp4" salida_video/descripcion_youtube.txt salida_video/guion.json \
+            --title "Video Pulso Financiero $F" --notes-file salida_video/descripcion_youtube.txt
+          rm -f "$RUNNER_TEMP/voz_ref.wav"
+
+      - name: Borrar la muestra de voz descifrada
+        if: always()
+        run: rm -f "$RUNNER_TEMP/voz_ref.wav"

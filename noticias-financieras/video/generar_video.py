@@ -1,0 +1,194 @@
+"""Genera el video del día de Pulso Financiero.
+
+    python noticias-financieras/video/generar_video.py [AAAA-MM-DD] [carpeta_salida]
+
+Sin fecha usa el último día publicado en data/indice.json.
+Necesita: ffmpeg (con rubberband), la fuente Inter, y la muestra de voz en VOZ_REF
+(por defecto noticias-financieras/video/voz_ref.wav, que no se guarda en el repo: el flujo
+la descifra desde voz_ref.wav.gpg con el secreto VOZ_CLAVE).
+Salidas: Pulso_Financiero_AAAA-MM-DD.mp4, guion.json y descripcion_youtube.txt
+"""
+
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+
+AQUI = Path(__file__).resolve().parent
+DATA = AQUI.parent / "data"
+sys.path.insert(0, str(AQUI))
+sys.stdout.reconfigure(line_buffering=True)
+
+import graficos  # noqa: E402
+import guion  # noqa: E402
+import musica  # noqa: E402
+
+TONO = 2 ** (-2 / 12)       # 2 semitonos más grave (el tono que eligió el autor)
+INTRO_MUSICA = 3.0          # segundos de música sola al inicio
+COLA_MUSICA = 3.0           # segundos de música al final
+PAUSA = 0.35                # silencio entre frases
+FPS = 30
+
+
+def ff(*args):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, args)], check=True)
+
+
+def duracion(p) -> float:
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                          "-of", "csv=p=0", str(p)]))
+
+
+def narrar(escenas, ref, carpeta: Path):
+    import torch
+    import torchaudio
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    torch.set_num_threads(os.cpu_count() or 2)
+    t0 = time.time()
+    modelo = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    print(f"  Modelo de voz cargado ({time.time() - t0:.0f} s)")
+    for e in escenas:
+        for i, frase in enumerate(e["frases"]):
+            salida = carpeta / f"{e['escena']}_{i}.wav"
+            esperado = len(frase) / 15.0  # ~15 caracteres por segundo
+            mejor = None
+            for intento in range(3):
+                torch.manual_seed(7 + intento * 4)
+                w = modelo.generate(frase, language_id="es", audio_prompt_path=str(ref),
+                                    exaggeration=0.5, cfg_weight=0.5)
+                d = w.shape[-1] / modelo.sr
+                ok = 0.55 * esperado <= d <= 1.8 * esperado + 1
+                if mejor is None or abs(d - esperado) < abs(mejor[1] - esperado):
+                    mejor = (w, d)
+                if ok:
+                    break
+                print(f"  ! Frase con duración rara ({d:.1f} s, esperado ~{esperado:.1f} s); repito")
+            torchaudio.save(str(salida), mejor[0], modelo.sr)
+            print(f"  {salida.name}: {mejor[1]:.1f} s ({time.time() - t0:.0f} s acumulados)")
+
+
+def montar_escena(e, carpeta: Path, adelanto: float, cola: float) -> Path:
+    n = len(e["frases"])
+    entradas = []
+    for i in range(n):
+        entradas += ["-i", carpeta / f"{e['escena']}_{i}.wav"]
+    recorte = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+               "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
+    f = "".join(f"[{i}:a]{recorte},apad=pad_dur={PAUSA}[a{i}];" for i in range(n))
+    f += "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1,adelay={int(adelanto * 1000)}:all=1,apad=pad_dur={cola}[o]"
+    salida = carpeta / f"esc_{e['escena']}.wav"
+    ff(*entradas, "-filter_complex", f, "-map", "[o]", "-ar", 24000, "-ac", 1, salida)
+    return salida
+
+
+def mezclar(voz: Path, total: float, ultima_voz: float, salida: Path):
+    """Música: sola al inicio, muy baja bajo la voz y sube al final."""
+    m = musica.componer(total + 1)[: int(total * musica.SR)]
+    t = np.arange(len(m)) / musica.SR
+    pts = [(0, -40), (0.6, 0), (INTRO_MUSICA, 0), (INTRO_MUSICA + 1, -25), (ultima_voz, -25),
+           (ultima_voz + 1, -3), (total - 2, -3), (total, -60)]
+    db = np.interp(t, [p[0] for p in pts], [p[1] for p in pts])
+    m = m * (10 ** (db / 20))[:, None] * 0.55
+    mus = salida.with_name("musica.wav"); sf.write(mus, m, musica.SR)
+    ff("-i", voz, "-i", mus, "-filter_complex",
+       "[0:a][1:a]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.89", "-t", f"{total:.3f}",
+       "-ar", 48000, salida)
+
+
+def clip(png: Path, dur: float, salida: Path):
+    tmp = salida.with_suffix(".tmp.mp4")
+    ff("-framerate", FPS, "-i", png, "-vf",
+       f"format=yuv420p,loop=-1:1,trim=duration={dur:.3f},fade=in:st=0:d=0.3,fade=out:st={dur - 0.3:.3f}:d=0.3",
+       "-c:v", "libx264", "-crf", 18, "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", FPS, tmp)
+    tmp.rename(salida)
+
+
+def descripcion(g, dia) -> str:
+    noticias = [e["pantalla"] for e in g["escenas"] if "pantalla" in e]
+    lineas = [f"Pulso Financiero | {g['fecha_escrita']}", "",
+              "Las noticias económicas del Perú en menos de 2 minutos:", ""]
+    for p in noticias:
+        lineas += [f"▸ {p['titulo']}", f"  Fuente: {p['fuente']} – {p['url']}"]
+    lineas += ["", "📰 Todas las noticias: https://tinyurl.com/pulsofinanciero", "",
+               "☕ Este canal es gratuito y se mantiene con aportes voluntarios (Yape o Revolut, QR al final del video).",
+               "", "⚠️ Información referencial; no constituye asesoría financiera. Resúmenes preparados con ayuda de "
+               "inteligencia artificial a partir de notas de prensa públicas; la voz del video también es generada con IA.",
+               "", "#PulsoFinanciero #Perú #Economía #Finanzas"]
+    return "\n".join(lineas)
+
+
+def main():
+    indice = json.loads((DATA / "indice.json").read_text())
+    fecha = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else max(d["fecha"] for d in indice["dias"])
+    salida_dir = Path(sys.argv[2] if len(sys.argv) > 2 else "salida_video").resolve()
+    salida_dir.mkdir(parents=True, exist_ok=True)
+    ref = Path(os.environ.get("VOZ_REF", AQUI / "voz_ref.wav"))
+    if not ref.exists():
+        sys.exit(f"Falta la muestra de voz {ref}")
+    dia = json.loads((DATA / "dias" / f"{fecha}.json").read_text())
+    print(f"Video de {fecha}: {len(dia['noticias'])} noticias en el día")
+
+    print("1/5 Guion")
+    g = guion.armar(dia, fecha)
+    (salida_dir / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1))
+    for e in g["escenas"]:
+        print(f"  [{e['escena']}] " + " / ".join(e["frases"]))
+
+    trabajo = Path(tempfile.mkdtemp(prefix="pulso_"))
+    print("2/5 Narración (lo más lento)")
+    narrar(g["escenas"], ref, trabajo)
+
+    print("3/5 Audio")
+    ultimo = len(g["escenas"]) - 1
+    piezas, duraciones = [], []
+    for i, e in enumerate(g["escenas"]):
+        p = montar_escena(e, trabajo, adelanto=0.4 + (INTRO_MUSICA if i == 0 else 0),
+                          cola=0.6 + (COLA_MUSICA if i == ultimo else 0))
+        piezas.append(p); duraciones.append(duracion(p))
+    lista = trabajo / "audio.txt"
+    lista.write_text("".join(f"file '{p}'\n" for p in piezas))
+    voz = trabajo / "voz.wav"
+    ff("-f", "concat", "-safe", 0, "-i", lista, "-af",
+       f"rubberband=pitch={TONO:.4f}:formant=preserved,loudnorm=I=-16:TP=-1.5", "-ar", 48000, "-ac", 2, voz)
+    total = sum(duraciones)
+    mezcla = trabajo / "mezcla.wav"
+    mezclar(voz, total, total - COLA_MUSICA - 0.6, mezcla)
+
+    print("4/5 Pantallas")
+    fecha_corta = f"{int(fecha[8:])} {guion.MESES[int(fecha[5:7]) - 1][:3]}. {fecha[:4]}"
+    clips = []
+    for e, d in zip(g["escenas"], duraciones):
+        png = trabajo / f"{e['escena']}.png"
+        if e["escena"] == "intro":
+            graficos.intro(png, g["fecha_escrita"], g["temas"])
+        elif e["escena"] == "apoyo":
+            graficos.apoyo(png, g["fecha_escrita"])
+        elif e["escena"] == "cierre":
+            graficos.cierre(png, g["fecha_escrita"])
+        else:
+            graficos.noticia(png, g["fecha_escrita"], e["pantalla"], fecha_corta)
+        mp4 = trabajo / f"{e['escena']}.mp4"; clip(png, d, mp4); clips.append(mp4)
+
+    print("5/5 Video final")
+    lv = trabajo / "video.txt"; lv.write_text("".join(f"file '{c}'\n" for c in clips))
+    mudo = trabajo / "mudo.mp4"
+    ff("-f", "concat", "-safe", 0, "-i", lv, "-c", "copy", mudo)
+    final = salida_dir / f"Pulso_Financiero_{fecha}.mp4"
+    tmp = final.with_suffix(".tmp.mp4")
+    ff("-i", mudo, "-i", mezcla, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+       "-shortest", "-movflags", "+faststart", tmp)
+    tmp.rename(final)
+    (salida_dir / "descripcion_youtube.txt").write_text(descripcion(g, dia))
+    print(f"Listo: {final} ({duracion(final):.1f} s)")
+    shutil.rmtree(trabajo, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    main()
