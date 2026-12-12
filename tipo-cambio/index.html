@@ -333,7 +333,7 @@ footer p{margin:6px 0}
 const APOYO = {
   yape:    { qr: "../assets/apoyo/qr-yape.jpg" },
   revolut: { qr: "../assets/apoyo/qr-revolut.jpg", link: "https://revolut.me/joseeduardodiazleon" },
-  paypal:  { link: "https://paypal.me/jeduardodiazleon" },
+  paypal:  { qr: "../assets/apoyo/qr-paypal.png", link: "https://paypal.me/jeduardodiazleon" },
 };
 /* ===================================================== */
 
@@ -364,8 +364,9 @@ function renderApoyo() {
       <a class="btn revolut" style="margin-top:0" href="${r.link}" target="_blank" rel="noopener">Pagar con link de Revolut ↗</a>
       <div class="hint">Escanea el QR desde la app de Revolut o usa el link de pago${r.usuario ? ` (usuario <b>${r.usuario}</b>)` : ""}.</div></div>
     <div class="pm"><div class="brand"><span class="logo" style="background:var(--paypal)">P</span>PayPal</div>
-      <div class="hint">Aporta con tarjeta o saldo PayPal, desde cualquier país.</div>
-      <a class="btn paypal" href="${APOYO.paypal.link}" target="_blank" rel="noopener">Apoyar con PayPal ↗</a></div>`;
+      ${qr(APOYO.paypal.qr, "QR de PayPal")}
+      <a class="btn paypal" style="margin-top:0" href="${APOYO.paypal.link}" target="_blank" rel="noopener">Apoyar con PayPal ↗</a>
+      <div class="hint">Escanea el QR o usa el link: con tarjeta o saldo PayPal, desde cualquier país.</div></div>`;
 }
 
 /* ---------- KPIs ---------- */
