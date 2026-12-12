@@ -104,7 +104,7 @@ jobs:
         run: |
           F="${{ steps.fecha.outputs.fecha }}"
           gh release delete "video-$F" --yes --cleanup-tag 2>/dev/null || true
-          gh release create "video-$F" "salida_video/Pulso_Financiero_$F.mp4" salida_video/descripcion_youtube.txt salida_video/guion.json \
+          gh release create "video-$F" "salida_video/$F.mp4" salida_video/descripcion_youtube.txt salida_video/guion.json \
             --title "Video Pulso Financiero $F" --notes-file salida_video/descripcion_youtube.txt
           rm -f "$RUNNER_TEMP/voz_ref.wav"
 

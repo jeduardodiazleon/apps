@@ -6,7 +6,7 @@ Sin fecha usa el último día publicado en data/indice.json.
 Necesita: ffmpeg (con rubberband), la fuente Inter, y la muestra de voz en VOZ_REF
 (por defecto noticias-financieras/video/voz_ref.wav, que no se guarda en el repo: el flujo
 la descifra desde voz_ref.wav.gpg con el secreto VOZ_CLAVE).
-Salidas: Pulso_Financiero_AAAA-MM-DD.mp4, guion.json y descripcion_youtube.txt
+Salidas: AAAA-MM-DD.mp4, guion.json y descripcion_youtube.txt
 """
 
 import json
@@ -180,7 +180,7 @@ def main():
     lv = trabajo / "video.txt"; lv.write_text("".join(f"file '{c}'\n" for c in clips))
     mudo = trabajo / "mudo.mp4"
     ff("-f", "concat", "-safe", 0, "-i", lv, "-c", "copy", mudo)
-    final = salida_dir / f"Pulso_Financiero_{fecha}.mp4"
+    final = salida_dir / f"{fecha}.mp4"
     tmp = final.with_suffix(".tmp.mp4")
     ff("-i", mudo, "-i", mezcla, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
        "-shortest", "-movflags", "+faststart", tmp)
