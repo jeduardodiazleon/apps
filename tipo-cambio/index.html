@@ -101,6 +101,39 @@ footer{color:var(--muted);font-size:13px;padding:10px 0 40px}
 footer p{margin:6px 0}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;transition:.25s;pointer-events:none}
 .toast.on{opacity:1;transform:translateX(-50%)}
+/* ¿Qué mueve el dólar? */
+.mueve{padding:0;overflow:hidden}
+.mv-head,.mv-row{display:grid;grid-template-columns:1fr 1.3fr 1.15fr 1.55fr}
+.mv-head{background:var(--ink);color:#e9eeeb;font:700 10.5px/1.2 Manrope,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.mv-head div{padding:9px 12px}
+.mv-head .up{color:#ffb4a6}.mv-head .down{color:#9fe0c0}
+.mv-grupo{padding:5px 12px;background:#efeadf;font:800 10px Manrope,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--line)}
+.mv-row{border-top:1px solid var(--line);font-size:12px;line-height:1.3;letter-spacing:-.005em}
+.mv-row>div{padding:7px 12px}
+.mv-row:hover{background:#fbf8f1}
+.mv-f{display:flex;gap:8px;align-items:center;font-weight:700}
+.mv-f .ic{flex:none;width:24px;height:24px;border-radius:7px;background:#efeadf;display:grid;place-items:center;font-size:13px}
+.mv-f small{display:block;font-weight:500;color:var(--muted);font-size:10.5px;margin-top:0}
+.mv-up{background:rgba(194,65,45,.05);border-left:3px solid rgba(194,65,45,.55)}
+.mv-down{background:rgba(15,122,85,.05);border-left:3px solid rgba(15,122,85,.55)}
+.mv-up b{color:var(--rojo)}.mv-down b{color:var(--verde)}
+.mv-cuando{color:var(--tinta2)}
+.mv-cuando .t{display:inline-block;font:700 10px Manrope,system-ui,sans-serif;padding:0 6px;border-radius:5px;margin:1px 2px 1px 0}
+.t.sube{background:var(--rojo-bg);color:var(--rojo)}.t.baja{background:var(--verde-bg);color:var(--verde)}
+.ahora{display:inline-flex;align-items:center;gap:5px;margin-top:3px;font:800 10px Manrope,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#7a4b00;background:#ffe7b3;padding:3px 8px;border-radius:99px}
+.ahora::before{content:"";width:6px;height:6px;border-radius:50%;background:#e09400}
+.mv-bcrp{display:flex;gap:10px;align-items:center;padding:10px 12px;border-top:1px solid var(--line);background:#f4f7fb}
+.mv-bcrp .ic{flex:none;width:28px;height:28px;border-radius:8px;background:#dde7f6;display:grid;place-items:center;font-size:15px}
+.mv-bcrp p{margin:0;font-size:12px;line-height:1.35;color:var(--tinta2)}
+.mv-bcrp b{color:var(--azul)}
+@media (max-width:760px){
+  .mv-head{display:none}
+  .mv-row{grid-template-columns:1fr;padding:6px 0}
+  .mv-row>div{padding:8px 16px}
+  .mv-up::before{content:"▲ Sube el dólar cuando…";display:block;font:800 10.5px Manrope,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--rojo);margin-bottom:3px}
+  .mv-down::before{content:"▼ Baja el dólar cuando…";display:block;font:800 10.5px Manrope,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--verde);margin-bottom:3px}
+  .mv-cuando::before{content:"📅 Cuándo suele pasar";display:block;font:800 10.5px Manrope,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+}
 @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.pay{grid-template-columns:1fr}.alerts{grid-template-columns:1fr}}
 @media (max-width:520px){.kpis{grid-template-columns:1fr}.chart-box{height:300px}}
 </style>
@@ -191,6 +224,77 @@ footer p{margin:6px 0}
       </div>
       <div class="chart-box"><canvas id="chart"></canvas></div>
       <div class="legend-note">La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora de 9:00 a 17:00 (hora Lima). En las vistas de 7 y 30 días se omiten las noches.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>¿Qué mueve el dólar?</h2>
+    <p class="lead">Los principales determinantes del tipo de cambio en el Perú: qué lo hace subir o bajar y cuándo suele pasar. Las filas marcadas como <span class="ahora" style="margin:0">Ahora</span> son las que suelen pesar en estas fechas.</p>
+    <div class="card mueve">
+      <div class="mv-head"><div>Factor</div><div class="up">▲ Sube el dólar cuando…</div><div class="down">▼ Baja el dólar cuando…</div><div>📅 Cuándo suele pasar</div></div>
+      <div class="mv-grupo">Factores externos</div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">🌎</span><div>Dólar en el mundo<small>Índice DXY</small></div></div>
+        <div class="mv-up">el dólar se <b>fortalece</b> globalmente (DXY al alza)</div>
+        <div class="mv-down">el dólar se <b>debilita</b> globalmente</div>
+        <div class="mv-cuando">Con datos de empleo e inflación de EE. UU. (<b>1.ª quincena</b> del mes)<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">🏦</span><div>Tasas de EE. UU.<small>Reserva Federal (Fed)</small></div></div>
+        <div class="mv-up">la Fed <b>sube</b> tasas o se esperan tasas altas por más tiempo</div>
+        <div class="mv-down">la Fed <b>baja</b> tasas</div>
+        <div class="mv-cuando">En las <b>8 reuniones al año</b> de la Fed (ene, mar, abr/may, jun, jul, set, oct/nov, dic); el anuncio sale el 2.º día<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">⚡</span><div>Apetito por riesgo<small>Aversión global (VIX)</small></div></div>
+        <div class="mv-up">hay <b>miedo</b> global (crisis, guerras, caídas de bolsa)</div>
+        <div class="mv-down">el mercado está <b>tranquilo</b></div>
+        <div class="mv-cuando">En <b>shocks globales</b>: sube rápido y corrige poco a poco<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">⛏️</span><div>Cobre, oro y metales<small>Términos de intercambio</small></div></div>
+        <div class="mv-up"><b>caen</b> sus precios y entran menos dólares por exportaciones</div>
+        <div class="mv-down"><b>suben</b> y las mineras traen más dólares</div>
+        <div class="mv-cuando">Con datos de <b>China</b>, principal comprador de cobre<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">🧭</span><div>Monedas vecinas<small>Chile, México, Colombia</small></div></div>
+        <div class="mv-up">se <b>debilitan</b> los pesos de la región</div>
+        <div class="mv-down">se <b>fortalecen</b></div>
+        <div class="mv-cuando">Ante <b>elecciones o crisis</b> en esos países<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-grupo">Factores locales</div>
+      <div class="mv-row" data-k="bcrp">
+        <div class="mv-f"><span class="ic">🏛️</span><div>Tasa del BCRP<small>Diferencial con EE. UU.</small></div></div>
+        <div class="mv-up">el BCRP <b>baja</b> su tasa y se achica el diferencial con EE. UU.</div>
+        <div class="mv-down">el BCRP <b>mantiene tasas altas</b> frente a EE. UU.</div>
+        <div class="mv-cuando">El <b>último jueves hasta el 12</b> de cada mes<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">🗳️</span><div>Riesgo país y política<small>EMBIG Perú</small></div></div>
+        <div class="mv-up">hay <b>inestabilidad</b> (vacancias, censuras, cambios en el MEF)</div>
+        <div class="mv-down">hay <b>estabilidad</b> o acuerdos políticos</div>
+        <div class="mv-cuando"><b>Elecciones</b> (sobre todo 2.ª vuelta) y crisis Congreso–Ejecutivo<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row" data-k="fiscal">
+        <div class="mv-f"><span class="ic">📊</span><div>Finanzas públicas<small>Déficit y deuda</small></div></div>
+        <div class="mv-up">se teme <b>más déficit</b> o deuda</div>
+        <div class="mv-down">hay <b>disciplina fiscal</b> o compras de bonos peruanos</div>
+        <div class="mv-cuando"><b>Fines de agosto</b> (MMM y Presupuesto) y <b>abril</b> (actualización del MMM)<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row">
+        <div class="mv-f"><span class="ic">⭐</span><div>Calificación crediticia<small>S&amp;P, Moody's, Fitch</small></div></div>
+        <div class="mv-up"><b>bajan</b> la nota o la perspectiva del Perú</div>
+        <div class="mv-down">la <b>mantienen o mejoran</b></div>
+        <div class="mv-cuando"><b>Sin fecha fija</b>: 1–2 veces al año o ante crisis<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-row" data-k="flujos">
+        <div class="mv-f"><span class="ic">💼</span><div>Flujos locales<small>Empresas y familias</small></div></div>
+        <div class="mv-up">empresas <b>compran</b> dólares (dividendos, deudas, importaciones)</div>
+        <div class="mv-down">empresas <b>venden</b> dólares (impuestos, planillas en soles)</div>
+        <div class="mv-cuando"><span class="t baja">▼ mar–abr</span> impuesto a la renta · <span class="t sube">▲ mar–may</span> dividendos · <span class="t baja">▼ jul y dic</span> gratificaciones<div class="ahora-slot"></div></div>
+      </div>
+      <div class="mv-bcrp"><span class="ic">🛡️</span><p><b>El BCRP no empuja en una dirección: suaviza.</b> Vende dólares o swaps cuando el dólar sube muy rápido y compra cuando baja muy rápido; por eso el sol es de las monedas menos volátiles de la región. <span id="prox-bcrp"></span></p></div>
     </div>
   </section>
 
@@ -424,6 +528,25 @@ $("rango").addEventListener("click", e => {
   renderChart();
 });
 $("casa-sel").addEventListener("change", e => { casaExtra = e.target.value; renderChart(); });
+
+/* ---------- ¿Qué mueve el dólar?: marcar lo que suele pesar en estas fechas ---------- */
+(function () {
+  const hoy = new Date(new Date().toLocaleString("en-US", {timeZone: "America/Lima"}));
+  hoy.setHours(0, 0, 0, 0);
+  const mes = hoy.getMonth() + 1;
+  // Decisión del BCRP: el último jueves hasta el 12 de cada mes
+  const decision = (y, m) => { const d = new Date(y, m, 12); while (d.getDay() !== 4) d.setDate(d.getDate() - 1); return d; };
+  let prox = decision(hoy.getFullYear(), hoy.getMonth());
+  if (prox < hoy) prox = decision(hoy.getFullYear(), hoy.getMonth() + 1);
+  const dias = Math.round((prox - hoy) / 864e5);
+  const fecha = prox.toLocaleDateString("es-PE", {weekday: "long", day: "numeric", month: "long"});
+  document.getElementById("prox-bcrp").textContent = `Próxima decisión de tasa (estimada): ${fecha}.`;
+  const marcar = (k, txt) => { const r = document.querySelector(`.mv-row[data-k="${k}"] .ahora-slot`); if (r) r.innerHTML = `<span class="ahora">${txt}</span>`; };
+  if (dias <= 7) marcar("bcrp", dias === 0 ? "Ahora · hoy decide el BCRP" : `Ahora · decisión en ${dias} día${dias > 1 ? "s" : ""}`);
+  if ([4, 8].includes(mes)) marcar("fiscal", mes === 8 ? "Ahora · mes del MMM" : "Ahora · actualización del MMM");
+  const flujos = {3: "impuestos y dividendos", 4: "impuestos y dividendos", 5: "dividendos", 7: "gratificaciones", 12: "gratificaciones"};
+  if (flujos[mes]) marcar("flujos", "Ahora · " + flujos[mes]);
+})();
 
 renderApoyo();
 fetch("data/tc.json?v=" + Date.now()).then(r => r.json()).then(d => {
