@@ -214,7 +214,7 @@ footer p{margin:6px 0}
 
   <section>
     <h2>Evolución del tipo de cambio</h2>
-    <p class="lead">Mejor compra y mejor venta del mercado en cada actualización (hora de Lima), con el promedio de todas las casas. Puedes sumar una casa para compararla.</p>
+    <p class="lead">Mejor compra y mejor venta del mercado en cada actualización (hora de Lima), con el promedio de las casas de cambio (sin bancos). Puedes sumar una casa para compararla.</p>
     <div class="card">
       <div class="toolbar">
         <div class="seg" id="rango">
@@ -375,10 +375,13 @@ function renderKpis() {
   const bc = a.reduce((m, r) => r.compra > m.compra ? r : m);
   const bv = a.reduce((m, r) => r.venta < m.venta ? r : m);
   const bs = a.reduce((m, r) => r.spread < m.spread ? r : m);
-  const pc = a.reduce((s, r) => s + r.compra, 0) / a.length, pv = a.reduce((s, r) => s + r.venta, 0) / a.length;
+  // Los bancos (p. ej. BBVA) no entran en el promedio del mercado
+  const fuera = new Set(D.fuera_del_promedio || ["BBVA T-Cambio"]);
+  const ap = a.filter(r => !fuera.has(r.casa)).length ? a.filter(r => !fuera.has(r.casa)) : a;
+  const pc = ap.reduce((s, r) => s + r.compra, 0) / ap.length, pv = ap.reduce((s, r) => s + r.venta, 0) / ap.length;
   $("k-compra").textContent = "S/ " + fmt(bc.compra); $("k-compra-c").textContent = bc.casa;
   $("k-venta").textContent = "S/ " + fmt(bv.venta); $("k-venta-c").textContent = bv.casa;
-  $("k-prom").textContent = fmt(pc) + " / " + fmt(pv); $("k-prom-c").textContent = a.length + " casas";
+  $("k-prom").textContent = fmt(pc) + " / " + fmt(pv); $("k-prom-c").textContent = ap.length + " casas (sin bancos)";
   $("k-spread").textContent = fmt(bs.spread); $("k-spread-c").textContent = bs.casa;
   $("upd").textContent = "Actualizado " + hora(D.ultima_corrida) + " (hora Lima)";
   $("ncasas").textContent = a.length + " casas de cambio";

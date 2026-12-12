@@ -37,6 +37,9 @@ DIAS_SERIE_POR_CASA = 180   # historia por casa que se manda a la web
 RANGO_VALIDO = (2.0, 6.0)   # filtro de cordura para PEN/USD
 MAX_DESVIO_MEDIANA = 0.015  # 1,5 %: máximo desvío del punto medio frente a la mediana de la corrida
 MIN_CASAS_MEDIANA = 4       # con menos casas la mediana no es confiable y no se aplica
+# Bancos: se muestran en la tabla y el gráfico, pero NO entran en el promedio del mercado
+# (su margen es mucho más amplio que el de las casas de cambio online).
+FUERA_DEL_PROMEDIO = {"BBVA T-Cambio"}
 
 LINKS = {casa: MATRIZ.loc[casa, "Link"] for casa in MATRIZ.index}
 LINKS.update({
@@ -118,11 +121,13 @@ def construir_json(hist: pd.DataFrame, fallidas: list[str], ahora: datetime, nue
     # Agregado por corrida: mejor compra (la más alta que te pagan por tus $)
     # y mejor venta (la más baja que te cobran por $), más promedios.
     g = hist.groupby("fecha_hora")
+    gp = hist[~hist.casa.isin(FUERA_DEL_PROMEDIO)].groupby("fecha_hora")
     agregado = pd.DataFrame({
         "mejor_compra": g.compra.max(),
         "mejor_venta": g.venta.min(),
-        "prom_compra": g.compra.mean().round(4),
-        "prom_venta": g.venta.mean().round(4),
+        # Si en una corrida solo hubo casas excluidas, se usa el promedio de todas
+        "prom_compra": gp.compra.mean().reindex(g.compra.mean().index).fillna(g.compra.mean()).round(4),
+        "prom_venta": gp.venta.mean().reindex(g.venta.mean().index).fillna(g.venta.mean()).round(4),
         "n": g.casa.count(),
     }).reset_index().sort_values("fecha_hora")
 
@@ -156,6 +161,7 @@ def construir_json(hist: pd.DataFrame, fallidas: list[str], ahora: datetime, nue
         "agregado": agregado[["fecha_hora", "mejor_compra", "mejor_venta",
                               "prom_compra", "prom_venta", "n"]].values.tolist(),
         "series": series,
+        "fuera_del_promedio": sorted(FUERA_DEL_PROMEDIO),
     }
 
 
