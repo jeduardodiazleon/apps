@@ -46,7 +46,7 @@
       "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/normabot-sbs"
     },
     {
-      "orden": 2,
+      "orden": 4,
       "nombre": "RutaSimulada",
       "resumen": "App para Android. Mira la demostración en video y descarga el instalador.",
       "categoria": "android",
@@ -60,7 +60,7 @@
       "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/RutaSimulada.apk"
     },
     {
-      "orden": 3,
+      "orden": 5,
       "nombre": "StreamTalogo",
       "resumen": "App para Android. Mira la demostración en video y descarga el instalador.",
       "categoria": "android",
@@ -74,7 +74,7 @@
       "descarga": "https://github.com/jeduardodiazleon/apps/blob/main/apks/StreamTalogo.apk"
     },
     {
-      "orden": 4,
+      "orden": 2,
       "nombre": "Tipo de cambio hoy",
       "resumen": "Compara el dólar en casas de cambio online de Perú, actualizado cada hora, con gráfico y alertas de cuándo conviene comprar o vender. Información referencial.",
       "categoria": "finanzas",
@@ -91,7 +91,7 @@
       "codigo": "https://github.com/jeduardodiazleon/apps/tree/main/tipo-cambio"
     },
     {
-      "orden": 5,
+      "orden": 3,
       "nombre": "Pulso Financiero",
       "resumen": "Boletín diario y automático con las noticias del sistema financiero peruano (banca, cajas, cooperativas, SBS, BCRP y fintech), resumidas con IA.",
       "categoria": "ia",
