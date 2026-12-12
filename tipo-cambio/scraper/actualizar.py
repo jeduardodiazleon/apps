@@ -35,6 +35,8 @@ JSON_WEB = DATA_DIR / "tc.json"
 COLUMNAS = ["fecha_hora", "casa", "compra", "venta"]
 DIAS_SERIE_POR_CASA = 180   # historia por casa que se manda a la web
 RANGO_VALIDO = (2.0, 6.0)   # filtro de cordura para PEN/USD
+MAX_DESVIO_MEDIANA = 0.015  # 1,5 %: máximo desvío del punto medio frente a la mediana de la corrida
+MIN_CASAS_MEDIANA = 4       # con menos casas la mediana no es confiable y no se aplica
 
 LINKS = {casa: MATRIZ.loc[casa, "Link"] for casa in MATRIZ.index}
 LINKS.update({
@@ -92,7 +94,20 @@ def limpiar(df: pd.DataFrame, ahora: datetime) -> pd.DataFrame:
     ok = out.compra.between(lo, hi) & out.venta.between(lo, hi) & (out.compra <= out.venta)
     for _, r in out[~ok].iterrows():
         log.warning(f"Descartado por valores raros: {r.casa} compra={r.compra} venta={r.venta}")
-    return out[ok].drop_duplicates("casa", keep="last")
+    out = out[ok].drop_duplicates("casa", keep="last")
+
+    # Descarta la casa cuyo punto medio (compra+venta)/2 se aleja demasiado de la mediana
+    # de las demás en esta misma corrida (p. ej. una página que mostró otra tarifa).
+    # Se usa el punto medio y no compra/venta por separado para no castigar a los bancos,
+    # que tienen un margen más amplio pero centrado en el mismo valor.
+    if len(out) >= MIN_CASAS_MEDIANA:
+        medio = (out.compra + out.venta) / 2
+        desvio = (medio / medio.median() - 1).abs()
+        raro = desvio > MAX_DESVIO_MEDIANA
+        for (_, r), d in zip(out[raro].iterrows(), desvio[raro]):
+            log.warning(f"Descartado por alejarse {d:.1%} de la mediana: {r.casa} compra={r.compra} venta={r.venta}")
+        out = out[~raro]
+    return out
 
 
 def construir_json(hist: pd.DataFrame, fallidas: list[str], ahora: datetime, nuevas: int) -> dict:
