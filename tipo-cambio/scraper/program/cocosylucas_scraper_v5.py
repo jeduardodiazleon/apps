@@ -68,7 +68,14 @@ class CocosyLucasScraper:
 
         try:
             extraccion_inicio = datetime.now()
-            self.driver.get(self.url)
+            try:
+                self.driver.get(self.url)
+            except Exception as e:
+                logger.info(f'Cocos y Lucas: la página no terminó de cargar ({type(e).__name__}); se continúa')
+                try:
+                    self.driver.execute_script("window.stop();")
+                except Exception:
+                    pass
 
             def esperar(by, nombre, segundos=20):
                 fin = time() + segundos
@@ -131,10 +138,13 @@ class CocosyLucasScraper:
             )
             self.error = False
 
-        except Exception:
+        except Exception as e:
             self.error = True
             self.tipo_cambio = None
-            logger.info('Hubo un error al extraer tipo de cambio de Cocos y Lucas.')
+            logger.info(f'Hubo un error al extraer tipo de cambio de Cocos y Lucas: {type(e).__name__}: {str(e)[:200]}')
+            from program.lectura_texto import DIAGNOSTICOS
+            if 'Cocos y Lucas' not in DIAGNOSTICOS:
+                registrar_fallo('Cocos y Lucas', f'{type(e).__name__}: {str(e)[:300]}')
         finally:
             self.driver.quit()
             self.driver = None

@@ -54,6 +54,8 @@ def obtener_driver(headless=True, imagenes=False, notificaciones=False, user_age
     if user_agent:
         options.add_argument(f'user-agent={user_agent}')
     options.add_argument('--lang=es-PE')
+    # No esperar anuncios ni trackers: se sigue apenas el HTML está listo (los números se esperan aparte)
+    options.page_load_strategy = 'eager'
     # Mantener sesion de navegador
     if user_data:
         ruta_user_data = Path(Path.cwd(), 'data', 'user_data')
@@ -80,7 +82,7 @@ def obtener_driver(headless=True, imagenes=False, notificaciones=False, user_age
     if wait > 0:
         driver.implicitly_wait(wait)
     # Page load timeout
-    driver.set_page_load_timeout(60)
+    driver.set_page_load_timeout(45)
     # Parecer un navegador normal: UA real sin "HeadlessChrome" y sin navigator.webdriver
     try:
         if not user_agent:

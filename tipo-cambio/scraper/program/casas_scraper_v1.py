@@ -71,7 +71,15 @@ class CasasScraper:
             Cualquier error durante la extraccion.
         """
         extraccion_inicio = datetime.now()
-        self.driver.get(self.matriz.loc[casa, 'Link'])
+        try:
+            self.driver.get(self.matriz.loc[casa, 'Link'])
+        except Exception as e:
+            # La página no terminó de cargar a tiempo (o el navegador falló): se sigue con lo que haya cargado
+            logger.info(f'[{casa}] la página no terminó de cargar ({type(e).__name__}); se continúa')
+            try:
+                self.driver.execute_script("window.stop();")
+            except Exception:
+                pass
 
         # 1) Selector HTML de siempre, esperando a que cargue (en vez de una pausa fija)
         tc_compra = tc_venta = None
@@ -94,13 +102,19 @@ class CasasScraper:
 
         # 2) Respaldo: leer el texto visible de la página ("Compra 3.45 / Venta 3.48")
         if tc_compra is None:
-            par = esperar_tc_texto(self.driver, espera=max(15, self.matriz.loc[casa, 'Sleep'] + 10))
+            try:
+                par = esperar_tc_texto(self.driver, espera=max(15, self.matriz.loc[casa, 'Sleep'] + 10))
+            except Exception:
+                par = None
             if par:
                 tc_compra, tc_venta = par
                 metodo = "texto"
             else:
                 # 3) Último respaldo: el HTML descargado sin navegador
-                diag = diagnostico(self.driver)
+                try:
+                    diag = diagnostico(self.driver)
+                except Exception as e:
+                    diag = f'navegador sin respuesta ({type(e).__name__})'
                 par, info_http = leer_por_http(self.matriz.loc[casa, 'Link'])
                 if par:
                     tc_compra, tc_venta = par
@@ -145,8 +159,12 @@ class CasasScraper:
                 try:
                     tc = self._extraer_una_casa(casa)
                     tipos_cambio.append(tc)
-                except Exception:
+                except Exception as e:
                     casas_error.append(casa)
+                    from program.lectura_texto import DIAGNOSTICOS
+                    if casa not in DIAGNOSTICOS:
+                        registrar_fallo(casa, f'{type(e).__name__}: {str(e)[:300]}')
+                    logger.info(f'[{casa}] falló: {type(e).__name__}: {str(e)[:200]}')
         except Exception as e:
             logger.debug(f'Excepcion global en pasada [{desc}]: {e}')
             self.capturar_pantalla()
