@@ -113,7 +113,7 @@ def clip(png: Path, dur: float, salida: Path):
 def descripcion(g, dia) -> str:
     noticias = [e["pantalla"] for e in g["escenas"] if "pantalla" in e]
     lineas = [f"Pulso Financiero | {g['fecha_escrita']}", "",
-              "Las noticias económicas del Perú en menos de 2 minutos:", ""]
+              f"Las {len(noticias)} noticias económicas del Perú de hoy:", ""]
     for p in noticias:
         lineas += [f"▸ {p['titulo']}", f"  Fuente: {p['fuente']} – {p['url']}"]
     lineas += ["", "📰 Todas las noticias: https://tinyurl.com/pulsofinanciero", "",

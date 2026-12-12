@@ -16,7 +16,7 @@ from num2words import num2words
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-MAX_NOTICIAS = 3
+MAX_NOTICIAS = None  # None = todas las noticias del día
 
 DIAS_SEMANA = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -85,11 +85,11 @@ def fecha_larga(fecha: str) -> tuple[str, str]:
 
 def elegir(noticias: list[dict]) -> list[dict]:
     orden = sorted(noticias, key=lambda n: -int(n.get("importancia", 3) or 3))
-    return orden[:MAX_NOTICIAS]
+    return orden if MAX_NOTICIAS is None else orden[:MAX_NOTICIAS]
 
 
-PROMPT = """Eres el guionista de "Pulso Financiero", un resumen diario en video (vertical, ~1:30)
-de noticias del sistema financiero peruano. Lo narra una sola voz, en español del Perú,
+PROMPT = """Eres el guionista de "Pulso Financiero", un resumen diario en video (vertical)
+de TODAS las noticias del sistema financiero peruano. Lo narra una sola voz, en español del Perú,
 cercana y clara, como un noticiero breve. Escribe a partir SOLO de estos datos; no inventes
 cifras ni hechos, no opines y no des recomendaciones de inversión propias.
 
@@ -100,12 +100,12 @@ Para cada noticia devuelve:
 - "cifra_etiqueta": qué es esa cifra (máx. 34 caracteres).
 - "dato_titulo": etiqueta del segundo dato (máx. 32 caracteres) o "" si no hay.
 - "dato": segundo dato o contexto clave para pantalla (máx. 70 caracteres).
-- "narracion": 2 a 4 frases cortas (máx. 28 palabras cada una) para leer en voz alta.
+- "narracion": {frases} frases cortas (máx. 28 palabras cada una) para leer en voz alta.
   La primera frase presenta el tema ("Empezamos con...", "Atención si...", "Y cerramos con...", según el orden).
   Puedes usar cifras con formato peruano (4,5%; S/ 3,478); evita siglas poco conocidas o explícalas.
 
 Además:
-- "temas": 3 etiquetas muy cortas (máx. 18 caracteres) que resuman el día, en el orden de las noticias.
+- "temas": una etiqueta muy corta (máx. 18 caracteres) por noticia, en el mismo orden ({n} en total).
 
 Responde SOLO con JSON: {{"temas": [...], "noticias": [{{"titulo":..., "cifra":..., "cifra_etiqueta":..., "dato_titulo":..., "dato":..., "narracion": [...]}}]}}
 Las noticias deben ir en el mismo orden y ser exactamente {n}.
@@ -126,7 +126,8 @@ def con_gemini(elegidas: list[dict]) -> dict | None:
                               for i, n in enumerate(elegidas))
         for intento in range(3):
             try:
-                r = pedir(PROMPT.format(n=len(elegidas), bloques=bloques), modelo, clave, 120)
+                fr = "2 a 4" if len(elegidas) <= 3 else ("2 a 3" if len(elegidas) <= 6 else "2")
+                r = pedir(PROMPT.format(n=len(elegidas), frases=fr, bloques=bloques), modelo, clave, 120)
                 if len(r.get("noticias", [])) == len(elegidas) and all(x.get("narracion") for x in r["noticias"]):
                     return r
                 print("  ! Gemini devolvió un guion incompleto; reintento")
@@ -143,19 +144,23 @@ def frases(texto: str) -> list[str]:
 
 def simple(elegidas: list[dict]) -> dict:
     """Guion de respaldo sin IA: titular + resumen recortado."""
-    entradas = ["Primera noticia:", "Segunda noticia:", "Tercera noticia:"]
+    ordinales = ["Primera", "Segunda", "Tercera", "Cuarta", "Quinta", "Sexta", "Séptima", "Octava", "Novena", "Décima"]
+    entradas = [f"{o} noticia:" for o in ordinales]
     out = {"temas": [], "noticias": []}
     for i, n in enumerate(elegidas):
         cifra = re.search(rf"(S/\s*{NUM}|US\$\s*{NUM}|{NUM}\s*%)", n["titulo"] + " " + n["resumen"])
         fr = frases(n["resumen"])[:2]
         cat = (n.get("categorias") or [""])[0]
-        out["temas"].append(TEMAS.get(cat) or (n.get("entidad") or f"Noticia {i + 1}")[:18])
+        tema = TEMAS.get(cat) or (n.get("entidad") or f"Noticia {i + 1}")[:18]
+        if tema in out["temas"]:  # evita repetir la misma etiqueta en la intro
+            tema = (n.get("entidad") or f"Noticia {i + 1}")[:18]
+        out["temas"].append(tema)
         out["noticias"].append({
             "titulo": n["titulo"],
             "cifra": cifra.group(0) if cifra else (n.get("entidad", "HOY")[:9].upper()),
             "cifra_etiqueta": n.get("entidad", ""),
             "dato_titulo": "", "dato": "",
-            "narracion": [f"{'Y por último:' if i == len(elegidas) - 1 and i > 0 else entradas[i]} {fr[0]}"] + fr[1:],
+            "narracion": [f"{'Y por último:' if i == len(elegidas) - 1 and i > 0 else (entradas[i] if i < len(entradas) else 'Otra noticia:')} {fr[0]}"] + fr[1:],
         })
     return out
 
@@ -182,7 +187,8 @@ def armar(dia: dict, fecha: str) -> dict:
     for e in escenas:
         e["texto_original"] = list(e["frases"])
         e["frases"] = [para_hablar(f) for f in e["frases"]]
-    return {"fecha": fecha, "fecha_escrita": escrita, "temas": g.get("temas", [])[:3], "escenas": escenas}
+    temas = (g.get("temas") or [])[:len(elegidas)]
+    return {"fecha": fecha, "fecha_escrita": escrita, "temas": temas, "escenas": escenas}
 
 
 if __name__ == "__main__":

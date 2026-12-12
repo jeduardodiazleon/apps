@@ -99,9 +99,15 @@ def intro(ruta, fecha_escrita, temas):
     txt(c, "Resumen", 80, 760, 110, WHITE, bold=True)
     txt(c, "financiero", 80, 890, 110, GOLD, bold=True)
     txt(c, "del Perú", 80, 1020, 110, WHITE, bold=True)
-    for i, t in enumerate(temas[:3]):
-        c.set_source_rgb(*GOLD); c.arc(110, 1140 + i * 90 - 14, 12, 0, 2 * math.pi); c.fill()
-        txt(c, t, 145, 1140 + i * 90, 48, WHITE, maxw=840)
+    # Lista de temas: una línea por noticia; si son muchas, se achica y se resume el resto
+    MAX_LISTA = 7
+    mostrar = temas if len(temas) <= MAX_LISTA else temas[:MAX_LISTA - 1] + [f"y {len(temas) - MAX_LISTA + 1} noticias más"]
+    paso = 90 if len(mostrar) <= 4 else 72
+    size = 48 if len(mostrar) <= 4 else 42
+    for i, t in enumerate(mostrar):
+        y = 1140 + i * paso
+        c.set_source_rgb(*GOLD); c.arc(110, y - size * 0.3, 11, 0, 2 * math.pi); c.fill()
+        txt(c, t, 145, y, size, WHITE, maxw=840)
     s.write_to_png(str(ruta))
 
 
