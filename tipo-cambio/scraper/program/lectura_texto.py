@@ -71,10 +71,49 @@ return t;
 
 
 def texto_pagina(driver) -> str:
+    """Texto visible de la página, incluido el de sus iframes (algunas calculadoras van dentro de uno)."""
     try:
-        return driver.execute_script(JS_TEXTO) or ""
+        t = driver.execute_script(JS_TEXTO) or ""
     except Exception:
         return ""
+    try:
+        from selenium.webdriver.common.by import By
+        for i, fr in enumerate(driver.find_elements(By.TAG_NAME, "iframe")[:5]):
+            try:
+                driver.switch_to.frame(fr)
+                t += "\n" + (driver.execute_script(JS_TEXTO) or "")
+            except Exception:
+                pass
+            finally:
+                driver.switch_to.default_content()
+    except Exception:
+        pass
+    return t
+
+
+DIAGNOSTICOS = {}   # casa -> qué se vio cuando falló (lo guarda actualizar.py en data/diagnostico.json)
+
+
+def registrar_fallo(casa: str, detalle: str):
+    DIAGNOSTICOS[casa] = detalle[:600]
+
+
+def leer_por_http(url: str):
+    """Último respaldo: descargar el HTML sin navegador y buscar compra/venta en el texto y en los datos
+    que la página trae incrustados (muchas webs ponen el tipo de cambio en un JSON dentro del HTML)."""
+    import html as _html
+    import requests
+    try:
+        r = requests.get(url, timeout=30, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                          "Chrome/131.0 Safari/537.36",
+            "Accept-Language": "es-PE,es;q=0.9", "Accept": "text/html,application/xhtml+xml,*/*;q=0.8"})
+    except Exception as e:
+        return None, f"HTTP error {type(e).__name__}"
+    crudo = r.text or ""
+    texto = _html.unescape(re.sub(r"<[^>]+>", " ", crudo))
+    texto = texto.replace('"', " ").replace("\\", " ")
+    return leer_tc_de_texto(texto), f"HTTP {r.status_code}, {len(crudo)} bytes"
 
 
 def esperar_tc_texto(driver, espera: float = 25, etiquetas_compra=None, etiquetas_venta=None):

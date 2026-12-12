@@ -8,7 +8,7 @@ from tqdm import tqdm                          # <-- tqdm estandar (no notebook)
 from program.utilidades import obtener_driver, obtener_fecha_uid, obtener_tiempo_transcurrido
 from program.models import TipoCambio
 from program.helpers import MATRIZ, DATA_DIR, SCREENSHOTS_DIR, extractor
-from program.lectura_texto import esperar_tc_texto, diagnostico
+from program.lectura_texto import esperar_tc_texto, diagnostico, leer_por_http, registrar_fallo
 
 logger = logging.getLogger('FIN120_2630_CasasDeCambio')
 
@@ -75,7 +75,8 @@ class CasasScraper:
 
         # 1) Selector HTML de siempre, esperando a que cargue (en vez de una pausa fija)
         tc_compra = tc_venta = None
-        limite = time() + self.matriz.loc[casa, 'Sleep'] + 8
+        con_selector = bool(self.matriz.loc[casa, "Palabra_buy"])
+        limite = time() + self.matriz.loc[casa, 'Sleep'] + 8 if con_selector else 0
         while time() < limite:
             try:
                 c = float(extractor(self.driver.find_elements(
@@ -93,14 +94,22 @@ class CasasScraper:
 
         # 2) Respaldo: leer el texto visible de la página ("Compra 3.45 / Venta 3.48")
         if tc_compra is None:
-            par = esperar_tc_texto(self.driver, espera=15)
+            par = esperar_tc_texto(self.driver, espera=max(15, self.matriz.loc[casa, 'Sleep'] + 10))
             if par:
                 tc_compra, tc_venta = par
                 metodo = "texto"
             else:
-                logger.info(f'[{casa}] sin tipo de cambio. {diagnostico(self.driver)}')
-                self.capturar_pantalla()
-                raise ValueError(f'No se encontró el tipo de cambio de {casa}')
+                # 3) Último respaldo: el HTML descargado sin navegador
+                diag = diagnostico(self.driver)
+                par, info_http = leer_por_http(self.matriz.loc[casa, 'Link'])
+                if par:
+                    tc_compra, tc_venta = par
+                    metodo = "http"
+                else:
+                    logger.info(f'[{casa}] sin tipo de cambio. {diag} | {info_http}')
+                    registrar_fallo(casa, f'{diag} | {info_http}')
+                    self.capturar_pantalla()
+                    raise ValueError(f'No se encontró el tipo de cambio de {casa}')
         logger.info(f'[{casa}] compra={tc_compra} venta={tc_venta} ({metodo})')
 
         tiempo   = extraccion_inicio.strftime('%d-%m-%y %I:%M %p')

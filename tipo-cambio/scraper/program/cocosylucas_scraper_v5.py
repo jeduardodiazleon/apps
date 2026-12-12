@@ -8,7 +8,7 @@ from selenium.webdriver.common.by import By
 from program.utilidades import obtener_driver, obtener_fecha_uid, obtener_tiempo_transcurrido
 from program.models import TipoCambio
 from program.helpers import DATA_DIR, SCREENSHOTS_DIR, extractor
-from program.lectura_texto import esperar_tc_texto, diagnostico
+from program.lectura_texto import esperar_tc_texto, diagnostico, leer_por_http, registrar_fallo
 
 logger = logging.getLogger('FIN120_2630_CasasDeCambio')
 
@@ -112,7 +112,11 @@ class CocosyLucasScraper:
             if tc_compra is None:
                 par = esperar_tc_texto(self.driver, espera=10)
                 if not par:
-                    logger.info(f'Cocos y Lucas sin tipo de cambio. {diagnostico(self.driver)}')
+                    diag = diagnostico(self.driver)
+                    par, info_http = leer_por_http(self.url)
+                if not par:
+                    logger.info(f'Cocos y Lucas sin tipo de cambio. {diag} | {info_http}')
+                    registrar_fallo('Cocos y Lucas', f'{diag} | {info_http}')
                     self.capturar_pantalla()
                     raise ValueError('No se encontró el tipo de cambio de Cocos y Lucas')
                 tc_compra, tc_venta = par

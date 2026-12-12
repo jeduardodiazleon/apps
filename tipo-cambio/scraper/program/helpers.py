@@ -32,8 +32,15 @@ BILLEX       = ["Billex",       "https://www.billex.pe/",                  By.ID
 DOLLARHOUSE  = ["DollarHouse",  "https://app.dollarhouse.pe/calculadora",  By.ID,         "buy-exchange-rate",               "sell-exchange-rate",             0, 0,  1]
 FIRBID       = ["Firbid",       "https://www.firbid.com/",                 By.CLASS_NAME, "sub-number",                     "sub-number",                     2, 3,  1]
 
+# Casas sin selector: se leen solo desde el texto visible ("Compra 3.45 / Venta 3.48"). Sleep = espera extra en s.
+WESTERNUNION  = ["Western Union",  "https://westernunionperu.pe/cambiodemoneda", By.ID, "", "", 0, 0, 15]
+CAMBIOMUNDIAL = ["Cambio Mundial", "https://www.cambiomundial.com/",            By.ID, "", "", 0, 0, 15]
+CHASKIDOLAR   = ["Chaski Dólar",   "https://chaskidolar.com/",                  By.ID, "", "", 0, 0, 15]
+DOLAREX       = ["Dolarex",        "https://dolarex.pe/",                       By.ID, "", "", 0, 0, 15]
+
 casas = [ACOMO, BILLEX, CAMBIAFX, CAMBIOSEGURO, DOLLARHOUSE, FIRBID,
-         KAMBISTA, REXTIE, SECUREX, TKAMBIO, TUCAMBISTA]
+         KAMBISTA, REXTIE, SECUREX, TKAMBIO, TUCAMBISTA,
+         WESTERNUNION, CAMBIOMUNDIAL, CHASKIDOLAR, DOLAREX]
 
 for casa in casas:
     MATRIZ.loc[len(MATRIZ)] = casa
