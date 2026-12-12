@@ -1,0 +1,105 @@
+{
+ "panorama": "El BCRP mantuvo la tasa de interés en 4,5% ante presiones inflacionarias en alimentos por El Niño, mientras el sistema financiero destaca por la digitalización de desembolsos en Caja Arequipa y el dinamismo en consumos con tarjetas de Scotiabank.",
+ "noticias": [
+  {
+   "id": "2026-12-12-01",
+   "titulo": "BCRP mantiene la tasa de interés de referencia en 4,5% en diciembre",
+   "resumen": "El Banco Central de Reserva del Perú decidió mantener su tasa de interés de referencia en 4,5% en su última reunión del año, sorprendiendo a gran parte del mercado que esperaba un incremento. La autoridad monetaria evaluará la inflación subyacente y los choques de oferta para definir futuros ajustes. Esta decisión busca dar flexibilidad mientras las expectativas de inflación continúan por encima del rango meta.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "tasa de referencia",
+    "BCRP",
+    "inflacion",
+    "politica monetaria"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/bcr-deja-la-tasa-de-interes-en-45-pero-podria-haber-subidas-en-el-2027-por-que-y-como-impactara-en-nuestros-creditos-noticia/",
+   "publicado": "2026-12-11T22:49:46+00:00"
+  },
+  {
+   "id": "2026-12-12-02",
+   "titulo": "Inflación por El Niño: precios de alimentos subieron 7,4% y BCRP advierte mayor presión",
+   "resumen": "El impacto del fenómeno El Niño superó las previsiones iniciales del BCRP, retrasando el retorno de la inflación al rango meta. En noviembre, los precios de alimentos y bebidas aumentaron 7,4% en Lima Metropolitana debido a choques de oferta climáticos. El Banco Central advirtió que la tendencia alcista continuará durante el mes de diciembre.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "Inflación",
+    "El Niño",
+    "BCRP",
+    "Alimentos"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/11/fenomeno-el-nino-golpea-el-bolsillo-alimentos-ya-subieron-74-y-bcrp-advierte-que-seguiran-encareciendose/",
+   "publicado": "2026-12-11T23:35:42+00:00"
+  },
+  {
+   "id": "2026-12-12-03",
+   "titulo": "Caja Arequipa alcanza el 43% de desembolsos digitales a noviembre de 2026",
+   "resumen": "La adopción digital de Caja Arequipa avanzó significativamente al registrar que el 43% de sus desembolsos totales se realizaron mediante su App y WhatsApp al cierre de noviembre. Los créditos digitales sumaron S/ 279 millones en el mes, impulsados por la preferencia de los emprendedores por canales más rápidos. Esto refleja la consolidación de la estrategia de transformación digital de la microfinanciera en el país.",
+   "categorias": [
+    "microfinanzas",
+    "innovacion"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 4,
+   "etiquetas": [
+    "Caja Arequipa",
+    "canales digitales",
+    "desembolsos",
+    "microfinanzas"
+   ],
+   "fuente": "Revista Microfinanzas",
+   "url": "https://microfinanzas.pe/el-43-de-los-desembolsos-de-caja-arequipa-ya-se-realiza-por-canales-digitales/",
+   "publicado": "2026-12-11T22:18:34+00:00"
+  },
+  {
+   "id": "2026-12-12-04",
+   "titulo": "Tarjetas de crédito de Scotiabank sumaron S/ 861 millones en consumos durante diciembre de 2025",
+   "resumen": "Los consumos con tarjetas de crédito de Scotiabank alcanzaron S/ 861 millones en diciembre de 2025, impulsados por las fiestas de fin de año. Supermercados, comercio electrónico y viajes lideraron la facturación, registrándose el mayor dinamismo en la primera quincena del mes. Además, solo el 6% de las compras totales realizadas en dicho periodo se financió en cuotas.",
+   "categorias": [
+    "credito",
+    "pagos"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Tarjetas de crédito",
+    "Scotiabank",
+    "Consumo",
+    "Gratificación"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/gratificacion-de-diciembre-supermercados-compras-online-y-viajes-lideran-las-preferencias-de-consumo-de-los-peruanos-l-ultimas-noticia/",
+   "publicado": "2026-12-11T22:08:38+00:00"
+  },
+  {
+   "id": "2026-12-12-05",
+   "titulo": "Caja Trujillo premia la innovación tecnológica en su primera hackathon de Inteligencia Artificial",
+   "resumen": "Caja Trujillo realizó su primera hackathon de inteligencia artificial, convocando a más de 1 300 participantes de 19 regiones del país. El evento otorgó S/ 8 000 en premios a soluciones orientadas a potenciar la transformación digital de las microfinanzas. La iniciativa busca conectar el talento tecnológico nacional con los desafíos estratégicos del sector financiero.",
+   "categorias": [
+    "innovacion",
+    "microfinanzas"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 3,
+   "etiquetas": [
+    "Inteligencia artificial",
+    "Hackathon",
+    "Caja Trujillo",
+    "Transformación digital"
+   ],
+   "fuente": "Revista Microfinanzas",
+   "url": "https://microfinanzas.pe/caja-trujillo-premia-al-talento-tecnologico-en-su-primera-hackathon-de-inteligencia-artificial/",
+   "publicado": "2026-12-11T17:05:04+00:00"
+  }
+ ],
+ "fecha": "2026-12-12",
+ "generado": "2026-12-12 01:10"
+}

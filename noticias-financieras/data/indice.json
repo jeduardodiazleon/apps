@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11 01:11",
+ "actualizado": "2026-12-12 01:10",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,18 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-12",
+   "n": 5,
+   "panorama": "El BCRP mantuvo la tasa de interés en 4,5% ante presiones inflacionarias en alimentos por El Niño, mientras el sistema financiero destaca por la digitalización de desembolsos en Caja Arequipa y el dinamismo en consumos con tarjetas de Scotiabank.",
+   "categorias": [
+    "credito",
+    "innovacion",
+    "microfinanzas",
+    "pagos",
+    "politica_monetaria"
+   ]
+  },
   {
    "fecha": "2026-12-11",
    "n": 3,
