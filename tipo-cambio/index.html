@@ -126,6 +126,10 @@ footer p{margin:6px 0}
 .mv-bcrp .ic{flex:none;width:28px;height:28px;border-radius:8px;background:#dde7f6;display:grid;place-items:center;font-size:15px}
 .mv-bcrp p{margin:0;font-size:12px;line-height:1.35;color:var(--tinta2)}
 .mv-bcrp b{color:var(--azul)}
+.mv-notas{margin:10px 2px 0;padding:0;list-style:none;font-size:11.5px;line-height:1.4;color:var(--muted)}
+.mv-notas li{display:flex;gap:6px;margin:3px 0}
+.mv-notas li::before{content:"*";color:var(--ink);font-weight:800}
+.mv-notas b{color:var(--tinta2)}
 @media (max-width:760px){
   .mv-head{display:none}
   .mv-row{grid-template-columns:1fr;padding:6px 0}
@@ -267,7 +271,7 @@ footer p{margin:6px 0}
       <div class="mv-row" data-k="bcrp">
         <div class="mv-f"><span class="ic">🏛️</span><div>Tasa del BCRP<small>Diferencial con EE. UU.</small></div></div>
         <div class="mv-up">el BCRP <b>baja</b> su tasa y se achica el diferencial con EE. UU.</div>
-        <div class="mv-down">el BCRP <b>mantiene tasas altas</b> frente a EE. UU.</div>
+        <div class="mv-down">el BCRP <b>sube</b> su tasa o la mantiene alta frente a EE. UU.</div>
         <div class="mv-cuando">El <b>último jueves hasta el 12</b> de cada mes<div class="ahora-slot"></div></div>
       </div>
       <div class="mv-row">
@@ -296,6 +300,14 @@ footer p{margin:6px 0}
       </div>
       <div class="mv-bcrp"><span class="ic">🛡️</span><p><b>El BCRP no empuja en una dirección: suaviza.</b> Vende dólares o swaps cuando el dólar sube muy rápido y compra cuando baja muy rápido; por eso el sol es de las monedas menos volátiles de la región. <span id="prox-bcrp"></span></p></div>
     </div>
+    <ul class="mv-notas">
+      <li><span><b>Lo que importa es el diferencial con EE. UU.</b> Si el BCRP baja su tasa 0,25 pero la Fed la baja 0,50, el diferencial a favor del Perú aumenta y el sol puede fortalecerse igual.</span></li>
+      <li><span><b>Lo que mueve el dólar es la sorpresa.</b> Si el mercado ya esperaba una decisión, ya está en el precio; el movimiento fuerte llega cuando la decisión o el mensaje difiere de lo esperado.</span></li>
+      <li><span><b>El objetivo del BCRP es la inflación (meta de 1% a 3%), no el tipo de cambio.</b> Sube la tasa para frenar la inflación y la baja para estimular la economía; el efecto en el dólar es una consecuencia que llega por los inversores:
+        con una <b>tasa más alta</b>, ahorrar o invertir en soles (depósitos, bonos del Tesoro, certificados del BCRP) rinde más, así que muchos traen dólares y los cambian a soles &rarr; hay más dólares a la venta y <b>el dólar baja</b>.
+        Con una <b>tasa más baja</b> pasa lo contrario.
+        Para frenar movimientos bruscos del dólar, el BCRP no usa la tasa sino la compra o venta de dólares y los swaps.</span></li>
+    </ul>
   </section>
 
   <section>
