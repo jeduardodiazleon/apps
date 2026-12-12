@@ -88,12 +88,15 @@ h2{font:700 22px/1.2 var(--serif);margin:0 0 4px}
 .semana a:hover{text-decoration:underline}
 .semana .ent{display:block;margin-top:3px}
 /* apoyo */
-.apoyo{background:var(--hero);color:var(--hero-ink);border-radius:18px;padding:24px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:16px;align-items:center}
+.apoyo{background:var(--hero);color:var(--hero-ink);border-radius:18px;padding:24px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:16px;align-items:stretch}
+.apoyo>div:first-child{align-self:center}
 .apoyo h2{color:#fff}
 .apoyo p{color:#b9c0d4;margin:6px 0 0;font-size:14px}
-.pm{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.pm{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:flex-start}
+.pm .btn,.pm .nota{margin-top:auto}
+.pm .nota{font-size:12px;color:#b9c0d4;margin-bottom:0}
 .pm b{font-size:14px}
-.pm img{width:100%;max-width:150px;border-radius:10px;display:block}
+.pm img{height:160px;width:auto;max-width:100%;object-fit:contain;border-radius:10px;display:block}
 .btn{display:inline-block;border-radius:10px;padding:9px 12px;font:700 13.5px var(--sans);text-decoration:none}
 .btn.rev{background:#fff;color:#111}.btn.pp{background:#ffc439;color:#111}
 footer{color:var(--muted);font-size:13px;padding:6px 0 40px}
@@ -146,7 +149,7 @@ footer p{margin:6px 0}
   <section>
     <div class="apoyo">
       <div><h2>☕ ¿Te sirve este boletín?</h2><p>Es gratuito y se mantiene con aportes voluntarios. Cualquier apoyo ayuda a mantenerlo funcionando.</p></div>
-      <div class="pm"><b>Yape</b><img src="../assets/apoyo/qr-yape.jpg" alt="QR de Yape" loading="lazy"></div>
+      <div class="pm"><b>Yape</b><img src="../assets/apoyo/qr-yape.jpg" alt="QR de Yape" loading="lazy"><p class="nota">Escanea desde tu app de Yape</p></div>
       <div class="pm"><b>Revolut</b><img src="../assets/apoyo/qr-revolut.jpg" alt="QR de Revolut" loading="lazy"><a class="btn rev" href="https://revolut.me/joseeduardodiazleon" target="_blank" rel="noopener">Pagar con link ↗</a></div>
       <div class="pm"><b>PayPal</b><img src="../assets/apoyo/qr-paypal.png" alt="QR de PayPal" loading="lazy"><a class="btn pp" href="https://paypal.me/jeduardodiazleon" target="_blank" rel="noopener">Pagar con link ↗</a></div>
     </div>
