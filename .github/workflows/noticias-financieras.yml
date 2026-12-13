@@ -2,8 +2,15 @@ name: "Pulso Financiero: noticias del día"
 
 on:
   schedule:
-    - cron: "41 12 * * *"   # todos los días 07:41 hora Lima (12:41 UTC). GitHub puede retrasarlo unos minutos.
+    - cron: "0 12 * * *"    # todos los días a las 7:00 hora Lima (12:00 UTC; Perú no cambia de horario)
   workflow_dispatch:        # botón "Run workflow" para correrlo a mano
+    inputs:
+      forzar:
+        description: "Forzar: volver a correr aunque el boletín de hoy ya exista (suma noticias nuevas)"
+        type: boolean
+        default: false
+
+# Corre una sola vez al día: si el boletín de hoy ya existe, no hace nada, salvo que se marque "Forzar".
 
 permissions:
   contents: write
@@ -31,6 +38,7 @@ jobs:
       - name: Recolectar y resumir noticias
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FORZAR: ${{ inputs.forzar }}
         run: python noticias-financieras/scripts/actualizar_noticias.py
 
       - name: Publicar
