@@ -299,6 +299,15 @@ def construir_indices() -> list[dict]:
 def main():
     DIAS.mkdir(parents=True, exist_ok=True)
     hoy = datetime.now(LIMA).strftime("%Y-%m-%d")
+    # GitHub a veces retrasa sus horarios varias horas: una corrida programada que llega de madrugada
+    # (antes de las 6:00 en Lima) ya es del día siguiente y se descarta, para no adelantar ese boletín.
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and datetime.now(LIMA).hour < 6:
+        print("Corrida programada que llegó con mucho retraso (madrugada en Lima): se omite.")
+        return
+    # Una sola vez al día: si ya existe el boletín de hoy, no se hace nada (salvo "Forzar")
+    if (DIAS / f"{hoy}.json").exists() and os.getenv("FORZAR", "").strip().lower() != "true":
+        print(f"El boletín del {hoy} ya se publicó. No se vuelve a correr (marca 'Forzar' para hacerlo).")
+        return
     vistos = json.loads(VISTOS.read_text(encoding="utf-8")) if VISTOS.exists() else {}
     corte = (datetime.now(LIMA) - timedelta(days=DIAS_VISTOS)).strftime("%Y-%m-%d")
     vistos = {u: d for u, d in vistos.items() if d >= corte}
