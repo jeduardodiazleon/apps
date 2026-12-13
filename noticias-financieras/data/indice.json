@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 08:21",
+ "actualizado": "2026-12-13 08:51",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -19,26 +19,26 @@
  "dias": [
   {
    "fecha": "2026-12-13",
-   "n": 1,
-   "panorama": "La Superintendencia de Banca, Seguros y AFP (SBS) ha decidido ampliar los plazos para las provisiones y límites de las cooperativas afectadas por el Fenómeno El Niño. Esta medida busca brindar alivio financiero al sector frente a los impactos climáticos actuales en el país.",
+   "n": 4,
+   "panorama": "La SBS amplió hasta 2030 el plazo para que las cooperativas constituyan sus provisiones ante posibles impagos por El Niño, mientras el crédito de consumo creció 13,8% interanual en octubre. En el mercado de capitales avanza la ampliación del beneficio tributario para Fibras y Firbis, y el financiamiento vehicular gana dinamismo.",
    "categorias": [
     "calidad",
+    "credito",
+    "innovacion",
+    "mercado",
     "regulacion"
    ]
   },
   {
    "fecha": "2026-12-12",
-   "n": 9,
+   "n": 5,
    "panorama": "El BCRP mantuvo la tasa de interés en 4,5% ante presiones inflacionarias en alimentos por El Niño, mientras el sistema financiero destaca por la digitalización de desembolsos en Caja Arequipa y el dinamismo en consumos con tarjetas de Scotiabank.",
    "categorias": [
     "credito",
     "innovacion",
-    "mercado",
     "microfinanzas",
     "pagos",
-    "politica_monetaria",
-    "regulacion",
-    "solvencia"
+    "politica_monetaria"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "panorama": "La Superintendencia de Banca, Seguros y AFP (SBS) ha decidido ampliar los plazos para las provisiones y límites de las cooperativas afectadas por el Fenómeno El Niño. Esta medida busca brindar alivio financiero al sector frente a los impactos climáticos actuales en el país.",
+ "panorama": "La SBS amplió hasta 2030 el plazo para que las cooperativas constituyan sus provisiones ante posibles impagos por El Niño, mientras el crédito de consumo creció 13,8% interanual en octubre. En el mercado de capitales avanza la ampliación del beneficio tributario para Fibras y Firbis, y el financiamiento vehicular gana dinamismo.",
  "noticias": [
   {
    "id": "2026-12-13-01",
@@ -20,6 +20,65 @@
    "fuente": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/13/cooperativas-ganan-tiempo-para-proteger-su-patrimonio-pese-a-posibles-impagos-por-el-nino/",
    "publicado": "2026-12-13T12:18:08+00:00"
+  },
+  {
+   "id": "2026-12-13-02",
+   "titulo": "Crédito de consumo en Perú creció 13,8% interanual en octubre de 2026",
+   "resumen": "El Banco Central de Reserva del Perú informo que los préstamos destinados al consumo aumentaron 13,8% interanual en octubre, acelerándose frente al mes previo. Los créditos vehiculares y las tarjetas de crédito mostraron mayores tasas de avance mensual. Dicho comportamiento refleja la mayor demanda por financiamiento de las familias peruanas en el periodo.",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "crédito consumo",
+    "BCRP",
+    "tarjetas",
+    "crédito vehicular"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/credito-de-consumo-crecio-138-interanual-en-octubre-y-acelero-su-avance-noticia/",
+   "publicado": "2026-12-12T16:13:06+00:00"
+  },
+  {
+   "id": "2026-12-13-03",
+   "titulo": "Comisión aprueba ampliar beneficio tributario para Fibras y Firbis hasta 2029",
+   "resumen": "La Comisión de Economía aprobó extender por tres años el régimen que aplica un Impuesto a la Renta de 5% a las ganancias de Fibras y Firbis. A junio de 2026, estos instrumentos inmobiliarios negociados en la bolsa local acumularon US$ 401 millones y US$ 156 millones, respectivamente. La medida busca consolidar el mercado de capitales local con un costo fiscal proyectado de US$ 50 millones anuales.",
+   "categorias": [
+    "mercado",
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "Fibras",
+    "Firbis",
+    "Bolsa de Lima",
+    "impuestos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/inversiones-en-inmuebles-gozaran-de-beneficio-tributario-3-anos-mas-quienes-le-sacan-provecho-noticia/",
+   "publicado": "2026-12-12T16:56:00+00:00"
+  },
+  {
+   "id": "2026-12-13-04",
+   "titulo": "NeoAuto proyecta crecimiento de casi 50% en ingresos y alza en créditos vehiculares",
+   "resumen": "La plataforma digital NeoAuto, del grupo Santander, prevé un incremento de casi 50% en sus ingresos al cierre de este año, impulsada por un mercado dinámico de seminuevos y nuevos negocios. La empresa registra más de 30.000 solicitudes de financiamiento mensual al conectar de forma directa a compradores con productos del banco. Este avance refleja la mayor demanda de créditos vehiculares en el país.",
+   "categorias": [
+    "credito",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "credito vehicular",
+    "Santander",
+    "NeoAuto",
+    "autos"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/marcas-chinas-bajan-el-ticket-de-autos-usados-asi-crecio-casi-50-neoauto-de-santander-noticia/",
+   "publicado": "2026-12-12T15:43:12+00:00"
   }
  ],
  "fecha": "2026-12-13",
