@@ -34,6 +34,7 @@ TONO = 2 ** (-2 / 12)       # 2 semitonos más grave (el tono que eligió el aut
 INTRO_MUSICA = 3.0          # segundos de música sola al inicio
 COLA_MUSICA = 3.0           # segundos de música al final
 PAUSA = 0.35                # silencio entre frases
+VELOCIDAD = float(os.environ.get("VIDEO_VELOCIDAD", "1.2"))  # velocidad de la voz (1.2 = 20% más rápida, mismo tono)
 FPS = 30
 
 
@@ -82,7 +83,9 @@ def montar_escena(e, carpeta: Path, adelanto: float, cola: float) -> Path:
     recorte = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     f = "".join(f"[{i}:a]{recorte},apad=pad_dur={PAUSA}[a{i}];" for i in range(n))
-    f += "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1,adelay={int(adelanto * 1000)}:all=1,apad=pad_dur={cola}[o]"
+    # La voz (frases + pausas) se acelera a VELOCIDAD sin cambiar el tono; la música de entrada/salida no se toca
+    tempo = f",rubberband=tempo={VELOCIDAD:.3f}:pitchq=quality" if abs(VELOCIDAD - 1) > 1e-3 else ""
+    f += "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1{tempo},adelay={int(adelanto * 1000)}:all=1,apad=pad_dur={cola}[o]"
     salida = carpeta / f"esc_{e['escena']}.wav"
     ff(*entradas, "-filter_complex", f, "-map", "[o]", "-ar", 24000, "-ac", 1, salida)
     return salida
