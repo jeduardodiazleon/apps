@@ -12,7 +12,8 @@ NAVY = (0.05, 0.09, 0.18); NAVY2 = (0.09, 0.15, 0.28); GOLD = (0.98, 0.74, 0.18)
 WHITE = (1, 1, 1); MUTED = (0.70, 0.76, 0.86); RED = (0.95, 0.36, 0.33)
 F = "Inter"
 RAIZ = Path(__file__).resolve().parents[2]
-QR = {"Yape": RAIZ / "assets" / "apoyo" / "qr-yape.jpg", "Revolut": RAIZ / "assets" / "apoyo" / "qr-revolut.jpg"}
+QR = {"Yape": RAIZ / "assets" / "apoyo" / "qr-yape.jpg", "Revolut": RAIZ / "assets" / "apoyo" / "qr-revolut.jpg",
+      "PayPal": RAIZ / "assets" / "apoyo" / "qr-paypal.png"}
 CATEGORIAS = {
     "credito": "Crédito", "microfinanzas": "Microfinanzas", "calidad": "Calidad de cartera",
     "solvencia": "Solvencia", "rentabilidad": "Rentabilidad", "fondeo": "Depósitos",
@@ -138,21 +139,23 @@ def noticia(ruta, fecha_escrita, p, fecha_corta):
     s.write_to_png(str(ruta))
 
 
-def _qr(c, nombre, x, y, size):
+def _qr(c, nombre, x, y, size, etiqueta=48, sep=90):
     c.set_source_rgb(1, 1, 1); rr(c, x - 20, y - 20, size + 40, size + 40, 28); c.fill()
     im = Image.open(QR[nombre]).convert("RGB"); b = io.BytesIO(); im.save(b, "PNG"); b.seek(0)
     q = cairo.ImageSurface.create_from_png(b); k = size / max(q.get_width(), q.get_height())
     c.save(); c.translate(x + (size - q.get_width() * k) / 2, y + (size - q.get_height() * k) / 2)
     c.scale(k, k); c.set_source_surface(q, 0, 0); c.get_source().set_filter(cairo.FILTER_GOOD); c.paint(); c.restore()
-    txt(c, nombre, x + size / 2, y + size + 90, 48, WHITE, bold=True, anchor="c")
+    txt(c, nombre, x + size / 2, y + size + sep, etiqueta, WHITE, bold=True, anchor="c")
 
 
 def apoyo(ruta, fecha_escrita):
     s, c = base(fecha_escrita)
-    txt(c, "¿Te sirve este boletín?", 540, 470, 64, WHITE, bold=True, anchor="c")
-    bloque(c, "Es gratuito y se mantiene con aportes voluntarios.", 150, 560, 40, MUTED, 800, 2)
-    _qr(c, "Yape", 110, 760, 400)
-    _qr(c, "Revolut", 570, 760, 400)
+    txt(c, "¿Te sirve este boletín?", 540, 400, 64, WHITE, bold=True, anchor="c")
+    bloque(c, "Es gratuito y se mantiene con aportes voluntarios.", 150, 480, 40, MUTED, 800, 2)
+    # Yape y Revolut arriba, PayPal centrado abajo (QR de 360 px: se pueden escanear desde otra pantalla)
+    _qr(c, "Yape", 110, 640, 360, etiqueta=44, sep=78)
+    _qr(c, "Revolut", 610, 640, 360, etiqueta=44, sep=78)
+    _qr(c, "PayPal", 360, 1160, 360, etiqueta=44, sep=78)
     s.write_to_png(str(ruta))
 
 

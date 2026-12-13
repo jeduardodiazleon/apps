@@ -180,7 +180,7 @@ def armar(dia: dict, fecha: str) -> dict:
             "fuente": n.get("fuente", ""), "url": n.get("url", "")}})
     escenas.append({"escena": "apoyo", "frases": [
         "Este boletín es gratuito y se mantiene con aportes voluntarios. Si te sirve, puedes apoyarlo "
-        "escaneando los códigos en pantalla, con Yape o con Revolut."]})
+        "escaneando los códigos en pantalla, con Yape, Revolut o PayPal."]})
     escenas.append({"escena": "cierre", "frases": [
         "Eso es todo por hoy. Recuerda que esta información es referencial y no es asesoría financiera.",
         "Si te gustó este resumen, suscríbete y nos vemos en el próximo. ¡Hasta pronto!"]})
