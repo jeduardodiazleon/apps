@@ -1,0 +1,65 @@
+{
+ "panorama": "La SBS declaró elegible a una fintech para un piloto de reinserción financiera, mientras que el Fenómeno de El Niño aceleró las compras navideñas del retail. Además, el BCRP informó que la balanza comercial acumuló un superávit de USD 46 028 millones.",
+ "noticias": [
+  {
+   "id": "2026-12-14-01",
+   "titulo": "SBS declara elegible a fintech peruana para desarrollar piloto de reinserción financiera",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP declaró elegible a la empresa Aora Solución para desarrollar un programa piloto de reinserción financiera responsable. La iniciativa busca ampliar el acceso al crédito formal para personas excluidas del sistema financiero tradicional por antecedentes crediticios. Su ejecución final dependerá de una convocatoria abierta y del cumplimiento de requisitos regulatorios.",
+   "categorias": [
+    "innovacion",
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "fintech",
+    "credito",
+    "inclusionsocial"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/sbs-declara-elegible-a-aora-para-desarrollar-piloto-de-reinsercion-financiera-noticia/",
+   "publicado": "2026-12-14T01:15:00+00:00"
+  },
+  {
+   "id": "2026-12-14-02",
+   "titulo": "Fenómeno de El Niño acelera financiamiento y compras del retail para Navidad",
+   "resumen": "Ante el riesgo logístico por el fenómeno de El Niño, las empresas del sector retail han adelantado sus compras y asegurado financiamiento previo. En el caso de Mibanco, el 48% de sus clientes incrementó su endeudamiento en los últimos tres meses para enfrentar la campaña navideña.",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "Mibanco",
+    "Créditos",
+    "El Niño",
+    "Campaña Navideña"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/fen-acelera-la-preparacion-del-retail-para-la-campana-navidena-noticia/",
+   "publicado": "2026-12-14T11:30:00+00:00"
+  },
+  {
+   "id": "2026-12-14-03",
+   "titulo": "Balanza comercial peruana acumula un superávit de USD 46 028 millones según el BCRP",
+   "resumen": "La balanza comercial del país alcanzó un superávit de USD 46 028 millones en los últimos doce meses a octubre de 2026, impulsada principalmente por el incremento en las cotizaciones internacionales de metales y hidrocarburos. No obstante, el volumen total exportado experimentó una contracción del 13% en octubre debido a menores envíos mineros y pesqueros afectados por factores climáticos. Este resultado muestra una mayor resiliencia en los ingresos externos a pesar de los menores volúmenes.",
+   "categorias": [
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "balanza comercial",
+    "exportaciones",
+    "metales",
+    "BCRP"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/13/la-brecha-entre-lo-que-peru-compra-y-vende-al-mundo-se-ensancha-segun-el-bcrp-llego-a-usd-46-mil-millones/",
+   "publicado": "2026-12-13T19:08:37+00:00"
+  }
+ ],
+ "fecha": "2026-12-14",
+ "generado": "2026-12-14 07:19"
+}

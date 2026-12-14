@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 08:51",
+ "actualizado": "2026-12-14 07:19",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,18 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-14",
+   "n": 3,
+   "panorama": "La SBS declaró elegible a una fintech para un piloto de reinserción financiera, mientras que el Fenómeno de El Niño aceleró las compras navideñas del retail. Además, el BCRP informó que la balanza comercial acumuló un superávit de USD 46 028 millones.",
+   "categorias": [
+    "credito",
+    "innovacion",
+    "internacional",
+    "microfinanzas",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-13",
    "n": 4,
