@@ -1,7 +1,7 @@
 name: "Pulso Financiero: TikTok"
 
 # Sube el video del día a TikTok cuando termina el workflow del video.
-#  - Modo por defecto: "borrador" (llega a tu bandeja de TikTok y lo publicas desde el celular).
+#  - Modo por defecto: "apagado" hasta que TikTok apruebe la app (luego TIKTOK_MODO=directo).
 #    Para cambiarlo: Settings → Secrets and variables → Actions → Variables → TIKTOK_MODO = borrador | directo | apagado
 #  - "Run workflow" a mano: accion=autorizar con el código de tiktok/callback.html, o accion=publicar.
 on:
@@ -72,7 +72,7 @@ jobs:
           MODO_PEDIDO: ${{ github.event.inputs.modo }}
           MODO_VAR: ${{ vars.TIKTOK_MODO }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODO="$MODO_PEDIDO"; else MODO="${MODO_VAR:-borrador}"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODO="$MODO_PEDIDO"; else MODO="${MODO_VAR:-apagado}"; fi
           if [ "$MODO" = "apagado" ]; then echo "TIKTOK_MODO=apagado; no hago nada."; echo "hacer=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           if [ ! -f "$TOKEN_FILE" ]; then echo "::notice::Aún no hay autorización de TikTok; no publico."; echo "hacer=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           FECHA="$FECHA_PEDIDA"
