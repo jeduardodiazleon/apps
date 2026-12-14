@@ -109,16 +109,9 @@ def api(token, ruta, cuerpo):
     return d.get("data", {})
 
 
-def texto_publicacion(guion: dict) -> str:
-    notas = [e["pantalla"] for e in guion.get("escenas", []) if "pantalla" in e]
-    lineas = [f"Pulso Financiero | {guion.get('fecha_escrita', '')}", "",
-              f"Las {len(notas)} noticias económicas del Perú de hoy:"]
-    lineas += [f"▸ {n['titulo']} ({n['fuente']})" for n in notas]
-    lineas += ["", "Todas las noticias: tinyurl.com/pulsofinanciero",
-               "Información referencial, no es asesoría financiera. Resumen y voz generados con IA.",
-               "", "#PulsoFinanciero #Perú #Economía #Finanzas #Noticias"]
-    texto = "\n".join(lineas)
-    return texto if len(texto) <= 2000 else texto[:1990] + "…"
+def texto_publicacion(fecha: str) -> str:
+    """Texto del post en TikTok: AAAA-MM-DD + hashtags."""
+    return f"{fecha} #Perú #TikTokPerú #FinanzasPersonales #Economía #Noticias"
 
 
 def subir(upload_url, video: Path, tamano, trozo, total):
@@ -155,8 +148,7 @@ def publicar(video: Path, guion_path: Path, modo: str):
         print(f"Cuenta: {info.get('creator_nickname')} · privacidad permitida: {opciones}")
         # Pública si se puede; si no, "solo yo" (lo único que acepta TikTok mientras la app no esté auditada)
         privacidad = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in opciones else "SELF_ONLY"
-        guion = json.loads(guion_path.read_text())
-        post = {"title": texto_publicacion(guion), "privacy_level": privacidad,
+        post = {"title": texto_publicacion(video.stem), "privacy_level": privacidad,
                 "disable_comment": bool(info.get("comment_disabled")), "disable_duet": bool(info.get("duet_disabled")),
                 "disable_stitch": bool(info.get("stitch_disabled")), "video_cover_timestamp_ms": 1500,
                 "is_aigc": True}
