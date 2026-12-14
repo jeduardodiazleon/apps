@@ -1,11 +1,13 @@
 {
- "fecha_hora": "2026-12-14 14:00",
+ "fecha_hora": "2026-12-14 15:00",
  "fallidas": [
+  "CambiaFX",
   "Cambio Mundial",
   "Cocos y Lucas",
   "Kambista"
  ],
  "detalle": {
+  "CambiaFX": "ModuleNotFoundError: No module named 'requests'",
   "Kambista": "ModuleNotFoundError: No module named 'requests'",
   "Cambio Mundial": "ModuleNotFoundError: No module named 'requests'",
   "Cocos y Lucas": "ModuleNotFoundError: No module named 'requests'"
