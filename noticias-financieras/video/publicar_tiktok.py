@@ -150,8 +150,7 @@ def publicar(video: Path, guion_path: Path, modo: str):
         privacidad = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in opciones else "SELF_ONLY"
         post = {"title": texto_publicacion(video.stem), "privacy_level": privacidad,
                 "disable_comment": bool(info.get("comment_disabled")), "disable_duet": bool(info.get("duet_disabled")),
-                "disable_stitch": bool(info.get("stitch_disabled")), "video_cover_timestamp_ms": 1500,
-                "is_aigc": True}
+                "disable_stitch": bool(info.get("stitch_disabled")), "video_cover_timestamp_ms": 1500}
         print(f"Publicando directo con privacidad {privacidad}")
         d = api(token, "/post/publish/video/init/", {"post_info": post, "source_info": fuente})
     else:
