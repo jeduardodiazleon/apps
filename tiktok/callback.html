@@ -13,6 +13,7 @@
   .caja{max-width:560px;width:100%;background:var(--card);border:1px solid var(--linea);border-radius:18px;padding:28px}
   h1{margin:0 0 8px;font-size:1.4rem}
   p{color:var(--suave);margin:8px 0}
+  input{width:100%;margin:12px 0;padding:12px;border-radius:10px;border:1px solid var(--linea);background:#0b0916;color:var(--texto);font:14px ui-monospace,Consolas,monospace}
   textarea{width:100%;min-height:90px;margin:12px 0;padding:12px;border-radius:10px;border:1px solid var(--linea);background:#0b0916;color:var(--texto);font:14px/1.4 ui-monospace,Consolas,monospace;resize:vertical}
   button{background:var(--acento);color:#08140c;border:0;border-radius:10px;padding:10px 18px;font-weight:700;cursor:pointer;font-size:1rem}
   .ok{color:var(--acento)} .mal{color:var(--error)}
@@ -24,10 +25,15 @@
 <div class="caja">
   <h1 id="titulo">Pulso Financiero</h1>
   <p id="mensaje">Esta página recibe la autorización de TikTok para publicar el video diario en la cuenta del autor.</p>
+  <div id="inicio" hidden>
+    <p>Para conectar tu cuenta, pega el <b>Client key</b> de tu app (TikTok for Developers → tu app → Credentials) y pulsa el botón.</p>
+    <input id="clave" placeholder="Client key" autocomplete="off" spellcheck="false">
+    <button id="ir" type="button">Autorizar con TikTok</button>
+  </div>
   <div id="bloque" hidden>
     <textarea id="codigo" readonly></textarea>
     <button id="copiar" type="button">Copiar código</button>
-    <p id="nota">Pega este código en el paso de GitHub Actions que se te indicó. Caduca en pocos minutos y solo sirve una vez. No lo compartas.</p>
+    <p id="nota">Pégalo en GitHub → Actions → «Pulso Financiero: TikTok» → Run workflow, con acción <b>autorizar</b>. Caduca en pocos minutos y solo sirve una vez. No lo compartas.</p>
   </div>
   <footer>
     <a href="../privacidad.html">Política de privacidad</a>
@@ -52,6 +58,18 @@
     };
     // Quita el código de la barra de direcciones y del historial
     history.replaceState(null, "", location.pathname);
+  } else {
+    $("inicio").hidden = false;
+    $("ir").onclick = () => {
+      const clave = $("clave").value.trim();
+      if (!clave) { $("clave").focus(); return; }
+      const estado = Math.random().toString(36).slice(2);
+      const u = new URL("https://www.tiktok.com/v2/auth/authorize/");
+      u.search = new URLSearchParams({client_key: clave, response_type: "code",
+        scope: "user.info.basic,video.publish,video.upload",
+        redirect_uri: location.origin + location.pathname, state: estado}).toString();
+      location.href = u.toString();
+    };
   }
 </script>
 </body>

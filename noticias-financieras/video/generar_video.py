@@ -120,7 +120,7 @@ def descripcion(g, dia) -> str:
     for p in noticias:
         lineas += [f"▸ {p['titulo']}", f"  Fuente: {p['fuente']} – {p['url']}"]
     lineas += ["", "📰 Todas las noticias: https://tinyurl.com/pulsofinanciero", "",
-               "☕ Este canal es gratuito y se mantiene con aportes voluntarios (Yape o Revolut, QR al final del video).",
+               "☕ Este canal es gratuito y se mantiene con aportes voluntarios (Yape, Revolut o PayPal, QR al final del video).",
                "", "⚠️ Información referencial; no constituye asesoría financiera. Resúmenes preparados con ayuda de "
                "inteligencia artificial a partir de notas de prensa públicas; la voz del video también es generada con IA.",
                "", "#PulsoFinanciero #Perú #Economía #Finanzas"]
