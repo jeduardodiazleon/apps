@@ -153,7 +153,8 @@ def publicar(video: Path, guion_path: Path, modo: str):
         info = api(token, "/post/publish/creator_info/query/", {})
         opciones = info.get("privacy_level_options", [])
         print(f"Cuenta: {info.get('creator_nickname')} · privacidad permitida: {opciones}")
-        privacidad = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in opciones else (opciones or ["SELF_ONLY"])[0]
+        # Pública si se puede; si no, "solo yo" (lo único que acepta TikTok mientras la app no esté auditada)
+        privacidad = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in opciones else "SELF_ONLY"
         guion = json.loads(guion_path.read_text())
         post = {"title": texto_publicacion(guion), "privacy_level": privacidad,
                 "disable_comment": bool(info.get("comment_disabled")), "disable_duet": bool(info.get("duet_disabled")),
