@@ -1,15 +1,15 @@
 {
- "fecha_hora": "2026-12-14 00:00",
+ "fecha_hora": "2026-12-14 09:00",
  "fallidas": [
   "Cambio Mundial",
   "Cocos y Lucas",
-  "Dolarex",
+  "Firbid",
   "Kambista"
  ],
  "detalle": {
+  "Firbid": "ModuleNotFoundError: No module named 'requests'",
   "Kambista": "ModuleNotFoundError: No module named 'requests'",
   "Cambio Mundial": "ModuleNotFoundError: No module named 'requests'",
-  "Dolarex": "ModuleNotFoundError: No module named 'requests'",
   "Cocos y Lucas": "ModuleNotFoundError: No module named 'requests'"
  }
 }
