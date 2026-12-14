@@ -168,7 +168,7 @@ def publicar(video: Path, guion_path: Path, modo: str):
     publish_id = d["publish_id"]
     subir(d["upload_url"], video, tamano, trozo, total)
 
-    for _ in range(60):
+    for _ in range(18):  # ~3 minutos; TikTok no garantiza un tiempo de procesamiento
         time.sleep(10)
         s = api(token, "/post/publish/status/fetch/", {"publish_id": publish_id})
         estado = s.get("status")
@@ -181,7 +181,8 @@ def publicar(video: Path, guion_path: Path, modo: str):
             return
         if estado == "FAILED":
             fallar(f"TikTok no pudo procesar el video: {s.get('fail_reason')}")
-    fallar("TikTok sigue procesando después de 10 minutos; revisa la app.")
+    print(f"::warning::El video se subió completo y TikTok lo sigue procesando (publish_id {publish_id}). "
+          "Puede tardar desde minutos hasta horas; revisa tu bandeja de TikTok más tarde.")
 
 
 if __name__ == "__main__":
