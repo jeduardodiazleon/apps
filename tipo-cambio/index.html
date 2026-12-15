@@ -227,7 +227,7 @@ footer p{margin:6px 0}
         <select id="casa-sel"><option value="">+ Comparar una casa…</option></select>
       </div>
       <div class="chart-box"><canvas id="chart"></canvas></div>
-      <div class="legend-note">La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora de 9:00 a 17:00 (hora Lima). En las vistas de 7 y 30 días se omiten las noches.</div>
+      <div class="legend-note"><b>Toca una línea en la leyenda para ocultarla o mostrarla</b> (por ejemplo, oculta las cuatro del mercado y deja solo la casa que elegiste). La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora de 9:00 a 17:00 (hora Lima). En las vistas de 7 y 30 días se omiten las noches.</div>
     </div>
   </section>
 
@@ -474,6 +474,7 @@ function renderAlertas() {
 
 /* ---------- Gráfico ---------- */
 const GAP = 4 * 864e5;
+const ocultas = new Set();  // líneas que el usuario ocultó en la leyenda (se mantienen al cambiar de vista o de casa)
 const gapDash = ctx => (ctx.p1.parsed.x - ctx.p0.parsed.x > GAP ? [5, 5] : undefined);
 function renderChart() {
   const ag = D.agregado.map(r => ({t: pared(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
@@ -485,17 +486,19 @@ function renderChart() {
   const saltarNoches = rangoDias > 1 && rangoDias <= 30;
   const f = ag.filter(r => r.t >= ini);
   const ds = [
-    {label: "Mejor venta (comprar $)", data: f.map(r => ({x: r.t, y: r.mv})), borderColor: "#c2412d", backgroundColor: "rgba(194,65,45,.08)", fill: "+1", borderWidth: 2.2},
-    {label: "Mejor compra (vender $)", data: f.map(r => ({x: r.t, y: r.mc})), borderColor: "#0f7a55", backgroundColor: "rgba(15,122,85,.08)", borderWidth: 2.2},
-    {label: "Promedio venta", data: f.map(r => ({x: r.t, y: r.pv})), borderColor: "rgba(194,65,45,.45)", borderWidth: 1.2, borderDash: [2, 3]},
-    {label: "Promedio compra", data: f.map(r => ({x: r.t, y: r.pc})), borderColor: "rgba(15,122,85,.45)", borderWidth: 1.2, borderDash: [2, 3]},
+    {key: "mv", label: "Mejor venta (comprar $)", data: f.map(r => ({x: r.t, y: r.mv})), borderColor: "#c2412d", backgroundColor: "rgba(194,65,45,.08)", fill: "+1", borderWidth: 2.2},
+    {key: "mc", label: "Mejor compra (vender $)", data: f.map(r => ({x: r.t, y: r.mc})), borderColor: "#0f7a55", backgroundColor: "rgba(15,122,85,.08)", borderWidth: 2.2},
+    {key: "pv", label: "Promedio venta", data: f.map(r => ({x: r.t, y: r.pv})), borderColor: "rgba(194,65,45,.45)", borderWidth: 1.2, borderDash: [2, 3]},
+    {key: "pc", label: "Promedio compra", data: f.map(r => ({x: r.t, y: r.pc})), borderColor: "rgba(15,122,85,.45)", borderWidth: 1.2, borderDash: [2, 3]},
   ];
   if (casaExtra && D.series[casaExtra]) {
     const s = D.series[casaExtra].map(r => ({t: pared(r[0]).getTime(), c: r[1], v: r[2]})).filter(r => r.t >= ini);
-    ds.push({label: casaExtra + " · venta", data: s.map(r => ({x: r.t, y: r.v})), borderColor: "#2b5fab", borderWidth: 1.8});
-    ds.push({label: casaExtra + " · compra", data: s.map(r => ({x: r.t, y: r.c})), borderColor: "#7aa2df", borderWidth: 1.8});
+    ds.push({key: "cv", label: casaExtra + " · venta", data: s.map(r => ({x: r.t, y: r.v})), borderColor: "#2b5fab", borderWidth: 1.8});
+    ds.push({key: "cc", label: casaExtra + " · compra", data: s.map(r => ({x: r.t, y: r.c})), borderColor: "#7aa2df", borderWidth: 1.8});
   }
-  ds.forEach(d => { d.pointRadius = f.length > 60 ? 0 : 2.5; d.pointHoverRadius = 4; d.tension = .25; d.segment = {borderDash: gapDash}; d.fill = d.fill || false; });
+  ds.forEach(d => { d.pointRadius = f.length > 60 ? 0 : 2.5; d.pointHoverRadius = 4; d.tension = .25; d.segment = {borderDash: gapDash}; d.fill = d.fill || false; d.hidden = ocultas.has(d.key); });
+  // La franja sombreada solo tiene sentido si se ven las dos líneas "mejor"
+  if (ocultas.has("mv") || ocultas.has("mc")) ds[0].fill = false;
   const unit = rangoDias === 1 ? "hour" : rangoDias && rangoDias <= 30 ? "day" : "month";
   if (chart) chart.destroy();
   chart = new Chart($("chart"), {
@@ -516,7 +519,15 @@ function renderChart() {
         y: {grid: {color: "#ece7db"}, ticks: {color: "#5d6762", callback: v => v.toFixed(3)}},
       },
       plugins: {
-        legend: {position: "bottom", labels: {usePointStyle: true, pointStyle: "line", boxWidth: 26, color: "#24332d", font: {family: "Manrope", weight: 600}}},
+        legend: {position: "bottom",
+          onClick: (e, item, legend) => {
+            const d = legend.chart.data.datasets[item.datasetIndex];
+            if (ocultas.has(d.key)) ocultas.delete(d.key); else ocultas.add(d.key);
+            renderChart();
+          },
+          onHover: e => { e.native.target.style.cursor = "pointer"; },
+          onLeave: e => { e.native.target.style.cursor = "default"; },
+          labels: {usePointStyle: true, pointStyle: "line", boxWidth: 26, color: "#24332d", font: {family: "Manrope", weight: 600}}},
         tooltip: {backgroundColor: "#16201c", padding: 10, titleFont: {family: "Manrope"}, bodyFont: {family: "JetBrains Mono"}, callbacks: {
           title: it => it.length ? new Date(it[0].parsed.x).toLocaleString("es-PE", {day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit"}) + " (hora Lima)" : "",
           label: c => " " + c.dataset.label + ": " + c.parsed.y.toFixed(3)}},
