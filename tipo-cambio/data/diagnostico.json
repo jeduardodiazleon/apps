@@ -1,11 +1,11 @@
 {
- "fecha_hora": "2026-12-15 13:35",
+ "fecha_hora": "2026-12-15 14:00",
  "fallidas": [
   "Cambio Mundial",
   "Cocos y Lucas"
  ],
  "detalle": {
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5297 bytes",
-  "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error SSLError"
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5304 bytes",
+  "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error ConnectionError"
  }
 }
