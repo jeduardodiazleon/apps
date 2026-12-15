@@ -1,0 +1,205 @@
+{
+ "panorama": "El sistema financiero peruano enfrenta riesgos por el Fenómeno El Niño, mientras el Gobierno evalúa garantías y el BCRP impulsa la plataforma TAPP. Paralelamente, se fortalece la ciberseguridad, Caja Los Andes avanza hacia su conversión a banco y el tipo de cambio muestra volatilidad.",
+ "noticias": [
+  {
+   "id": "2026-12-15-01",
+   "titulo": "Plataforma TAPP del BCRP iniciará piloto con ocho entidades y Culqi",
+   "resumen": "El Banco Central de Reserva del Perú pondrá en marcha el 23 de diciembre el piloto de su plataforma de pagos minoristas TAPP con un grupo reducido de cuentas. Culqi actuará como proveedor de acceso, facilitando la futura integración de terceros como fintechs extranjeras y microfinancieras.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "TAPP",
+    "pagos digitales",
+    "BCRP",
+    "Culqi"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/tapp-del-bcrp-en-cuenta-regresiva-fintech-extranjeras-tambien-podran-conectarse-culqi-responde-noticia/",
+   "publicado": "2026-12-15T10:45:00+00:00"
+  },
+  {
+   "id": "2026-12-15-02",
+   "titulo": "Fenómeno El Niño podría generar pérdidas por S/ 3 158 millones en cajas",
+   "resumen": "Según estimaciones especializadas, el impacto del fenómeno climático actual en la cartera de las cajas municipales alcanzaría el 8%, equivalente a S/ 3 158 millones sobre un total de S/ 39 826 millones. Las mayores pérdidas proyectadas se concentran en daños por inundaciones y lluvias extremas.",
+   "categorias": [
+    "calidad",
+    "credito"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 5,
+   "etiquetas": [
+    "El Niño",
+    "morosidad",
+    "microfinanzas",
+    "cajas municipales"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fenomeno-el-nino-golpearia-a-cajas-con-perdidas-por-s-3100-millones-que-haran-si-usted-no-paga-deuda-noticia/",
+   "publicado": "2026-12-15T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-15-03",
+   "titulo": "Gobierno evalúa facilidades de crédito y garantías estatales para empresas ante El Niño",
+   "resumen": "Ante los riesgos del fenómeno El Niño, el Ejecutivo analiza implementar medidas de alivio financiero para proteger la cadena de pagos. El plan contempla evaluar nuevas facilidades crediticias, garantías estatales para capital de trabajo y reprogramación de deudas con el sistema financiero.",
+   "categorias": [
+    "credito",
+    "regulacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 5,
+   "etiquetas": [
+    "créditos",
+    "El Niño",
+    "empresas",
+    "reprogramación"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/el-nino-gobierno-de-peru-evaluaria-facilidades-de-credito-para-empresas-afectadas-por-el-fenomeno-que-evalua-noticia/",
+   "publicado": "2026-12-14T22:29:38+00:00"
+  },
+  {
+   "id": "2026-12-15-04",
+   "titulo": "Caja Los Andes aprueba su conversión a banco y busca consolidar solvencia",
+   "resumen": "El directorio y la junta de accionistas de Caja Los Andes aprobaron su conversión a una empresa bancaria para optimizar su eficiencia operativa y solvencia. La operación se encuentra sujeta a la autorización de la SBS y, mientras concluye el proceso, continuará operando normalmente como caja rural.",
+   "categorias": [
+    "solvencia",
+    "regulacion"
+   ],
+   "entidad": "Cajas rurales",
+   "importancia": 4,
+   "etiquetas": [
+    "Caja Los Andes",
+    "banco",
+    "SBS",
+    "conversión"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/caja-los-andes-aprueba-su-conversion-a-banco-que-espera-para-sus-indicadores-noticia/",
+   "publicado": "2026-12-15T11:30:00+00:00"
+  },
+  {
+   "id": "2026-12-15-05",
+   "titulo": "MEF, SBS, SMV y BCRP firman acuerdo para reforzar ciberseguridad financiera",
+   "resumen": "Las principales entidades del sistema financiero peruano suscribieron un acuerdo interinstitucional para mejorar la resiliencia cibernética. La medida busca prevenir y enfrentar amenazas que puedan comprometer la estabilidad de los servicios financieros, creando un comité especializado.",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "ciberseguridad",
+    "BCRP",
+    "SBS",
+    "MEF"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/mef-sbs-smv-y-bcrp-firman-acuerdo-para-fortalecer-la-ciberseguridad-del-sistema-financiero-peruano-noticia/",
+   "publicado": "2026-12-14T15:50:34+00:00"
+  },
+  {
+   "id": "2026-12-15-06",
+   "titulo": "Afiliados a las AFP pueden migrar de comisión por remuneración a saldo",
+   "resumen": "Desde el 14 de diciembre, los afiliados al Sistema Privado de Pensiones que ingresaron antes de 2013 pueden solicitar de forma voluntaria su traslado al esquema de comisión por saldo. El plazo para realizar este trámite a través de las plataformas digitales de cada AFP culminará el 14 de mayo de 2027.",
+   "categorias": [
+    "pensiones_seguros",
+    "regulacion"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "AFP",
+    "comisión por saldo",
+    "SBS",
+    "pensiones"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/10/22/afp-asi-podras-migrar-de-comision-por-remuneracion-a-comision-por-saldo-desde-el-14-de-diciembre/",
+   "publicado": "2026-12-14T15:52:21+00:00"
+  },
+  {
+   "id": "2026-12-15-07",
+   "titulo": "Desde enero de 2027 compras menores a S/700 sumarán para la jubilación con aporte del 1%",
+   "resumen": "A partir del 1 de enero de 2027, los peruanos podrán incrementar sus ahorros previsionales mediante un mecanismo de aportes por consumo. Por cada compra sustentada con boleta electrónica de hasta S/ 700, se destinará un 1% a una cuenta especial de jubilación, con un límite anual de 8 UIT.",
+   "categorias": [
+    "pensiones_seguros",
+    "inclusion"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "jubilación",
+    "consumo",
+    "AFP",
+    "ahorro"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/desde-enero-tus-compras-suman-para-tu-jubilacion-como-funcionaran-los-aportes-por-consumo-l-ultimas-noticia/",
+   "publicado": "2026-12-14T19:33:10+00:00"
+  },
+  {
+   "id": "2026-12-15-08",
+   "titulo": "Tipo de cambio en Perú sube y cierra la jornada del lunes en S/ 3,477",
+   "resumen": "El dólar en el mercado peruano registró un incremento al finalizar la jornada del lunes, situándose en S/ 3,477. El movimiento cambiario responde a las expectativas de los inversores sobre la economía estadounidense y las futuras decisiones de política monetaria de la Reserva Federal.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "dólar",
+    "tipo de cambio",
+    "BCRP",
+    "FED"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-14-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
+   "publicado": "2026-12-14T18:53:17+00:00"
+  },
+  {
+   "id": "2026-12-15-09",
+   "titulo": "Grupo EFE apunta a S/ 2 200 millones en ingresos y 25 tiendas nuevas en 2027",
+   "resumen": "El holding proyecta cerrar el año con un incremento superior al 10% y alcanzar una facturación de S/ 2 200 millones el próximo ejercicio. La estrategia contempla impulsar el negocio de motocicletas y expandir la cartera de créditos de Efectibank. Estas acciones buscan consolidar su posición en el mercado financiero y de consumo.",
+   "categorias": [
+    "credito",
+    "rentabilidad"
+   ],
+   "entidad": "Financieras",
+   "importancia": 3,
+   "etiquetas": [
+    "Grupo EFE",
+    "Efectibank",
+    "creditos",
+    "retail"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/grupo-efe-apunta-a-facturar-s-2200-millones-en-2027-que-papel-tendran-la-curacao-motocorp-y-efectibank-noticia/",
+   "publicado": "2026-12-15T10:45:00+00:00"
+  },
+  {
+   "id": "2026-12-15-10",
+   "titulo": "El dólar revierte su caída inicial y cierra en S/ 3,47 ante retroceso del cobre",
+   "resumen": "La divisa estadounidense subió un 0,52% respecto a su apertura y cerró en S/ 3,477 en el mercado cambiario local. El ajuste responde al fortalecimiento global del dólar y a una caída cercana al 1,4% en el precio del cobre. Este comportamiento refleja la cautela de los inversionistas ante factores externos.",
+   "categorias": [
+    "internacional"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "tipo de cambio",
+    "dolar",
+    "cobre",
+    "mercado cambiario"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-revierte-su-caida-inicial-y-cierra-en-s347-ante-el-retroceso-del-cobre-l-ultimas-noticia/",
+   "publicado": "2026-12-14T19:45:48+00:00"
+  }
+ ],
+ "fecha": "2026-12-15",
+ "generado": "2026-12-15 07:00"
+}

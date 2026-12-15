@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 07:19",
+ "actualizado": "2026-12-15 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,24 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-15",
+   "n": 10,
+   "panorama": "El sistema financiero peruano enfrenta riesgos por el Fenómeno El Niño, mientras el Gobierno evalúa garantías y el BCRP impulsa la plataforma TAPP. Paralelamente, se fortalece la ciberseguridad, Caja Los Andes avanza hacia su conversión a banco y el tipo de cambio muestra volatilidad.",
+   "categorias": [
+    "calidad",
+    "credito",
+    "inclusion",
+    "innovacion",
+    "internacional",
+    "pagos",
+    "pensiones_seguros",
+    "politica_monetaria",
+    "regulacion",
+    "rentabilidad",
+    "solvencia"
+   ]
+  },
   {
    "fecha": "2026-12-14",
    "n": 3,
