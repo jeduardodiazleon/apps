@@ -214,6 +214,41 @@ def elegir_modelo(clave: str) -> str:
     sys.exit("Ningún modelo de Gemini respondió. Revisa la clave GEMINI_API_KEY (debe ser de aistudio.google.com/apikey).")
 
 
+def fusionar(elegidas: list[dict], modelo: str, clave: str) -> list[dict]:
+    """Une en una sola nota las que cuentan el mismo hecho (p. ej. dos medios con el cierre del dólar).
+    Como las notas se eligen por tandas, dos medios con la misma noticia pueden quedar en tandas distintas."""
+    if len(elegidas) < 2:
+        return elegidas
+    lista = "\n".join(f"[{k}] {x.get('titulo', '')} — {x.get('resumen', '')}" for k, x in enumerate(elegidas))
+    texto = f"""Estas son las notas elegidas hoy para un boletín financiero peruano. Encuentra grupos de notas que
+cuenten EL MISMO hecho o dato (por ejemplo, dos medios informando el cierre del tipo de cambio del mismo día).
+No agrupes notas que solo comparten tema general pero hablan de hechos distintos.
+Para cada grupo escribe un titular (máx. 110 caracteres) y un resumen de 2 o 3 oraciones (45 a 80 palabras) que
+combine la información de todas las notas del grupo, sin agregar datos que no estén en ellas.
+Responde SOLO JSON: {{"grupos": [{{"ids": [0, 3], "titulo": "...", "resumen": "..."}}]}}. Si no hay, {{"grupos": []}}.
+
+{lista}"""
+    try:
+        grupos = pedir(texto, modelo, clave, 90).get("grupos", [])
+    except Exception as e:
+        print(f"  ! Fusión: {type(e).__name__}; se sigue sin unir")
+        return elegidas
+    usadas, quitar = set(), set()
+    for g in grupos if isinstance(grupos, list) else []:
+        ids = sorted({int(i) for i in g.get("ids", []) if str(i).isdigit() and 0 <= int(i) < len(elegidas)} - usadas)
+        if len(ids) < 2 or not str(g.get("titulo", "")).strip() or not str(g.get("resumen", "")).strip():
+            continue
+        ids.sort(key=lambda k: -int(elegidas[k].get("importancia", 3) or 3))
+        base = elegidas[ids[0]]
+        base["titulo"], base["resumen"] = g["titulo"].strip(), g["resumen"].strip()
+        base["importancia"] = max(int(elegidas[k].get("importancia", 3) or 3) for k in ids)
+        base["unir"] = [elegidas[k].get("id") for k in ids[1:]]
+        usadas.update(ids)
+        quitar.update(ids[1:])
+        print(f"  Unidas {len(ids)} notas: {base['titulo'][:70]}")
+    return [x for k, x in enumerate(elegidas) if k not in quitar]
+
+
 def llamar_gemini(notas: list[dict]) -> dict:
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave:
@@ -235,6 +270,7 @@ def llamar_gemini(notas: list[dict]) -> dict:
                 time.sleep(15 * (intento + 1))
     if not elegidas:
         sys.exit("Gemini no devolvió noticias en ninguna tanda.")
+    elegidas = fusionar(elegidas, modelo, clave)
     elegidas.sort(key=lambda x: -int(x.get("importancia", 3) or 3))
     elegidas = elegidas[:MAX_NOTICIAS]
     # Panorama del día a partir de lo elegido (petición corta)
@@ -274,6 +310,14 @@ def validar(res: dict, notas: list[dict], fecha: str) -> dict:
             "url": src["url"],
             "publicado": src["publicado"],
         })
+        extra = []
+        for j in n.get("unir") or []:
+            j = int(j) if str(j).strip().isdigit() else -1
+            if 0 <= j < len(notas) and j != i and notas[j]["url"] != src["url"]:
+                extra.append({"fuente": notas[j]["fuente"], "url": notas[j]["url"]})
+                vistos_id.add(j)
+        if extra:
+            salida[-1]["otras_fuentes"] = extra
     salida.sort(key=lambda x: -x["importancia"])
     return {"panorama": (res.get("panorama") or "").strip(), "noticias": salida[:MAX_NOTICIAS]}
 
