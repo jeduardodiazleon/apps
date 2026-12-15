@@ -62,6 +62,7 @@ h2{font:700 22px/1.2 var(--serif);margin:0 0 4px}
 .pie{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted)}
 .pie a{font-weight:700;color:var(--acento);text-decoration:none;white-space:nowrap}
 .pie a:hover{text-decoration:underline}
+.pie a.otra{font-weight:600;color:var(--muted)}
 .card p.largo{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .card p.largo.abierto{display:block}
 .mas{align-self:flex-start;background:none;border:0;padding:0;color:var(--acento);font:700 13px var(--sans);cursor:pointer}
@@ -191,7 +192,8 @@ async function cargarDia(f) {
 }
 const chips = n => n.categorias.map(c => `<span class="chip" style="--c:${COLORES[c] || "#555"}">${esc(CATS[c] || c)}</span>`).join("");
 const estrellas = k => `<span class="estrellas" title="Importancia ${k}/5">${"★".repeat(k)}</span>`;
-const pie = (n, conFecha) => `<div class="pie"><span>${esc(n.fuente)}${conFecha ? " · " + fechaCorta(n._dia) : ""}</span>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">Leer nota ↗</a>` : ""}</div>`;
+const otras = n => (n.otras_fuentes || []).filter(o => o.url).map(o => ` · <a class="otra" href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.fuente)} ↗</a>`).join("");
+const pie = (n, conFecha) => `<div class="pie"><span>${esc(n.fuente)}${otras(n)}${conFecha ? " · " + fechaCorta(n._dia) : ""}</span>${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener">Leer nota ↗</a>` : ""}</div>`;
 
 function tarjeta(n, grande, conFecha) {  // grande: tarjetas de "Lo más importante"
   const c = COLORES[n.categorias[0]] || "#1b4fd8";

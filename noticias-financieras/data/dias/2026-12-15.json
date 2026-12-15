@@ -142,26 +142,6 @@
   },
   {
    "id": "2026-12-15-08",
-   "titulo": "Tipo de cambio en Perú sube y cierra la jornada del lunes en S/ 3,477",
-   "resumen": "El dólar en el mercado peruano registró un incremento al finalizar la jornada del lunes, situándose en S/ 3,477. El movimiento cambiario responde a las expectativas de los inversores sobre la economía estadounidense y las futuras decisiones de política monetaria de la Reserva Federal.",
-   "categorias": [
-    "politica_monetaria",
-    "internacional"
-   ],
-   "entidad": "BCRP",
-   "importancia": 3,
-   "etiquetas": [
-    "dólar",
-    "tipo de cambio",
-    "BCRP",
-    "FED"
-   ],
-   "fuente": "Diario Gestión",
-   "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-14-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
-   "publicado": "2026-12-14T18:53:17+00:00"
-  },
-  {
-   "id": "2026-12-15-09",
    "titulo": "Grupo EFE apunta a S/ 2 200 millones en ingresos y 25 tiendas nuevas en 2027",
    "resumen": "El holding proyecta cerrar el año con un incremento superior al 10% y alcanzar una facturación de S/ 2 200 millones el próximo ejercicio. La estrategia contempla impulsar el negocio de motocicletas y expandir la cartera de créditos de Efectibank. Estas acciones buscan consolidar su posición en el mercado financiero y de consumo.",
    "categorias": [
@@ -181,23 +161,30 @@
    "publicado": "2026-12-15T10:45:00+00:00"
   },
   {
-   "id": "2026-12-15-10",
-   "titulo": "El dólar revierte su caída inicial y cierra en S/ 3,47 ante retroceso del cobre",
-   "resumen": "La divisa estadounidense subió un 0,52% respecto a su apertura y cerró en S/ 3,477 en el mercado cambiario local. El ajuste responde al fortalecimiento global del dólar y a una caída cercana al 1,4% en el precio del cobre. Este comportamiento refleja la cautela de los inversionistas ante factores externos.",
+   "id": "2026-12-15-09",
+   "titulo": "El dólar revierte su caída inicial y cierra en S/ 3,477 por el cobre y la Fed",
+   "resumen": "El dólar subió 0,52% respecto a su apertura y cerró el lunes en S/ 3,477 en el mercado cambiario local. El alza respondió al fortalecimiento global de la divisa, a una caída cercana al 1,4% en el precio del cobre y a las expectativas sobre la economía de EE. UU. y las próximas decisiones de la Reserva Federal.",
    "categorias": [
-    "internacional"
+    "internacional",
+    "politica_monetaria"
    ],
    "entidad": "Sistema financiero",
    "importancia": 3,
    "etiquetas": [
     "tipo de cambio",
-    "dolar",
+    "dólar",
     "cobre",
-    "mercado cambiario"
+    "FED"
    ],
    "fuente": "El Comercio",
    "url": "https://elcomercio.pe/economia/peru/el-dolar-revierte-su-caida-inicial-y-cierra-en-s347-ante-el-retroceso-del-cobre-l-ultimas-noticia/",
-   "publicado": "2026-12-14T19:45:48+00:00"
+   "publicado": "2026-12-14T18:53:17+00:00",
+   "otras_fuentes": [
+    {
+     "fuente": "Diario Gestión",
+     "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-14-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/"
+    }
+   ]
   }
  ],
  "fecha": "2026-12-15",
