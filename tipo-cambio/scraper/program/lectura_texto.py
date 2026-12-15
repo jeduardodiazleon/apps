@@ -134,3 +134,51 @@ def diagnostico(driver) -> str:
         titulo = "?"
     t = re.sub(r"\s+", " ", texto_pagina(driver))[:160]
     return f"título='{titulo}' texto='{t}'"
+
+
+# ---------- Fuentes en vivo (API pública que usa la propia web) ----------
+# Kambista escribe en su HTML un precio "congelado" que no cambia; el precio real lo pide su web a esta API.
+SIN_RESPALDO_HTTP = {"Kambista"}   # su HTML trae un precio viejo: nunca usarlo
+
+
+def _buscar_par(obj):
+    """Busca en un JSON los campos bid/ask (o compra/venta) a cualquier profundidad."""
+    if isinstance(obj, dict):
+        claves = {k.lower(): v for k, v in obj.items()}
+        for c, v in (("bid", "ask"), ("compra", "venta"), ("buy", "sell")):
+            if c in claves and v in claves:
+                try:
+                    return float(claves[c]), float(claves[v])
+                except (TypeError, ValueError):
+                    pass
+        for v in obj.values():
+            r = _buscar_par(v)
+            if r:
+                return r
+    elif isinstance(obj, list):
+        for v in obj:
+            r = _buscar_par(v)
+            if r:
+                return r
+    return None
+
+
+def leer_kambista():
+    import requests
+    r = requests.get("https://api.kambista.com/v1/exchange/calculates",
+                     params={"originCurrency": "USD", "destinationCurrency": "PEN", "amount": 100, "active": "S"},
+                     timeout=20, headers={
+                         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                                       "Chrome/131.0 Safari/537.36",
+                         "Accept": "application/json", "Origin": "https://kambista.com",
+                         "Referer": "https://kambista.com/"})
+    r.raise_for_status()
+    par = _buscar_par(r.json())
+    if par:
+        c, v = par
+        if 2.5 <= c <= 5 and 2.5 <= v <= 5 and c < v and v - c <= 0.25:
+            return c, v
+    return None
+
+
+FUENTES_API = {"Kambista": leer_kambista}

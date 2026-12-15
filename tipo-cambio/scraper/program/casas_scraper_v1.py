@@ -8,7 +8,7 @@ from tqdm import tqdm                          # <-- tqdm estandar (no notebook)
 from program.utilidades import obtener_driver, obtener_fecha_uid, obtener_tiempo_transcurrido
 from program.models import TipoCambio
 from program.helpers import MATRIZ, DATA_DIR, SCREENSHOTS_DIR, extractor
-from program.lectura_texto import esperar_tc_texto, diagnostico, leer_por_http, registrar_fallo
+from program.lectura_texto import esperar_tc_texto, diagnostico, leer_por_http, registrar_fallo, FUENTES_API, SIN_RESPALDO_HTTP
 
 logger = logging.getLogger('FIN120_2630_CasasDeCambio')
 
@@ -71,6 +71,19 @@ class CasasScraper:
             Cualquier error durante la extraccion.
         """
         extraccion_inicio = datetime.now()
+        # 0) Casas con fuente en vivo (la API que usa su propia web): es lo más exacto y rápido
+        if casa in FUENTES_API:
+            try:
+                par = FUENTES_API[casa]()
+            except Exception as e:
+                par = None
+                logger.info(f'[{casa}] API en vivo falló ({type(e).__name__}: {str(e)[:120]}); se usa el navegador')
+            if par:
+                tc_compra, tc_venta = par
+                logger.info(f'[{casa}] compra={tc_compra} venta={tc_venta} (api)')
+                return TipoCambio(tiempo=extraccion_inicio.strftime('%d-%m-%y %I:%M %p'), casa=casa,
+                                  tc_compra=tc_compra, tc_venta=tc_venta, spread=f'{(tc_venta - tc_compra):.4f}',
+                                  duracion=obtener_tiempo_transcurrido(extraccion_inicio, datetime.now()))
         try:
             self.driver.get(self.matriz.loc[casa, 'Link'])
         except Exception as e:
@@ -115,7 +128,10 @@ class CasasScraper:
                     diag = diagnostico(self.driver)
                 except Exception as e:
                     diag = f'navegador sin respuesta ({type(e).__name__})'
-                par, info_http = leer_por_http(self.matriz.loc[casa, 'Link'])
+                if casa in SIN_RESPALDO_HTTP:
+                    par, info_http = None, 'respaldo HTTP desactivado (precio del HTML desactualizado)'
+                else:
+                    par, info_http = leer_por_http(self.matriz.loc[casa, 'Link'])
                 if par:
                     tc_compra, tc_venta = par
                     metodo = "http"
