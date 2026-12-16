@@ -30,7 +30,8 @@ jobs:
           REL=$(gh api "repos/$REPO/releases?per_page=50" --jq '.[] | select(.draft and .name == "borrador-voz") | .id' | head -n1)
           if [ -z "$REL" ]; then echo "::error::No hay borrador 'borrador-voz'"; exit 1; fi
           echo "REL=$REL" >> "$GITHUB_ENV"
-          ASSET=$(gh api "repos/$REPO/releases/$REL/assets" --jq '.[] | select(.name == "voz_ref.wav") | .id')
+          ASSET=$(gh api "repos/$REPO/releases/$REL/assets" --jq '.[] | select(.name | ascii_downcase | endswith(".wav")) | .id' | head -n1)
+          if [ -z "$ASSET" ]; then echo "::error::El borrador no tiene ningún archivo .wav adjunto"; exit 1; fi
           gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$ASSET" > "$RUNNER_TEMP/voz_ref.wav"
           ffprobe -v error -show_entries format=duration -of csv=p=0 "$RUNNER_TEMP/voz_ref.wav"
 
@@ -54,8 +55,9 @@ jobs:
           git commit -m "Video: nueva muestra de voz de referencia"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
 
-      - name: Borrar el borrador
+      - name: Borrar el borrador (solo si todo salió bien)
+        run: gh api -X DELETE "repos/$REPO/releases/$REL"
+
+      - name: Limpiar
         if: always()
-        run: |
-          [ -n "$REL" ] && gh api -X DELETE "repos/$REPO/releases/$REL" || true
-          rm -f "$RUNNER_TEMP/voz_ref.wav" "$RUNNER_TEMP/clave"
+        run: rm -f "$RUNNER_TEMP/voz_ref.wav" "$RUNNER_TEMP/clave"
