@@ -22,13 +22,14 @@ DIAS_SEMANA = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 
-# Siglas que el modelo de voz lee mal: cómo deben sonar
+# Siglas que el modelo de voz lee mal: cómo deben sonar.
+# Se escriben como una sola palabra (sin comas) para que se lean rápido; elegido a oído el 16/12/2026.
 SIGLAS = {
-    "BCRP": "Banco Central de Reserva", "BCR": "Banco Central", "CTS": "ce, te, ese",
-    "AFP": "a, efe, pe", "AFPs": "a, efe, pes", "SBS": "ese, be, ese", "ONP": "o, ene, pe",
-    "SMV": "ese, eme, uve", "PBI": "pe, be, i", "IGV": "i, ge, uve", "MEF": "mef",
+    "BCRP": "Banco Central de Reserva", "BCR": "Banco Central", "CTS": "cetéese",
+    "AFP": "aefepé", "AFPs": "aefepés", "SBS": "esebéese", "ONP": "oenepé",
+    "SMV": "esemeúve", "PBI": "pebeí", "IGV": "igeúve", "MEF": "mef",
     "BVL": "Bolsa de Valores de Lima", "FED": "Reserva Federal", "Fed": "Reserva Federal",
-    "EE.UU.": "Estados Unidos", "EEUU": "Estados Unidos", "UIT": "u, i, te", "FMI": "efe, eme, i",
+    "EE.UU.": "Estados Unidos", "EEUU": "Estados Unidos", "UIT": "uité", "FMI": "efemeí",
     "Mype": "mype", "MYPE": "mype", "mypes": "mypes", "MYPES": "mypes",
 }
 
