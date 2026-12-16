@@ -1,0 +1,126 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "id": "2026-12-16-01",
+   "titulo": "SBS, MEF, SMV y BCRP crean comité para fortalecer ciberseguridad financiera",
+   "resumen": "El Ministerio de Economía y Finanzas, la SBS, la SMV y el BCRP acordaron crear el Comité Interinstitucional de Ciberseguridad Financiera. Esta instancia coordinará acciones para prevenir y responder a ataques informáticos que amenacen la estabilidad del sistema nacional de pagos y el mercado de capitales peruano.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "ciberseguridad",
+    "SBS",
+    "BCRP",
+    "regulacion"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/sbs-mef-smv-y-el-bcr-anuncian-la-creacion-de-un-comite-para-enfrentar-ataques-ciberneticos-en-el-sistema-financiero-l-ultimas-noticia/",
+   "publicado": "2026-12-15T21:37:02+00:00"
+  },
+  {
+   "id": "2026-12-16-02",
+   "titulo": "BCRP advierte alto riesgo cambiario en créditos a grandes empresas",
+   "resumen": "El Banco Central de Reserva alertó sobre un incremento en la dolarización de los créditos corporativos y a grandes empresas, que pasó de 49,4% a 55,2%. Aunque la exposición general disminuyó respecto a la última década, este segmento mantiene un riesgo cambiario elevado que seguirá bajo vigilancia.",
+   "categorias": [
+    "credito",
+    "solvencia"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "creditos",
+    "dolarizacion",
+    "empresas",
+    "BCRP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/bcrp-advierte-alto-riesgo-de-creditos-en-dolares-a-grandes-empresas-habra-vigilancia-noticia/",
+   "publicado": "2026-12-16T10:10:00+00:00"
+  },
+  {
+   "id": "2026-12-16-03",
+   "titulo": "Microfinanzas apuntan a fusiones y adquisiciones ante mayores exigencias de capital",
+   "resumen": "Especialistas señalan que el sector de microfinanzas peruano podría registrar un proceso de fusiones y adquisiciones en los próximos años. Las entidades de menor tamaño necesitarán absorber mayor capital para competir y cubrir crecientes inversiones tecnológicas y de ciberseguridad.",
+   "categorias": [
+    "microfinanzas",
+    "solvencia"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 4,
+   "etiquetas": [
+    "microfinanzas",
+    "fusiones",
+    "capital",
+    "ciberseguridad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/cajas-y-financieras-ola-de-compras-y-fusiones-se-acerca-como-influyen-ciberataques-noticia/",
+   "publicado": "2026-12-16T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-16-04",
+   "titulo": "Cámara de Comercio de Lima rechaza proyecto de ley que extiende retiro del 100% de CTS",
+   "resumen": "La Cámara de Comercio de Lima expresó su opinión desfavorable a la propuesta legislativa que busca ampliar hasta 2028 el libre acceso al 100% de la CTS. El gremio empresarial advierte que la medida desnaturaliza el fondo de protección frente al cese y reduce significativamente los recursos destinados a salvaguardar a los trabajadores ante emergencias.",
+   "categorias": [
+    "regulacion",
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "CTS",
+    "CCL",
+    "Congreso",
+    "retiros"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/retiro-del-100-de-cts-acaba-este-2026-empresarios-estan-en-contra-de-ampliacion/",
+   "publicado": "2026-12-15T19:07:54+00:00"
+  },
+  {
+   "id": "2026-12-16-05",
+   "titulo": "Warrants ganan interés como garantía crediticia pero bancos reducirían cobertura",
+   "resumen": "Empresas peruanas aumentan su demanda por créditos con inventarios en garantía o warrants para obtener capital de trabajo frente al fenómeno El Niño. No obstante, los riesgos climáticos podrían llevar a los financiadores a disminuir los montos cubiertos por posibles caídas en la producción.",
+   "categorias": [
+    "credito",
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "warrants",
+    "creditos",
+    "inventarios",
+    "El Niño"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/15/warrants-creditos-con-inventarios-en-garantia-caerian-por-debajo-del-70-por-el-nino/",
+   "publicado": "2026-12-15T20:43:02+00:00"
+  },
+  {
+   "id": "2026-12-16-06",
+   "titulo": "MTPE señala que ninguna empresa ha solicitado la suspensión perfecta de labores por El Niño",
+   "resumen": "El ministro de Trabajo indicó que a dos semanas de oficializarse los procedimientos excepcionales, ninguna empresa ha presentado solicitudes de suspensión perfecta de labores ante el impacto del fenómeno El Niño. Las compañías deben agotar alternativas previas como teletrabajo o vacaciones adelantadas antes de evaluar dicha medida.",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "El Niño",
+    "empleo",
+    "MTPE",
+    "empresas"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/mtpe-sobre-suspension-perfecta-de-labores-no-hay-ninguna-solicitud-dice-juan-sheput-noticia/",
+   "publicado": "2026-12-15T15:00:22+00:00"
+  }
+ ],
+ "fecha": "2026-12-16",
+ "generado": "2026-12-16 07:02"
+}

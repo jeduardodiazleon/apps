@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15 07:18",
+ "actualizado": "2026-12-16 07:02",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,20 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-16",
+   "n": 6,
+   "panorama": "",
+   "categorias": [
+    "calidad",
+    "credito",
+    "fondeo",
+    "innovacion",
+    "microfinanzas",
+    "regulacion",
+    "solvencia"
+   ]
+  },
   {
    "fecha": "2026-12-15",
    "n": 9,
