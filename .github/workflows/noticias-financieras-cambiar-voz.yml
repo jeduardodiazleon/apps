@@ -33,7 +33,7 @@ jobs:
           ASSET=$(gh api "repos/$REPO/releases/$REL/assets" --jq '.[] | select(.name | ascii_downcase | endswith(".wav")) | .id' | head -n1)
           if [ -z "$ASSET" ]; then echo "::error::El borrador no tiene ningún archivo .wav adjunto"; exit 1; fi
           gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$ASSET" > "$RUNNER_TEMP/voz_ref.wav"
-          ffprobe -v error -show_entries format=duration -of csv=p=0 "$RUNNER_TEMP/voz_ref.wav"
+          python3 -c "import wave,sys; w=wave.open(sys.argv[1]); d=w.getnframes()/w.getframerate(); print(f'{d:.1f} s, {w.getframerate()} Hz'); assert 5 <= d <= 30" "$RUNNER_TEMP/voz_ref.wav"
 
       - name: Cifrar y comprobar
         env:
