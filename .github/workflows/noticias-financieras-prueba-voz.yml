@@ -1,0 +1,70 @@
+name: "Pulso Financiero: prueba de voz"
+
+# Solo a mano ("Run workflow"). Genera muestras cortas con distintos ajustes de voz y
+# las publica en la versión "prueba-voz" (pestaña Releases) para escucharlas y elegir.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias-financieras-video
+  cancel-in-progress: false
+
+jobs:
+  prueba:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Instalar ffmpeg y la fuente Inter
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-inter gnupg > /dev/null
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: noticias-financieras/video/requirements.txt
+
+      - name: Instalar dependencias
+        run: |
+          pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r noticias-financieras/video/requirements.txt
+
+      - name: Modelo de voz en caché
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-multilingual-v1
+
+      - name: Descifrar la muestra de voz
+        env:
+          VOZ_CLAVE: ${{ secrets.VOZ_CLAVE }}
+        run: |
+          if [ -z "$VOZ_CLAVE" ]; then echo "::error::Falta el secreto VOZ_CLAVE"; exit 1; fi
+          printf '%s' "$VOZ_CLAVE" > "$RUNNER_TEMP/clave"
+          gpg --batch --quiet --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
+              -d noticias-financieras/video/voz_ref.wav.gpg > "$RUNNER_TEMP/voz_ref.wav"
+          rm "$RUNNER_TEMP/clave"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$RUNNER_TEMP/voz_ref.wav"
+
+      - name: Generar muestras
+        env:
+          VOZ_REF: ${{ runner.temp }}/voz_ref.wav
+        run: python noticias-financieras/video/prueba_voz.py prueba_voz
+
+      - name: Publicar en Releases
+        run: |
+          gh release delete prueba-voz --yes --cleanup-tag 2>/dev/null || true
+          gh release create prueba-voz prueba_voz/*.mp3 --prerelease --title "Prueba de voz" \
+            --notes "Muestras para elegir ajustes de voz. acento_*: misma frase con distintos ajustes. siglas_*: distintas formas de escribir CTS, SBS y SMV."
+
+      - name: Borrar la muestra de voz descifrada
+        if: always()
+        run: rm -f "$RUNNER_TEMP/voz_ref.wav"
