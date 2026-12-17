@@ -1,0 +1,87 @@
+{
+ "panorama": "La SBS intervino la cooperativa La Fabril por pérdida de capital, mientras el MEF impulsa la inclusión financiera y las finanzas abiertas. Además, el dólar abrió en S/ 3.47 y se advirtió que las familias peruanas necesitan un fondo de S/ 11,000 para mitigar el impacto del fenómeno El Niño.",
+ "noticias": [
+  {
+   "id": "2026-12-17-01",
+   "titulo": "SBS interviene cooperativa La Fabril en el Callao por pérdida total de capital",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP intervino la cooperativa de ahorro y crédito La Fabril debido a la pérdida total de su capital social y reserva cooperativa. La entidad presentaba un patrimonio negativo tras ajustes contables que determinaron observaciones por S/ 68 mil 530,37. Esta medida busca proteger los intereses de los ahorristas del sistema cooperativo.",
+   "categorias": [
+    "calidad",
+    "solvencia"
+   ],
+   "entidad": "Cooperativas",
+   "importancia": 4,
+   "etiquetas": [
+    "SBS",
+    "Coopac",
+    "Intervención",
+    "La Fabril"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/sbs-interviene-cooperativa-de-ahorro-y-credito-la-fabril-en-callao-l-ultimas-noticia/",
+   "publicado": "2026-12-16T18:08:16+00:00"
+  },
+  {
+   "id": "2026-12-17-02",
+   "titulo": "MEF aprueba Plan Estratégico de Inclusión Financiera y fomenta finanzas abiertas",
+   "resumen": "El Ministerio de Economía y Finanzas aprobó el Plan Estratégico Multisectorial 2026-2030 de la Política Nacional de Inclusión Financiera para modernizar el marco institucional. Asimismo, declaró de interés nacional el desarrollo de las finanzas abiertas bajo la competencia de la SBS. Estas acciones buscan fortalecer la inclusión financiera en el país en coordinación con entidades del Estado.",
+   "categorias": [
+    "inclusion",
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "MEF",
+    "Inclusión financiera",
+    "Finanzas abiertas",
+    "SBS"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/mef-aprueba-el-plan-estrategico-multisectorial-2026-2030-de-la-politica-nacional-de-inclusion-financiera-l-ultimas-noticia/",
+   "publicado": "2026-12-17T00:58:05+00:00"
+  },
+  {
+   "id": "2026-12-17-03",
+   "titulo": "Familias peruanas deben juntar un fondo de S/ 11,000 para enfrentar pérdidas por El Niño",
+   "resumen": "Especialistas recomiendan a los hogares peruanos construir un fondo de contingencia ante el impacto del fenómeno de El Niño. La reserva debe equivaler a entre tres y seis meses de la canasta básica familiar, estimada en S/ 1,850 mensuales para cuatro personas. Esta medida busca mitigar los riesgos de desempleo y asegurar estabilidad financiera frente a posibles crisis.",
+   "categorias": [
+    "credito",
+    "calidad"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 4,
+   "etiquetas": [
+    "El Nino",
+    "ahorro",
+    "hogares",
+    "contingencia"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fenomeno-de-el-nino-familias-deben-tener-fondo-de-al-menos-s-11000-para-enfrentarlo-cuanto-debe-juntar-la-suya-noticia/",
+   "publicado": "2026-12-17T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-17-04",
+   "titulo": "Dólar abre la jornada en S/ 3,47 tras mostrar resiliencia frente a tendencias globales",
+   "resumen": "El tipo de cambio inició la jornada cotizando en S/ 3,472, reflejando la estabilidad del sol peruano a pesar del fortalecimiento del dólar a nivel internacional. Este comportamiento favorable se sustenta en la recuperación del precio del cobre, aunque persisten riesgos externos por posibles alzas de tasas en Estados Unidos.",
+   "categorias": [
+    "politica_monetaria",
+    "mercado"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "dolar",
+    "tipo de cambio",
+    "mercado cambiario",
+    "sol"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-abre-este-miercoles-16-de-diciembre-en-s347-moneda-internacional-alcanza-su-mayor-nivel-desde-marzo-de-2025-l-ultimas-noticia/",
+   "publicado": "2026-12-16T15:31:32+00:00"
+  }
+ ],
+ "fecha": "2026-12-17",
+ "generado": "2026-12-17 07:00"
+}
