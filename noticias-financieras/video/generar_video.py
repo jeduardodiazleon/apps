@@ -80,10 +80,7 @@ def montar_escena(e, carpeta: Path, adelanto: float, cola: float) -> Path:
     entradas = []
     for i in range(n):
         entradas += ["-i", carpeta / f"{e['escena']}_{i}.wav"]
-    # Compuerta suave: apaga la "cola" de eco entre palabras que el modelo copia del cuarto de la
-    # grabación de referencia (elegida a oído el 17/12/2026, muestra eco_2_compuerta_final).
-    compuerta = "agate=threshold=0.025:ratio=4:attack=3:release=70:range=0.1,"
-    recorte = (compuerta + "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+    recorte = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     f = "".join(f"[{i}:a]{recorte},apad=pad_dur={PAUSA}[a{i}];" for i in range(n))
     # La voz (frases + pausas) se acelera a VELOCIDAD sin cambiar el tono; la música de entrada/salida no se toca
