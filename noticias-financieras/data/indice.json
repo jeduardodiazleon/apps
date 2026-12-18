@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17 07:00",
+ "actualizado": "2026-12-18 07:01",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,15 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-18",
+   "n": 1,
+   "panorama": "Caja Los Andes ha aprobado su importante conversión a entidad bancaria. Próximamente, la institución formalizará esta solicitud ante la Superintendencia de Banca, Seguros y AFP (SBS) para consolidar su nueva etapa en el sistema financiero peruano.",
+   "categorias": [
+    "microfinanzas",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-17",
    "n": 4,
