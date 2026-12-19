@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18 07:01",
+ "actualizado": "2026-12-19 07:01",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,18 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-19",
+   "n": 7,
+   "panorama": "El Gobierno transfirió S/ 176 millones para créditos a MYPE afectadas por El Niño y el BCRP advirtió que podría subir su tasa si la inflación lo amerita. En tanto, las tarjetas de crédito crecieron 9,5% y el tipo de cambio cerró en S/ 3,47 por expectativas externas.",
+   "categorias": [
+    "credito",
+    "inclusion",
+    "internacional",
+    "politica_monetaria",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-18",
    "n": 1,

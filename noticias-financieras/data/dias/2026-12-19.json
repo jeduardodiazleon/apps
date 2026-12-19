@@ -1,0 +1,142 @@
+{
+ "panorama": "El Gobierno transfirió S/ 176 millones para créditos a MYPE afectadas por El Niño y el BCRP advirtió que podría subir su tasa si la inflación lo amerita. En tanto, las tarjetas de crédito crecieron 9,5% y el tipo de cambio cerró en S/ 3,47 por expectativas externas.",
+ "noticias": [
+  {
+   "id": "2026-12-19-01",
+   "titulo": "Gobierno transfiere S/ 176 millones a fondos para facilitar créditos a MYPE afectadas por El Niño",
+   "resumen": "El Ejecutivo autorizó la transferencia excepcional de S/ 176 millones destinados al Fondo CRECER y a FEDETUR mediante el Decreto de Urgencia N.º 024-2026. La medida busca otorgar garantías y coberturas financieras para respaldar nuevos préstamos y reprogramaciones de micro y pequeñas empresas ante la emergencia climática.",
+   "categorias": [
+    "credito",
+    "regulacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 5,
+   "etiquetas": [
+    "MYPE",
+    "Fondo CRECER",
+    "El Niño",
+    "financiamiento"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/gobierno-transfiere-s-176-millones-a-fondos-para-facilitar-creditos-a-mype-afectadas-por-el-nino-ultimas-noticia/",
+   "publicado": "2026-12-19T00:30:00+00:00"
+  },
+  {
+   "id": "2026-12-19-02",
+   "titulo": "BCRP advierte que no vacilará en subir la tasa de interés si la inflación lo amerita",
+   "resumen": "El Banco Central de Reserva proyecta que la inflación cerrará el año en 6,8% debido a choques de oferta por El Niño. El presidente del ente emisor señaló que la tasa de referencia podría ajustarse si persisten las presiones inflacionarias sobre alimentos y energía.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "inflacion",
+    "tasa de interes",
+    "BCRP",
+    "Julio Velarde"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/julio-velarde-sobre-inflacion-no-vacilaremos-en-subir-la-tasa-de-interes-si-fuera-necesario-bcr-noticia/",
+   "publicado": "2026-12-19T01:05:00+00:00"
+  },
+  {
+   "id": "2026-12-19-03",
+   "titulo": "SBS advierte que la región Oriente concentra los mayores porcentajes de deudores excluidos",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP alertó que más del 48% de las personas bancarizadas en Loreto, Ucayali y San Martín dejaron de registrar obligaciones crediticias por más de doce meses con calificación negativa. Este fenómeno responde a factores estructurales como menor cobertura financiera, escasez de canales y mayores niveles de pobreza.",
+   "categorias": [
+    "credito",
+    "inclusion"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "bancarizacion",
+    "deudores",
+    "Oriente",
+    "morosidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/donde-hay-mas-personas-que-dejan-el-sistema-financiero-sbs-alerta-sobre-tres-regiones-noticia/",
+   "publicado": "2026-12-19T10:10:00+00:00"
+  },
+  {
+   "id": "2026-12-19-04",
+   "titulo": "Designan a Erick Lahura Serrano como nuevo presidente ejecutivo del Banco de la Nación",
+   "resumen": "El Gobierno dio por concluida la gestión de Germán Boza Pró al frente del Banco de la Nación y encargó temporalmente la presidencia ejecutiva a Erick Lahura Serrano. El nuevo funcionario cuenta con amplia trayectoria en el sector público, habiendo ocupado el viceministerio de Hacienda y cargos directivos en el BCRP y la Sunat.",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "Banco de la Nación",
+    "directorio",
+    "MEF",
+    "nombramiento"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/peru/politica/cambian-al-presidente-del-banco-de-la-nacion-noticia/",
+   "publicado": "2026-12-18T21:41:20+00:00"
+  },
+  {
+   "id": "2026-12-19-05",
+   "titulo": "Financiamiento con tarjetas de crédito en el Perú creció 9,5% en el último año",
+   "resumen": "El financiamiento mediante tarjetas de crédito aumentó 9,5% anual, impulsado por las compras de fin de año. Especialistas advierten sobre el riesgo de usar el pago mínimo, práctica que prolonga las deudas y encarece el costo financiero debido al acumulado de intereses.",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "tarjetas de credito",
+    "deudas",
+    "consumo",
+    "financiamiento"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/18/el-error-que-encarece-tus-deudas-de-diciembre-y-los-cinco-pasos-para-no-repetirlo-en-2027/",
+   "publicado": "2026-12-18T16:42:30+00:00"
+  },
+  {
+   "id": "2026-12-19-06",
+   "titulo": "Tipo de cambio cierra la semana en S/ 3,47 por mayores expectativas de tasas en EE. UU.",
+   "resumen": "El precio del dólar cerró en S/ 3,477 en el mercado cambiario local, registrando un alza de 0,20% impulsado por el fortalecimiento global de la divisa y expectativas de mayores tasas en Estados Unidos. Este contexto internacional, junto con la caída de metales, ejerce presión sobre el sol peruano.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "dolar",
+    "tipo de cambio",
+    "mercado cambiario",
+    "BCRP"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-cierra-la-semana-en-s347-ante-mayores-expectativas-de-un-alza-de-tasas-en-estados-unidos-l-ultimas-noticia/",
+   "publicado": "2026-12-18T21:45:45+00:00"
+  },
+  {
+   "id": "2026-12-19-07",
+   "titulo": "Fonavi autoriza devolución del Reintegro 6 por S/ 168 millones en el Banco de la Nación",
+   "resumen": "La Comisión Ad Hoc autorizó la entrega de fondos para el sexto grupo de reintegro destinado a exafiliados. La medida beneficiará a más de 50 mil personas mediante un monto total superior a los S/ 168 millones. Los pagos se realizarán a través de las oficinas autorizadas del Banco de la Nación según el padrón oficial.",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "Fonavi",
+    "Banco de la Nación",
+    "devolución"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/16/fonavi-link-del-reintegro-6-para-consultar-con-dni-si-cobras-en-el-banco-de-la-nacion-se-activa-hoy/",
+   "publicado": "2026-12-18T14:02:13+00:00"
+  }
+ ],
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 07:01"
+}
