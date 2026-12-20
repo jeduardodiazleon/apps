@@ -1,14 +1,12 @@
 {
- "fecha_hora": "2026-12-20 12:00",
+ "fecha_hora": "2026-12-20 13:00",
  "fallidas": [
-  "CambiaFX",
   "Cambio Mundial",
   "Cocos y Lucas",
   "Dolarex"
  ],
  "detalle": {
-  "CambiaFX": "título='Un momento…' texto='cambiafx.pe Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se muestra mi' | HTTP 200, 14160 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5310 bytes",
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5323 bytes",
   "Dolarex": "título='Dolarex | Compra o Vende tus dólares con una atención personalizada.' texto='Nosotros Ayuda Iniciar Sesión Regístrate Compra o Vende tus dólares con una atención personalizada. Estimado usuario En este momento nos encontramos fuera de nu' | HTTP 200, 7234 bytes",
   "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached The connection was reset. Try: Checking the connection Checking the proxy and the firewall ERR_CONNECTION_RESET Reload Details' | HTTP error ConnectionError"
  }
