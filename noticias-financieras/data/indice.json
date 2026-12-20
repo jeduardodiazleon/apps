@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 07:01",
+ "actualizado": "2026-12-20 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,17 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-20",
+   "n": 4,
+   "panorama": "El impacto del fenómeno El Niño generará una alta inflación y reducirá el crecimiento del PBI peruano, a pesar de la estabilidad mostrada por el sol frente al dólar. Adicionalmente, las recientes fallas en los sistemas de pago afectaron negativamente a los comercios durante la campaña navideña.",
+   "categorias": [
+    "innovacion",
+    "internacional",
+    "pagos",
+    "politica_monetaria"
+   ]
+  },
   {
    "fecha": "2026-12-19",
    "n": 7,

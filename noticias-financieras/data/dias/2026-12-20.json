@@ -1,0 +1,85 @@
+{
+ "panorama": "El impacto del fenómeno El Niño generará una alta inflación y reducirá el crecimiento del PBI peruano, a pesar de la estabilidad mostrada por el sol frente al dólar. Adicionalmente, las recientes fallas en los sistemas de pago afectaron negativamente a los comercios durante la campaña navideña.",
+ "noticias": [
+  {
+   "id": "2026-12-20-01",
+   "titulo": "El Niño restaría hasta 2,3 puntos porcentuales al crecimiento del PBI en 2026 y 2027",
+   "resumen": "El Banco Central de Reserva del Perú elevó su proyección sobre el impacto negativo del fenómeno de El Niño en la economía nacional. El ente emisor estima que el choque climático restará 1,1 puntos porcentuales al PBI este año y 1,2 puntos el próximo. Esta revisión refleja un escenario más adverso que podría limitar el dinamismo macroeconómico general.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "PBI",
+    "El Niño",
+    "BCRP",
+    "crecimiento"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/el-nino-extraordinario-le-restaria-23-puntos-al-crecimiento-del-peru-en-2026-y-2027-segun-el-bcrp-noticia/",
+   "publicado": "2026-12-20T03:52:00+00:00"
+  },
+  {
+   "id": "2026-12-20-02",
+   "titulo": "Inflación anual alcanzaría el 6,8% este año debido a presiones climáticas",
+   "resumen": "El Banco Central de Reserva del Perú proyecta que la inflación cierre el año en 6,8%, la tasa más alta desde 2022, impulsada por el encarecimiento de alimentos a causa de El Niño. Pese a este incremento temporal, el presidente del BCRP indicó que las expectativas a 24 meses se mantienen dentro del rango meta y advirtió que no dudarán en subir la tasa de referencia si fuese necesario.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "inflación",
+    "BCRP",
+    "tasa de interés",
+    "precios"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/inflacion-en-peru-se-cerraria-el-ano-con-la-mayor-subida-de-precios-desde-el-2022-segun-el-bcrp-noticia/",
+   "publicado": "2026-12-19T16:32:00+00:00"
+  },
+  {
+   "id": "2026-12-20-03",
+   "titulo": "El sol peruano muestra estabilidad y menor depreciación frente a la volatilidad del dólar",
+   "resumen": "El presidente del BCRP destacó que el tipo de cambio en el Perú ha mantenido estabilidad frente a la fuerte valorización global del dólar en los últimos años. El sol se ha depreciado de manera moderada, respaldado por un superávit comercial favorable y el desempeño de las exportaciones mineras que amortiguan los mercados internacionales.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "tipo de cambio",
+    "dólar",
+    "sol",
+    "BCRP"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/19/julio-velarde-destaca-al-sol-peruano-se-deprecio-menos-en-la-region-frente-a-la-volatilidad-del-dolar/",
+   "publicado": "2026-12-19T16:09:41+00:00"
+  },
+  {
+   "id": "2026-12-20-04",
+   "titulo": "Fallas en sistemas de pago generan pérdidas para negocios en campaña navideña",
+   "resumen": "La alta demanda en la campaña navideña exige una mayor robustez en los sistemas de pago de los comercios para evitar transacciones rechazadas y ventas perdidas. Especialistas señalan que contar con infraestructura capaz de procesar un mayor volumen de operaciones, confirmar pagos en segundos y asegurar desembolsos puntuales es clave para los negocios.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "Fintech",
+   "importancia": 3,
+   "etiquetas": [
+    "medios de pago",
+    "comercio",
+    "navidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/compras-navidenas-cuanto-pueden-perder-los-negocios-por-fallas-en-sus-sistemas-de-pago-noticia/",
+   "publicado": "2026-12-20T09:58:00+00:00"
+  }
+ ],
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 07:00"
+}
