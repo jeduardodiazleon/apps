@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 07:00",
+ "actualizado": "2026-12-21 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,17 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-21",
+   "n": 3,
+   "panorama": "Ante el fin de la libre disposición, los trabajadores peruanos aceleran el retiro de sus CTS, mientras que los fondos mutuos superaron los S/ 65,650 millones en noviembre. Paralelamente, la SBS propuso que los gestores de inversiones en las AFP deban contar con al menos cinco años de experiencia.",
+   "categorias": [
+    "fondeo",
+    "mercado",
+    "pensiones_seguros",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-20",
    "n": 4,

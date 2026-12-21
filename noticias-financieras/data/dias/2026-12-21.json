@@ -1,0 +1,66 @@
+{
+ "panorama": "Ante el fin de la libre disposición, los trabajadores peruanos aceleran el retiro de sus CTS, mientras que los fondos mutuos superaron los S/ 65,650 millones en noviembre. Paralelamente, la SBS propuso que los gestores de inversiones en las AFP deban contar con al menos cinco años de experiencia.",
+ "noticias": [
+  {
+   "id": "2026-12-21-01",
+   "titulo": "Trabajadores aceleran retiros de CTS ante el fin de la libre disposición",
+   "resumen": "Los depósitos de Compensación por Tiempo de Servicios registran un fuerte movimiento en diciembre debido a que los trabajadores buscan retirar sus fondos. Esta facilidad de libre disposición llega a su término tras un quinquenio, dando paso a restricciones normativas para proteger estos ahorros laborales.",
+   "categorias": [
+    "fondeo",
+    "regulacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "CTS",
+    "retiros",
+    "liquidez",
+    "ahorro"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/cts-personas-aceleran-retiros-antes-de-candado-en-2027-a-quienes-se-restringira-noticia/",
+   "publicado": "2026-12-21T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-21-02",
+   "titulo": "SBS propone exigir cinco años de experiencia a gestores de inversiones en AFP",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP planteó elevar los requisitos de experiencia profesional a cinco años para el personal que gestiona inversiones de fondos de pensiones. La medida busca asegurar perfiles especializados con capacidad para manejar riesgos y valorizaciones en mercados complejos y globales.",
+   "categorias": [
+    "regulacion",
+    "pensiones_seguros"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "inversiones",
+    "experiencia",
+    "fondos",
+    "pensiones"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/afp-y-bancos-exigiran-5-anos-de-experiencia-a-los-que-gestionen-inversiones-desde-cuando-noticia/",
+   "publicado": "2026-12-21T10:10:00+00:00"
+  },
+  {
+   "id": "2026-12-21-03",
+   "titulo": "Fondos mutuos en Perú superan los S/ 65 650 millones al cierre de noviembre",
+   "resumen": "El patrimonio administrado por los fondos mutuos alcanzó los S/ 65 650 millones en noviembre, registrando un incremento interanual del 14%. La cantidad de partícipes creció un 8,87% hasta superar las 525 mil personas, en una industria que ofreció 234 fondos disponibles a pesar de la volatilidad financiera internacional.",
+   "categorias": [
+    "mercado",
+    "fondeo"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "fondos mutuos",
+    "patrimonio",
+    "inversionistas"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/20/fondos-mutuos-muestran-resiliencia-y-superan-los-s-65650-millones-al-cierre-de-noviembre/",
+   "publicado": "2026-12-20T16:51:00+00:00"
+  }
+ ],
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 07:00"
+}
