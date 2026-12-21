@@ -1,13 +1,11 @@
 {
- "fecha_hora": "2026-12-21 09:00",
+ "fecha_hora": "2026-12-21 10:00",
  "fallidas": [
   "Cambio Mundial",
-  "Cocos y Lucas",
-  "Firbid"
+  "Cocos y Lucas"
  ],
  "detalle": {
-  "Firbid": "título='FIRBID | Plataforma empresarial de cambio de dólares' texto='Nosotros Blog Ingresar Regístrate El tipo de cambio siempre es mejor cuando hay competencia. En FIRBID, el tipo de cambio no lo define una sola entidad. Lo defi' | HTTP 200, 325697 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5306 bytes",
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5309 bytes",
   "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error SSLError"
  }
 }
