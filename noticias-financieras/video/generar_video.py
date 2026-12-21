@@ -5,7 +5,9 @@
 Sin fecha usa el último día publicado en data/indice.json.
 Necesita: ffmpeg (con rubberband), la fuente Inter, y la muestra de voz en VOZ_REF
 (por defecto noticias-financieras/video/voz_ref.wav, que no se guarda en el repo: el flujo
-la descifra desde voz_ref.wav.gpg con el secreto VOZ_CLAVE).
+la descifra desde voz_ref.wav.gpg con el secreto VOZ_CLAVE). Opcional: VOZ_ACENTO, otra
+muestra de la que se toma solo la pronunciación (acento y entonación); de VOZ_REF se toma
+entonces solo el sonido (timbre, sin eco). Se descifra desde voz_acento.wav.gpg.
 Salidas: AAAA-MM-DD.mp4, guion.json y descripcion_youtube.txt
 """
 
@@ -47,7 +49,24 @@ def duracion(p) -> float:
                                           "-of", "csv=p=0", str(p)]))
 
 
-def narrar(escenas, ref, carpeta: Path):
+def preparar_voz(modelo, ref, acento=None):
+    """Chatterbox usa los primeros 6 s de la muestra para la pronunciación (parte T3: acento,
+    entonación) y los primeros 10 s para el sonido (parte S3Gen: timbre y acústica del cuarto).
+    Con `acento`, la pronunciación sale de esa muestra y el sonido de `ref`. Elegido a oído el
+    21/12/2026: acento del fragmento "Yape… calle" del 16/12 (menos argentino) + sonido del
+    fragmento más seco del 21/12 (sin eco)."""
+    from chatterbox.mtl_tts import Conditionals
+    if acento:
+        modelo.prepare_conditionals(str(acento), exaggeration=0.5)
+        t3 = modelo.conds.t3
+        modelo.prepare_conditionals(str(ref), exaggeration=0.5)
+        modelo.conds = Conditionals(t3, modelo.conds.gen)
+        print(f"  Voz mixta: pronunciación de {Path(acento).name}, sonido de {Path(ref).name}")
+    else:
+        modelo.prepare_conditionals(str(ref), exaggeration=0.5)
+
+
+def narrar(escenas, ref, carpeta: Path, acento=None):
     import torch
     import torchaudio
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
@@ -55,6 +74,7 @@ def narrar(escenas, ref, carpeta: Path):
     t0 = time.time()
     modelo = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     print(f"  Modelo de voz cargado ({time.time() - t0:.0f} s)")
+    preparar_voz(modelo, ref, acento)
     for e in escenas:
         for i, frase in enumerate(e["frases"]):
             salida = carpeta / f"{e['escena']}_{i}.wav"
@@ -62,8 +82,7 @@ def narrar(escenas, ref, carpeta: Path):
             mejor = None
             for intento in range(3):
                 torch.manual_seed(7 + intento * 4)
-                w = modelo.generate(frase, language_id="es", audio_prompt_path=str(ref),
-                                    exaggeration=0.5, cfg_weight=0.5)
+                w = modelo.generate(frase, language_id="es", exaggeration=0.5, cfg_weight=0.5)
                 d = w.shape[-1] / modelo.sr
                 ok = 0.55 * esperado <= d <= 1.8 * esperado + 1
                 if mejor is None or abs(d - esperado) < abs(mejor[1] - esperado):
@@ -135,6 +154,9 @@ def main():
     ref = Path(os.environ.get("VOZ_REF", AQUI / "voz_ref.wav"))
     if not ref.exists():
         sys.exit(f"Falta la muestra de voz {ref}")
+    acento = os.environ.get("VOZ_ACENTO") or None
+    if acento and not Path(acento).exists():
+        sys.exit(f"Falta la muestra de acento {acento}")
     dia = json.loads((DATA / "dias" / f"{fecha}.json").read_text())
     print(f"Video de {fecha}: {len(dia['noticias'])} noticias en el día")
 
@@ -146,7 +168,7 @@ def main():
 
     trabajo = Path(tempfile.mkdtemp(prefix="pulso_"))
     print("2/5 Narración (lo más lento)")
-    narrar(g["escenas"], ref, trabajo)
+    narrar(g["escenas"], ref, trabajo, acento)
 
     print("3/5 Audio")
     ultimo = len(g["escenas"]) - 1

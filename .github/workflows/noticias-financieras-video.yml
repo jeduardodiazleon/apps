@@ -90,6 +90,12 @@ jobs:
           printf '%s' "$VOZ_CLAVE" > "$RUNNER_TEMP/clave"
           gpg --batch --quiet --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
               -d noticias-financieras/video/voz_ref.wav.gpg > "$RUNNER_TEMP/voz_ref.wav"
+          # Muestra opcional de pronunciación (acento); si existe, de voz_ref solo se usa el sonido
+          if [ -f noticias-financieras/video/voz_acento.wav.gpg ]; then
+            gpg --batch --quiet --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
+                -d noticias-financieras/video/voz_acento.wav.gpg > "$RUNNER_TEMP/voz_acento.wav"
+            echo "VOZ_ACENTO=$RUNNER_TEMP/voz_acento.wav" >> "$GITHUB_ENV"
+          fi
           rm "$RUNNER_TEMP/clave"
 
       - name: Generar el video
@@ -106,8 +112,8 @@ jobs:
           gh release delete "video-$F" --yes --cleanup-tag 2>/dev/null || true
           gh release create "video-$F" "salida_video/$F.mp4" salida_video/descripcion_youtube.txt salida_video/guion.json \
             --title "Video Pulso Financiero $F" --notes-file salida_video/descripcion_youtube.txt
-          rm -f "$RUNNER_TEMP/voz_ref.wav"
+          rm -f "$RUNNER_TEMP/voz_ref.wav" "$RUNNER_TEMP/voz_acento.wav"
 
       - name: Borrar la muestra de voz descifrada
         if: always()
-        run: rm -f "$RUNNER_TEMP/voz_ref.wav"
+        run: rm -f "$RUNNER_TEMP/voz_ref.wav" "$RUNNER_TEMP/voz_acento.wav"

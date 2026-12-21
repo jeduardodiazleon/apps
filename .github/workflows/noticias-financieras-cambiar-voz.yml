@@ -1,8 +1,9 @@
 name: "Pulso Financiero: cambiar muestra de voz"
 
-# Solo a mano. Toma voz_ref.wav del borrador de versión "borrador-voz" (los borradores no son
-# públicos), lo cifra con el secreto VOZ_CLAVE, reemplaza noticias-financieras/video/voz_ref.wav.gpg
-# y borra el borrador. Así la muestra nueva nunca queda sin cifrar en el repositorio.
+# Solo a mano. Toma del borrador de versión "borrador-voz" (los borradores no son públicos)
+# los archivos voz_ref.wav (sonido) y/o voz_acento.wav (pronunciación), los cifra con el secreto
+# VOZ_CLAVE, reemplaza los .gpg de noticias-financieras/video/ y borra el borrador.
+# Así las muestras nunca quedan sin cifrar en el repositorio.
 on:
   workflow_dispatch:
 
@@ -25,33 +26,35 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
 
-      - name: Descargar la muestra del borrador
-        run: |
-          REL=$(gh api "repos/$REPO/releases?per_page=50" --jq '.[] | select(.draft and .name == "borrador-voz") | .id' | head -n1)
-          if [ -z "$REL" ]; then echo "::error::No hay borrador 'borrador-voz'"; exit 1; fi
-          echo "REL=$REL" >> "$GITHUB_ENV"
-          ASSET=$(gh api "repos/$REPO/releases/$REL/assets" --jq '.[] | select(.name | ascii_downcase | endswith(".wav")) | .id' | head -n1)
-          if [ -z "$ASSET" ]; then echo "::error::El borrador no tiene ningún archivo .wav adjunto"; exit 1; fi
-          gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$ASSET" > "$RUNNER_TEMP/voz_ref.wav"
-          python3 -c "import wave,sys; w=wave.open(sys.argv[1]); d=w.getnframes()/w.getframerate(); print(f'{d:.1f} s, {w.getframerate()} Hz'); assert 5 <= d <= 30" "$RUNNER_TEMP/voz_ref.wav"
-
-      - name: Cifrar y comprobar
+      - name: Descargar, cifrar y comprobar
         env:
           VOZ_CLAVE: ${{ secrets.VOZ_CLAVE }}
         run: |
           if [ -z "$VOZ_CLAVE" ]; then echo "::error::Falta el secreto VOZ_CLAVE"; exit 1; fi
+          REL=$(gh api "repos/$REPO/releases?per_page=50" --jq '.[] | select(.draft and .name == "borrador-voz") | .id' | head -n1)
+          if [ -z "$REL" ]; then echo "::error::No hay borrador 'borrador-voz'"; exit 1; fi
+          echo "REL=$REL" >> "$GITHUB_ENV"
           printf '%s' "$VOZ_CLAVE" > "$RUNNER_TEMP/clave"
-          gpg --batch --quiet --yes --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
-              --symmetric --cipher-algo AES256 -o noticias-financieras/video/voz_ref.wav.gpg "$RUNNER_TEMP/voz_ref.wav"
-          gpg --batch --quiet --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
-              -d noticias-financieras/video/voz_ref.wav.gpg | cmp - "$RUNNER_TEMP/voz_ref.wav"
-          rm -f "$RUNNER_TEMP/clave" "$RUNNER_TEMP/voz_ref.wav"
+          N=0
+          for NOMBRE in voz_ref voz_acento; do
+            ASSET=$(gh api "repos/$REPO/releases/$REL/assets" --jq ".[] | select(.name == \"$NOMBRE.wav\") | .id")
+            [ -z "$ASSET" ] && continue
+            W="$RUNNER_TEMP/$NOMBRE.wav"
+            gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$ASSET" > "$W"
+            python3 -c "import wave,sys; w=wave.open(sys.argv[1]); d=w.getnframes()/w.getframerate(); print(f'{sys.argv[1]}: {d:.1f} s, {w.getframerate()} Hz'); assert 5 <= d <= 30" "$W"
+            G=noticias-financieras/video/$NOMBRE.wav.gpg
+            gpg --batch --quiet --yes --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" \
+                --symmetric --cipher-algo AES256 -o "$G" "$W"
+            gpg --batch --quiet --pinentry-mode loopback --passphrase-file "$RUNNER_TEMP/clave" -d "$G" | cmp - "$W"
+            git add "$G"
+            N=$((N + 1))
+          done
+          if [ "$N" = 0 ]; then echo "::error::El borrador no tiene voz_ref.wav ni voz_acento.wav"; exit 1; fi
 
       - name: Guardar en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add noticias-financieras/video/voz_ref.wav.gpg
           git commit -m "Video: nueva muestra de voz de referencia"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
 
@@ -60,4 +63,4 @@ jobs:
 
       - name: Limpiar
         if: always()
-        run: rm -f "$RUNNER_TEMP/voz_ref.wav" "$RUNNER_TEMP/clave"
+        run: rm -f "$RUNNER_TEMP"/voz_*.wav "$RUNNER_TEMP/clave"
