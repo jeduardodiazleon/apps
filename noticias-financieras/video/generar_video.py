@@ -12,6 +12,7 @@ Salidas: AAAA-MM-DD.mp4, guion.json y descripcion_youtube.txt
 """
 
 import json
+import math
 import os
 import shutil
 import subprocess
@@ -36,7 +37,7 @@ TONO = 2 ** (-2 / 12)       # 2 semitonos más grave (el tono que eligió el aut
 INTRO_MUSICA = 3.0          # segundos de música sola al inicio
 COLA_MUSICA = 3.0           # segundos de música al final
 PAUSA = 0.35                # silencio entre frases
-VELOCIDAD = float(os.environ.get("VIDEO_VELOCIDAD", "1.2"))  # velocidad de la voz (1.2 = 20% más rápida, mismo tono)
+VELOCIDAD = float(os.environ.get("VIDEO_VELOCIDAD", "1.2"))  # velocidad de la voz (1.2 = 20% más rápida); con SoX
 FPS = 30
 
 
@@ -102,12 +103,31 @@ def montar_escena(e, carpeta: Path, adelanto: float, cola: float) -> Path:
     recorte = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     f = "".join(f"[{i}:a]{recorte},apad=pad_dur={PAUSA}[a{i}];" for i in range(n))
-    # La voz (frases + pausas) se acelera a VELOCIDAD sin cambiar el tono; la música de entrada/salida no se toca
-    tempo = f",rubberband=tempo={VELOCIDAD:.3f}:pitchq=quality" if abs(VELOCIDAD - 1) > 1e-3 else ""
-    f += "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1{tempo},adelay={int(adelanto * 1000)}:all=1,apad=pad_dur={cola}[o]"
+    f += "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1[o]"
+    cruda = carpeta / f"esc_{e['escena']}_cruda.wav"
+    ff(*entradas, "-filter_complex", f, "-map", "[o]", "-ar", 24000, "-ac", 1, cruda)
+    # Velocidad y tono en un solo paso con SoX ("tempo -s" está pensado para voz). Elegido a oído el
+    # 22/12/2026: rubberband (dos pasadas) y loudnorm dinámico añadían un sonido de eco.
+    lista = cruda.with_name(cruda.stem + "_sox.wav")
+    efectos = ["gain", "-3"]  # margen para que el cambio de tono no recorte picos (el volumen final lo repone)
+    if abs(VELOCIDAD - 1) > 1e-3:
+        efectos += ["tempo", "-s", f"{VELOCIDAD:.3f}"]
+    if abs(TONO - 1) > 1e-3:
+        efectos += ["pitch", f"{1200 * math.log2(TONO):.0f}"]
+    subprocess.run(["sox", "-V1", str(cruda), str(lista), *efectos], check=True)
     salida = carpeta / f"esc_{e['escena']}.wav"
-    ff(*entradas, "-filter_complex", f, "-map", "[o]", "-ar", 24000, "-ac", 1, salida)
+    ff("-i", lista, "-af", f"adelay={int(adelanto * 1000)}:all=1,apad=pad_dur={cola}", "-ar", 24000, "-ac", 1, salida)
     return salida
+
+
+def volumen_parejo(entrada: Path, salida: Path, objetivo=-16.0, *extra):
+    """Lleva la voz a `objetivo` LUFS con una ganancia fija y un limitador solo para picos.
+    No usa loudnorm de una pasada: en modo dinámico comprime y sube las colas, y suena a eco."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(entrada), "-af", "ebur128=framelog=quiet",
+                        "-f", "null", "-"], capture_output=True, text=True).stderr
+    medido = float(r.rsplit("I:", 1)[1].split("LUFS")[0])
+    ff("-i", entrada, "-af", f"volume={objetivo - medido:.2f}dB,alimiter=limit=0.89:attack=5:release=50:level=disabled",
+       *extra, salida)
 
 
 def mezclar(voz: Path, total: float, ultima_voz: float, salida: Path):
@@ -180,8 +200,9 @@ def main():
     lista = trabajo / "audio.txt"
     lista.write_text("".join(f"file '{p}'\n" for p in piezas))
     voz = trabajo / "voz.wav"
-    ff("-f", "concat", "-safe", 0, "-i", lista, "-af",
-       f"rubberband=pitch={TONO:.4f}:formant=preserved,loudnorm=I=-16:TP=-1.5", "-ar", 48000, "-ac", 2, voz)
+    unida = trabajo / "voz_unida.wav"
+    ff("-f", "concat", "-safe", 0, "-i", lista, "-c", "copy", unida)
+    volumen_parejo(unida, voz, -16.0, "-ar", 48000, "-ac", 2)
     total = sum(duraciones)
     mezcla = trabajo / "mezcla.wav"
     mezclar(voz, total, total - COLA_MUSICA - 0.6, mezcla)

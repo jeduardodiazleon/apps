@@ -59,7 +59,7 @@ jobs:
         if: steps.fecha.outputs.hacer == 'si'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-inter gnupg > /dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-inter gnupg sox > /dev/null
 
       - uses: actions/setup-python@v6
         if: steps.fecha.outputs.hacer == 'si'
