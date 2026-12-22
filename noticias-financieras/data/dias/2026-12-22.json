@@ -1,0 +1,94 @@
+{
+ "panorama": "El BCRP evaluaría subir su tasa clave ante presiones de El Niño, mientras el dólar cierra al alza en S/ 3,484. Por otro lado, Interbank enfrenta investigaciones de la SBS e Indecopi y Credicorp destaca optimismo por mayor estabilidad.",
+ "noticias": [
+  {
+   "id": "2026-12-22-01",
+   "titulo": "BCRP evaluaría subir su tasa clave al 4,75% ante presiones inflacionarias por El Niño",
+   "resumen": "El Banco Central de Reserva del Perú podría incrementar su tasa de referencia en el primer bimestre si la inflación supera el 7% interanual debido al fenómeno de El Niño. Aunque la demanda interna crece un 6%, la inflación subyacente se mantiene en el rango esperado. La medida busca reafirmar el compromiso de la autoridad monetaria con la estabilidad de precios.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "BCRP",
+    "tasa de referencia",
+    "inflación",
+    "El Niño"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bcrp-subiria-su-tasa-clave-una-vez-mas-la-economia-peruana-se-sobrecalienta-noticia/",
+   "publicado": "2026-12-22T10:45:00+00:00"
+  },
+  {
+   "id": "2026-12-22-02",
+   "titulo": "Interbank enfrenta investigaciones y exigencias de SBS e Indecopi por fallas",
+   "resumen": "Interbank sufrió la suspensión temporal de sus servicios digitales y cajeros por problemas operativos y trabajos preventivos. Tras estos hechos, la SBS solicitó explicaciones al banco, mientras que Indecopi inició una investigación preliminar por la interrupción y la falta de información oportuna, recordando antecedentes de sanciones.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Interbank",
+    "SBS",
+    "canales digitales",
+    "regulación"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/21/sbs-pide-explicaciones-a-interbank-tras-caida-de-sus-servicios-que-plazos-tienen-los-bancos-para-restablecer-sus-operaciones/",
+   "publicado": "2026-12-21T20:30:50+00:00",
+   "otras_fuentes": [
+    {
+     "fuente": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/21/interbank-que-paso-con-la-caida-de-sus-servicios-que-canales-siguen-afectados-y-cuando-volveran-a-operar/"
+    },
+    {
+     "fuente": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2026/12/21/indecopi-investiga-a-interbank-tras-caida-de-sus-servicios-y-advierte-posibles-sanciones-de-hasta-s-24-millones/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-03",
+   "titulo": "El dólar cierra al alza en S/ 3,484 impulsado por demanda local de divisas",
+   "resumen": "El tipo de cambio en el mercado peruano cerró en S/ 3,484, revirtiendo su caída inicial debido a una mayor presión de demanda local. El Banco Central intervino mediante la colocación de swaps cambiarios de venta para moderar la volatilidad.",
+   "categorias": [
+    "politica_monetaria",
+    "mercado"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "tipo de cambio",
+    "dólar",
+    "BCRP"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-revierte-su-caida-inicial-y-cierra-en-s348-pese-a-su-debilitamiento-internacional-l-ultimas-noticia/",
+   "publicado": "2026-12-21T22:20:23+00:00"
+  },
+  {
+   "id": "2026-12-22-04",
+   "titulo": "Credicorp destaca optimismo empresarial por mayor estabilidad política",
+   "resumen": "El presidente de Credicorp, Luis Romero, señaló que el empresariado peruano muestra mayor confianza debido a expectativas de estabilidad política. Indicó que la inversión privada crece a un ritmo de doble dígito y la demanda interna se sitúa en torno al 6%. Estas señales impulsan una perspectiva más favorable para el desarrollo económico del país.",
+   "categorias": [
+    "credito",
+    "internacional"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Credicorp",
+    "inversion privada",
+    "demanda interna"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/credicorp-luis-romero-belismelis-pongamos-como-objetivo-llegar-al-2040-con-0-de-pobreza-noticia/",
+   "publicado": "2026-12-21T12:12:01+00:00"
+  }
+ ],
+ "fecha": "2026-12-22",
+ "generado": "2026-12-22 07:01"
+}
