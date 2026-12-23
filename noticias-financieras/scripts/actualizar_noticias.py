@@ -249,6 +249,46 @@ Responde SOLO JSON: {{"grupos": [{{"ids": [0, 3], "titulo": "...", "resumen": ".
     return [x for k, x in enumerate(elegidas) if k not in quitar]
 
 
+def cifras_distintivas(t: str) -> set[float]:
+    """Cifras que identifican un hecho concreto: con decimales (3,491) o grandes (1 200), sin años
+    ni porcentajes redondos (un '100%' o '50%' aparece en muchos hechos distintos)."""
+    salida = set()
+    for m in re.finditer(r"\d+(?:[.,]\d+)?(\s*%)?", t):
+        s = m.group().replace("%", "").strip()
+        v = float(s.replace(",", "."))
+        if ("," in s or "." in s) and v > 0:
+            salida.add(round(v, 3))
+        elif v >= 100 and not m.group(1) and not 1900 <= v <= 2100:
+            salida.add(v)
+    return salida
+
+
+def unir_repetidas(elegidas: list[dict]) -> list[dict]:
+    """Respaldo sin IA de `fusionar`: une notas cuyos titulares comparten una cifra distintiva
+    (p. ej. 'Dólar cierra en S/ 3,4910' y 'Tipo de cambio sube a S/ 3,491') o casi todas sus palabras.
+    Gemini a veces no las agrupa (pasó el 23/12/2026)."""
+    def palabras(t):
+        return {w for w in normalizar(t).split() if len(w) > 3}
+    quitar = set()
+    orden = sorted(range(len(elegidas)), key=lambda k: -int(elegidas[k].get("importancia", 3) or 3))
+    for a_pos, a in enumerate(orden):
+        if a in quitar:
+            continue
+        ta = elegidas[a].get("titulo", "")
+        for b in orden[a_pos + 1:]:
+            if b in quitar:
+                continue
+            tb = elegidas[b].get("titulo", "")
+            pa, pb = palabras(ta), palabras(tb)
+            parecidas = pa and pb and len(pa & pb) / len(pa | pb) >= 0.6
+            if cifras_distintivas(ta) & cifras_distintivas(tb) or parecidas:
+                base = elegidas[a]
+                base["unir"] = list(base.get("unir") or []) + [elegidas[b].get("id")] + list(elegidas[b].get("unir") or [])
+                quitar.add(b)
+                print(f"  Unidas (respaldo): {ta[:60]} + {tb[:60]}")
+    return [x for k, x in enumerate(elegidas) if k not in quitar]
+
+
 def llamar_gemini(notas: list[dict]) -> dict:
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave:
@@ -271,6 +311,7 @@ def llamar_gemini(notas: list[dict]) -> dict:
     if not elegidas:
         sys.exit("Gemini no devolvió noticias en ninguna tanda.")
     elegidas = fusionar(elegidas, modelo, clave)
+    elegidas = unir_repetidas(elegidas)
     elegidas.sort(key=lambda x: -int(x.get("importancia", 3) or 3))
     elegidas = elegidas[:MAX_NOTICIAS]
     # Panorama del día a partir de lo elegido (petición corta)

@@ -153,26 +153,13 @@
    ],
    "fuente": "El Comercio",
    "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-a-cuanto-esta-el-dolar-este-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
-   "publicado": "2026-12-23T11:00:01+00:00"
-  },
-  {
-   "id": "2026-12-23-09",
-   "titulo": "Tipo de cambio sube a S/ 3,491 por mayor demanda de dólares en el mercado",
-   "resumen": "El tipo de cambio en el mercado local avanzó hasta los S/ 3,491 impulsado por una mayor demanda de divisas por parte de los agentes económicos. La sesión estuvo marcada por la cautela internacional ante indicadores de inflación en Estados Unidos y la atención local en los posibles efectos del Fenómeno El Niño.",
-   "categorias": [
-    "politica_monetaria",
-    "mercado"
-   ],
-   "entidad": "BCRP",
-   "importancia": 3,
-   "etiquetas": [
-    "dolar",
-    "tipo de cambio",
-    "mercado cambiario"
-   ],
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s349-impulsado-por-una-mayor-demanda-de-divisas-en-el-mercado-local-l-ultimas-noticia/",
-   "publicado": "2026-12-22T21:47:20+00:00"
+   "publicado": "2026-12-23T11:00:01+00:00",
+   "otras_fuentes": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s349-impulsado-por-una-mayor-demanda-de-divisas-en-el-mercado-local-l-ultimas-noticia/"
+    }
+   ]
   }
  ],
  "fecha": "2026-12-23",
