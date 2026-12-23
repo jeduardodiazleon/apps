@@ -1,0 +1,180 @@
+{
+ "panorama": "El sistema financiero peruano enfrenta desafíos operativos y de ciberseguridad, evidenciados en fallas bancarias, filtraciones de datos y la reactivación de canales digitales. Paralelamente, la inflación supera el rango meta y el BCRP impulsa el nuevo sistema TAPP, mientras el dólar cotiza alrededor de S/ 3,49.",
+ "noticias": [
+  {
+   "id": "2026-12-23-01",
+   "titulo": "Congreso cita al BCRP, SBS e Indecopi tras incidencias y fallas operativas en Interbank",
+   "resumen": "La Comisión de Economía del Congreso convocó a los titulares del BCRP, la SBS y el Indecopi a una sesión extraordinaria para fiscalizar las causas de la interrupción de servicios de Interbank y el Banco de la Nación. Las autoridades evaluarán la gestión de riesgos tecnológicos, cibernéticos y operacionales, así como las medidas para garantizar la continuidad y proteger los datos de los usuarios.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 5,
+   "etiquetas": [
+    "Interbank",
+    "riesgo operacional",
+    "continuidad",
+    "supervision"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/congreso-cita-al-bcrp-sbs-e-indecopi-para-informar-acciones-tras-incidencias-de-interbank-noticia/",
+   "publicado": "2026-12-22T22:12:00+00:00"
+  },
+  {
+   "id": "2026-12-23-02",
+   "titulo": "Banca y seguros lideran exposición de datos corporativos en la Dark Web",
+   "resumen": "Un estudio especializado posiciona a los sectores de banca y seguros como los más afectados por la filtración de información corporativa en la Dark Web. El uso masivo del teletrabajo y la propagación de programas maliciosos conocidos como infostealers impulsados por inteligencia artificial se han convertido en los principales vectores de riesgo tecnológico.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "ciberseguridad",
+    "Dark Web",
+    "banca",
+    "seguros"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/teletrabajo-como-punto-de-entrada-asi-roban-datos-de-empresas-y-cuanto-valen-en-dark-web-noticia/",
+   "publicado": "2026-12-23T10:00:00+00:00"
+  },
+  {
+   "id": "2026-12-23-03",
+   "titulo": "La inflación interanual supera el rango meta del BCR y estiman que excedería el 7% a inicios de 2027",
+   "resumen": "La inflación interanual superó el límite superior del rango meta del Banco Central y se proyecta que rebase el 7% en el primer trimestre de 2027. La dinámica responde a presiones de demanda interna y choques de oferta por factores externos. Esto es relevante porque exige evaluar ajustes en la tasa de referencia para contener el costo de vida.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "inflacion",
+    "tasa",
+    "BCRP"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/subir-o-no-subir-la-tasa-esa-es-la-cuestion-por-hugo-perea-opinion-bbva-research-bcr-noticia/",
+   "publicado": "2026-12-22T19:53:52+00:00"
+  },
+  {
+   "id": "2026-12-23-04",
+   "titulo": "BCR impulsa nuevo sistema de pagos digitales TAPP para intensificar competencia en el mercado",
+   "resumen": "El Banco Central de Reserva puso en marcha el piloto de TAPP, una nueva infraestructura de pagos digitales que operará hasta marzo con el fin de fomentar la competencia frente a las billeteras dominantes. Este sistema permitirá mayor libertad a los usuarios para operar desde distintas aplicaciones, introduciendo cambios estructurales en la iniciación de pagos y la interacción con los servicios financieros.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "pagos digitales",
+    "interoperabilidad",
+    "TAPP",
+    "billeteras"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/yape-perdera-la-corona-nuevo-sistema-de-pagos-tapp-del-bcrp-arranca-hoy-y-elevara-competencia-noticia/",
+   "publicado": "2026-12-23T10:10:00+00:00"
+  },
+  {
+   "id": "2026-12-23-05",
+   "titulo": "Banco de la Nación restablece el canal digital Págalo.pe tras incidente",
+   "resumen": "El Banco de la Nación anunció la reactivación de su plataforma Págalo.pe luego de superar una suspensión temporal causada por un incidente de ciberseguridad. La entidad confirmó que se completaron las verificaciones técnicas y de seguridad necesarias para que los ciudadanos vuelvan a realizar pagos de tasas y servicios públicos.",
+   "categorias": [
+    "innovacion",
+    "pagos"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "Pagalo.pe",
+    "Banco de la Nacion",
+    "ciberseguridad"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/banco-de-la-nacion-anuncia-restablecimiento-del-canal-pagalope-l-ultimas-noticia/",
+   "publicado": "2026-12-22T14:51:53+00:00"
+  },
+  {
+   "id": "2026-12-23-06",
+   "titulo": "Izipay proyecta impacto del Fenómeno El Niño en comercios y alista expansión",
+   "resumen": "La procesadora de pagos Izipay estimó que el Fenómeno El Niño podría afectar al 30% de sus comercios afiliados en el norte del país, tras cerrar un año con crecimientos de 20% en comercios y 17% en transacciones. Asimismo, la empresa prepara su ingreso al procesamiento de pagos para bancos, cajas y fintech.",
+   "categorias": [
+    "innovacion",
+    "pagos"
+   ],
+   "entidad": "Fintech",
+   "importancia": 4,
+   "etiquetas": [
+    "Izipay",
+    "pagos digitales",
+    "El Nino"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/empresas/el-nino-y-los-pagos-izipay-estima-que-30-de-sus-comercios-podria-verse-afectado-noticia/",
+   "publicado": "2026-12-22T12:30:00+00:00"
+  },
+  {
+   "id": "2026-12-23-07",
+   "titulo": "Comisión Permanente aprueba elevar en 50% la cuota de participación del Perú en el FMI",
+   "resumen": "La Comisión Permanente aprobó la ley que autoriza el aumento de la cuota del Perú en el Fondo Monetario Internacional. Con la medida, el monto pasaría de 1.334,5 millones a 2.001,8 millones de derechos especiales de giro. Esto es importante porque previene rezagos en el acceso a recursos del organismo sin implicar nuevo endeudamiento.",
+   "categorias": [
+    "regulacion",
+    "internacional"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "FMI",
+    "cuota",
+    "BCRP"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/comision-permanente-aprueba-proyecto-para-elevar-en-50-la-cuota-del-peru-en-el-fmi-noticia/",
+   "publicado": "2026-12-22T20:18:31+00:00"
+  },
+  {
+   "id": "2026-12-23-08",
+   "titulo": "Dólar en Perú cierra en S/ 3,4910 impulsado por la oferta y demanda local",
+   "resumen": "El precio del dólar en el mercado cambiario nacional cerró la jornada en S/ 3,4910, mostrando una ligera variación respecto a su apertura. La cotización interbancaria registró un valor promedio de S/ 3,4917, reflejando el comportamiento de la oferta y la demanda de divisas monitoreada por el BCRP.",
+   "categorias": [
+    "politica_monetaria",
+    "mercado"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "tipo de cambio",
+    "dolar",
+    "BCRP"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-a-cuanto-esta-el-dolar-este-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
+   "publicado": "2026-12-23T11:00:01+00:00"
+  },
+  {
+   "id": "2026-12-23-09",
+   "titulo": "Tipo de cambio sube a S/ 3,491 por mayor demanda de dólares en el mercado",
+   "resumen": "El tipo de cambio en el mercado local avanzó hasta los S/ 3,491 impulsado por una mayor demanda de divisas por parte de los agentes económicos. La sesión estuvo marcada por la cautela internacional ante indicadores de inflación en Estados Unidos y la atención local en los posibles efectos del Fenómeno El Niño.",
+   "categorias": [
+    "politica_monetaria",
+    "mercado"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "dolar",
+    "tipo de cambio",
+    "mercado cambiario"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s349-impulsado-por-una-mayor-demanda-de-divisas-en-el-mercado-local-l-ultimas-noticia/",
+   "publicado": "2026-12-22T21:47:20+00:00"
+  }
+ ],
+ "fecha": "2026-12-23",
+ "generado": "2026-12-23 07:00"
+}

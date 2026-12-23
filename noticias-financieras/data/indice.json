@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22 07:01",
+ "actualizado": "2026-12-23 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,19 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-23",
+   "n": 9,
+   "panorama": "El sistema financiero peruano enfrenta desafíos operativos y de ciberseguridad, evidenciados en fallas bancarias, filtraciones de datos y la reactivación de canales digitales. Paralelamente, la inflación supera el rango meta y el BCRP impulsa el nuevo sistema TAPP, mientras el dólar cotiza alrededor de S/ 3,49.",
+   "categorias": [
+    "innovacion",
+    "internacional",
+    "mercado",
+    "pagos",
+    "politica_monetaria",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-22",
    "n": 4,
