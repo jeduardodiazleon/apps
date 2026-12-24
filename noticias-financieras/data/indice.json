@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23 08:29",
+ "actualizado": "2026-12-24 07:01",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,21 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-24",
+   "n": 7,
+   "panorama": "El sistema financiero peruano enfrenta retos de ciberseguridad y volatilidad bursátil, mientras el BCR impulsa nuevas infraestructuras de pagos y el Congreso amplía el déficit fiscal. Paralelamente, se dinamizan los créditos MYPE y la banca evalúa adelantar liquidez con respaldo estatal.",
+   "categorias": [
+    "credito",
+    "innovacion",
+    "internacional",
+    "mercado",
+    "microfinanzas",
+    "pagos",
+    "politica_monetaria",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-23",
    "n": 8,

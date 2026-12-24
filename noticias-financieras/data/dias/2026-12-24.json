@@ -1,0 +1,142 @@
+{
+ "panorama": "El sistema financiero peruano enfrenta retos de ciberseguridad y volatilidad bursátil, mientras el BCR impulsa nuevas infraestructuras de pagos y el Congreso amplía el déficit fiscal. Paralelamente, se dinamizan los créditos MYPE y la banca evalúa adelantar liquidez con respaldo estatal.",
+ "noticias": [
+  {
+   "id": "2026-12-24-01",
+   "titulo": "BCR confirma intento de ciberataque a Interbank y cuestiona comunicación",
+   "resumen": "El Banco Central de Reserva confirmó que Interbank enfrentó una amenaza de ciberataque que motivó la interrupción de sus servicios digitales. Las autoridades señalaron que la entidad no cumplió con los protocolos de comunicación establecidos al reportar inicialmente un mantenimiento preventivo.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "ciberataque",
+    "Interbank",
+    "BCR",
+    "seguridad"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/bcr-sobre-caso-interbank-si-hubo-un-ciberataque-noticia/",
+   "publicado": "2026-12-23T22:34:27+00:00"
+  },
+  {
+   "id": "2026-12-24-02",
+   "titulo": "Inicia piloto de Tapp, nueva infraestructura de pagos del BCR",
+   "resumen": "El Banco Central de Reserva impulsó el inicio del piloto de Tapp para ampliar la interoperabilidad en los pagos digitales del país. La plataforma incorpora la función de solicitud de cobro mediante el número de celular, facilitando transacciones comerciales sin requerir tarjetas bancarias.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "pagos digitales",
+    "interoperabilidad",
+    "Tapp"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/inicia-el-piloto-de-tapp-la-nueva-infraestructura-de-pagos-del-bcr-como-cambiara-el-panorama-de-pagos-en-el-peru-l-ultimas-noticia/",
+   "publicado": "2026-12-23T15:29:46+00:00"
+  },
+  {
+   "id": "2026-12-24-03",
+   "titulo": "COFIDE adjudica S/ 470,9 millones en garantías para créditos MYPE",
+   "resumen": "COFIDE adjudicó S/ 470,9 millones en líneas de garantía del Fondo CRECER durante nuevas subastas. El mecanismo busca facilitar financiamientos y reprogramaciones para micro y pequeñas empresas afectadas por emergencias climáticas.",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "COFIDE",
+    "Fondo CRECER",
+    "MYPE",
+    "créditos"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/23/cofide-realiza-cinco-nuevas-subastas-y-adjudica-s-4709-millones-en-garantias-para-creditos/",
+   "publicado": "2026-12-23T23:23:09+00:00"
+  },
+  {
+   "id": "2026-12-24-04",
+   "titulo": "Banca evalúa adelantar liquidez contra órdenes de compra del Estado en 2027",
+   "resumen": "Entidades bancarias desarrollan productos financieros para ofrecer liquidez a los proveedores del Estado mediante el adelanto de órdenes de compra. Esta alternativa busca que las pymes obtengan capital de trabajo de forma anticipada sin esperar la emisión de la factura, agilizando sus procesos productivos.",
+   "categorias": [
+    "credito",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "pymes",
+    "ordenes de compra",
+    "liquidez"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/banbif-empresas-que-venden-al-estado-que-alternativa-tendran-en-2027-para-cobrar-rapido-noticia/",
+   "publicado": "2026-12-24T10:45:00+00:00"
+  },
+  {
+   "id": "2026-12-24-05",
+   "titulo": "Tipo de cambio en Perú cierra la jornada en S/ 3,494 tras alza del dólar",
+   "resumen": "El precio del dólar en el mercado local registró un incremento y cerró en S/ 3,494, acumulando un alza de 3,86% en el año. Durante la sesión, el BCRP colocó S/ 130 millones en swaps cambiarios de venta y se negociaron US$ 428 millones en el mercado interbancario.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "tipo de cambio",
+    "dólar",
+    "BCRP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-miercoles-23-de-diciembre-dolares-a-soles-compra-y-venta-bcrp-noticia/",
+   "publicado": "2026-12-23T20:37:29+00:00"
+  },
+  {
+   "id": "2026-12-24-06",
+   "titulo": "Bolsa de Lima cae a mercado bajista con descuentos de hasta 50%",
+   "resumen": "La plaza bursátil limeña retrocedió un 19% desde su pico reciente y entró en terreno bajista, influenciada por la caída de los metales y las expectativas sobre las tasas de la Reserva Federal. Analistas señalan que este descenso genera oportunidades de compra atractivas debido a una sobreventa en el mercado local.",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "BVL",
+    "acciones",
+    "cobre",
+    "mercado bajista"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bolsa-de-valores-de-lima-se-abarata-con-descuentos-de-hasta-50-donde-estan-las-gangas-noticia/",
+   "publicado": "2026-12-23T18:27:25+00:00"
+  },
+  {
+   "id": "2026-12-24-07",
+   "titulo": "Congreso aprueba cambios fiscales y amplía déficit hasta 2,4% en 2027",
+   "resumen": "La Comisión Permanente aprobó modificaciones a las reglas fiscales, ajustando la trayectoria del déficit del Sector Público No Financiero hasta 2,4% del PBI para el 2027. Con esta medida, el retorno al límite de 1% se posterga hasta el 2031, mientras que el déficit anual proyectado para el presente ejercicio se mantiene sin cambios.",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 4,
+   "etiquetas": [
+    "reglas fiscales",
+    "déficit fiscal",
+    "MEF",
+    "Congreso"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/congreso-aprueba-cambios-a-reglas-fiscales-pero-retira-candado-clave-vinculado-a-el-nino-noticia/",
+   "publicado": "2026-12-23T04:40:00+00:00"
+  }
+ ],
+ "fecha": "2026-12-24",
+ "generado": "2026-12-24 07:01"
+}
