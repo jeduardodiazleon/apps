@@ -1,0 +1,106 @@
+{
+ "panorama": "El sistema financiero peruano destaca por el impulso a las mypes mediante el Fondo Crecer y el inicio del piloto de pagos TAPP del BCRP. Paralelamente, la SBS endurece medidas contra el pánico financiero, mientras entidades como Interbank y Nuam gestionan operativos por ciberataques y cierre de año.",
+ "noticias": [
+  {
+   "id": "2026-12-25-01",
+   "titulo": "Garantías del Fondo Crecer superan los S/ 979 millones para mypes",
+   "resumen": "Cofide adjudicó S/ 470,9 millones en cinco subastas, elevando a S/ 979 millones el acumulado del Fondo Crecer para respaldar créditos y reprogramaciones de mypes afectadas por El Niño. Las operaciones ofrecen coberturas de hasta el 95% y tasas de costo efectivo anual entre 12% y 25%.",
+   "categorias": [
+    "credito",
+    "microfinanzas"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 5,
+   "etiquetas": [
+    "Fondo Crecer",
+    "Cofide",
+    "mypes",
+    "El Nino"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fenomeno-de-el-nino-garantias-del-fondo-crecer-superan-los-s-979-millones-quienes-ganaron-las-subastas-noticia/",
+   "publicado": "2026-12-24T15:54:31+00:00"
+  },
+  {
+   "id": "2026-12-25-02",
+   "titulo": "Plataforma de pagos TAPP del BCRP inicia piloto con siete entidades",
+   "resumen": "El BCRP puso en marcha el piloto controlado de su Plataforma de Pagos Minoristas, TAPP, con la participación inicial de siete entidades del sistema financiero. Esta herramienta busca lograr la interoperabilidad total e inmediatez en las transferencias monetarias del país.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 5,
+   "etiquetas": [
+    "TAPP",
+    "BCRP",
+    "pagos digitales",
+    "interoperabilidad"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/24/tapp-plataforma-de-pagos-del-bcrp-ya-inicio-piloto-con-estas-siete-entidades/",
+   "publicado": "2026-12-24T18:39:28+00:00"
+  },
+  {
+   "id": "2026-12-25-03",
+   "titulo": "SBS alista acciones legales contra difusores de pánico financiero",
+   "resumen": "Tras la reciente interrupción operativa de Interbank por un ciberataque, el jefe de la SBS anunció que evalúan acciones legales contra quienes difundan noticias falsas que generen pánico financiero. Las autoridades recalcaron que la estabilidad del sistema se sustenta fundamentalmente en la confianza del público.",
+   "categorias": [
+    "regulacion",
+    "calidad"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "SBS",
+    "panico financiero",
+    "ciberataque",
+    "Interbank"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/redes-sociales-en-alerta-sbs-alista-acciones-legales-contra-los-que-creen-panico-financiero-noticia/",
+   "publicado": "2026-12-25T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-25-04",
+   "titulo": "Bono FEN de S/ 200 se pagará mediante Interbank tras ciberataque",
+   "resumen": "El Midis habilitó la plataforma para cobrar el bono preventivo FEN de S/ 200 a través del Banco de Nación, Yape y Plin, este último vinculado a cuentas de Interbank. La medida busca garantizar el acceso al apoyo económico para pobladores en pobreza pese al reciente ciberincidente que afectó temporalmente a dicha entidad financiera.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Bono FEN",
+    "Interbank",
+    "Plin",
+    "Midis"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/24/peruanos-recibiran-bono-fen-de-s200-tambien-a-traves-de-interbank-banco-que-fue-amenazado-con-ciberataque/",
+   "publicado": "2026-12-24T18:59:49+00:00"
+  },
+  {
+   "id": "2026-12-25-05",
+   "titulo": "Nuam informa los horarios especiales de operación por cierre de año",
+   "resumen": "El holding regional Nuam comunicó los horarios reducidos de operación que aplicarán en las bolsas de Santiago, Colombia y Lima durante las festividades de fin de año. La medida busca ordenar las transacciones bursátiles locales en fechas clave como el 24, 30 y 31 de diciembre. Esto afecta directamente la liquidez y las negociaciones del mercado de capitales.",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "Bolsa de Lima",
+    "Nuam",
+    "Horarios",
+    "Cierre de año"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/nuam-informa-los-horarios-especiales-de-operacion-por-cierre-de-ano-l-ultimas-noticia/",
+   "publicado": "2026-12-24T21:50:35+00:00"
+  }
+ ],
+ "fecha": "2026-12-25",
+ "generado": "2026-12-25 07:00"
+}

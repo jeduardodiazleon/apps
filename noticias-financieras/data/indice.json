@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24 07:01",
+ "actualizado": "2026-12-25 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,20 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-25",
+   "n": 5,
+   "panorama": "El sistema financiero peruano destaca por el impulso a las mypes mediante el Fondo Crecer y el inicio del piloto de pagos TAPP del BCRP. Paralelamente, la SBS endurece medidas contra el pánico financiero, mientras entidades como Interbank y Nuam gestionan operativos por ciberataques y cierre de año.",
+   "categorias": [
+    "calidad",
+    "credito",
+    "innovacion",
+    "mercado",
+    "microfinanzas",
+    "pagos",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-24",
    "n": 7,
