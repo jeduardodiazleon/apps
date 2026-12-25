@@ -1,5 +1,5 @@
 {
- "fecha_hora": "2026-12-25 09:00",
+ "fecha_hora": "2026-12-25 10:00",
  "fallidas": [
   "Cambio Mundial",
   "Cocos y Lucas",
@@ -10,7 +10,7 @@
  "detalle": {
   "Kambista": "título='Casa de cambio online - Kambista - Cambia Dólares y Soles Online‎' texto='Ir al contenido años Iniciar sesión Regístrate Personas Empresas Casa de cambio online para comprar y vender dólares En vivo El dólar se mantiene estable Tenden' | respaldo HTTP desactivado (precio del HTML desactualizado)",
   "Securex": "título='Ups! estamos en mantenimiento' texto='' | HTTP 404, 1898590 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5307 bytes",
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5308 bytes",
   "Dolarex": "título='Dolarex | Compra o Vende tus dólares con una atención personalizada.' texto='Nosotros Ayuda Iniciar Sesión Regístrate Compra o Vende tus dólares con una atención personalizada. Estimado usuario En este momento nos encontramos fuera de nu' | HTTP 200, 7234 bytes",
   "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error SSLError"
  }
