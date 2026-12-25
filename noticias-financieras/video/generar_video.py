@@ -144,11 +144,26 @@ def mezclar(voz: Path, total: float, ultima_voz: float, salida: Path):
        "-ar", 48000, salida)
 
 
-def clip(png: Path, dur: float, salida: Path):
+def tema_del_dia(fecha: str):
+    """Edición especial según la fecha (VIDEO_TEMA la fuerza; 'ninguno' la apaga)."""
+    t = os.environ.get("VIDEO_TEMA", "").strip().lower()
+    if t:
+        return None if t == "ninguno" else t
+    return "navidad" if fecha[5:] in ("12-24", "12-25") else None
+
+
+def clip(png: Path, dur: float, salida: Path, capa=None):
+    """Pantalla fija de `dur` segundos; con `capa` (secuencia PNG con transparencia) le superpone una animación."""
     tmp = salida.with_suffix(".tmp.mp4")
-    ff("-framerate", FPS, "-i", png, "-vf",
-       f"format=yuv420p,loop=-1:1,trim=duration={dur:.3f},fade=in:st=0:d=0.3,fade=out:st={dur - 0.3:.3f}:d=0.3",
-       "-c:v", "libx264", "-crf", 18, "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", FPS, tmp)
+    fundidos = f"fade=in:st=0:d=0.3,fade=out:st={dur - 0.3:.3f}:d=0.3"
+    if capa:
+        ff("-framerate", FPS, "-i", png, "-stream_loop", -1, "-framerate", FPS, "-i", capa, "-filter_complex",
+           f"[0:v]loop=-1:1,trim=duration={dur:.3f},setpts=N/{FPS}/TB[b];[1:v]format=rgba[n];"
+           f"[b][n]overlay=shortest=1:format=auto,format=yuv420p,{fundidos}",
+           "-c:v", "libx264", "-crf", 18, "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", FPS, "-t", f"{dur:.3f}", tmp)
+    else:
+        ff("-framerate", FPS, "-i", png, "-vf", f"format=yuv420p,loop=-1:1,trim=duration={dur:.3f},{fundidos}",
+           "-c:v", "libx264", "-crf", 18, "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", FPS, tmp)
     tmp.rename(salida)
 
 
@@ -180,8 +195,13 @@ def main():
     dia = json.loads((DATA / "dias" / f"{fecha}.json").read_text())
     print(f"Video de {fecha}: {len(dia['noticias'])} noticias en el día")
 
+    tema = tema_del_dia(fecha)
+    graficos.TEMA = musica.TEMA = tema
+    if tema:
+        print(f"Edición especial: {tema}")
+
     print("1/5 Guion")
-    g = guion.armar(dia, fecha)
+    g = guion.armar(dia, fecha, tema)
     (salida_dir / "guion.json").write_text(json.dumps(g, ensure_ascii=False, indent=1))
     for e in g["escenas"]:
         print(f"  [{e['escena']}] " + " / ".join(e["frases"]))
@@ -210,6 +230,7 @@ def main():
     print("4/5 Pantallas")
     fecha_corta = f"{int(fecha[8:])} {guion.MESES[int(fecha[5:7]) - 1][:3]}. {fecha[:4]}"
     clips = []
+    capa = graficos.nieve(trabajo / "nieve") if tema == "navidad" else None
     for e, d in zip(g["escenas"], duraciones):
         png = trabajo / f"{e['escena']}.png"
         if e["escena"] == "intro":
@@ -220,7 +241,9 @@ def main():
             graficos.cierre(png, g["fecha_escrita"])
         else:
             graficos.noticia(png, g["fecha_escrita"], e["pantalla"], fecha_corta)
-        mp4 = trabajo / f"{e['escena']}.mp4"; clip(png, d, mp4); clips.append(mp4)
+        mp4 = trabajo / f"{e['escena']}.mp4"
+        clip(png, d, mp4, None if e["escena"] == "apoyo" else capa)  # sin nieve sobre los QR
+        clips.append(mp4)
 
     print("5/5 Video final")
     lv = trabajo / "video.txt"; lv.write_text("".join(f"file '{c}'\n" for c in clips))

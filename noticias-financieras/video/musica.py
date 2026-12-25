@@ -4,6 +4,7 @@ Am-F-C-G a 104 BPM: pads, bajo, arpegio y batería suave."""
 import numpy as np
 
 SR = 48000
+TEMA = None  # None o "navidad"
 
 
 def componer(dur: float) -> np.ndarray:
@@ -14,6 +15,9 @@ def componer(dur: float) -> np.ndarray:
     def m2f(m): return 440*2**((m-69)/12)
     prog=[[57,60,64],[53,57,60],[48,52,55,60],[55,59,62]]  # Am F C G
     bass=[45,41,36,43]
+    if TEMA == "navidad":  # tono mayor y luminoso: C Am F G
+        prog=[[60,64,67],[57,60,64],[53,57,60,65],[55,59,62,67]]
+        bass=[36,45,41,43]
 
     def add(sig,start,pan=0.0,gain=1.0):
         i=int(start*SR); j=min(N,i+len(sig))
@@ -59,6 +63,21 @@ def componer(dur: float) -> np.ndarray:
             hh=rng.standard_normal(int(0.05*SR)); hh=np.diff(hh,prepend=0)*np.exp(-np.arange(len(hh))/SR*90)
             add(hh,t0+e*beat/2,pan=0.2,gain=0.05 if e%2 else 0.03)
 
-    L=lowpass(L,9000); R=lowpass(R,9000)
+        if TEMA == "navidad":
+            # cascabeles: parciales agudos inarmónicos + brillo de ruido, en corcheas
+            for e in range(8):
+                t=np.arange(int(0.18*SR))/SR
+                cas=sum(np.sin(2*np.pi*f*t+rng.uniform(0,6)) for f in (2630,3810,5240,6970))*np.exp(-t*38)
+                cas+=0.6*rng.standard_normal(len(t))*np.exp(-t*60)
+                add(cas,t0+e*beat/2+rng.uniform(-0.008,0.008),pan=-0.35,gain=0.018 if e%2 else 0.028)
+            # campanitas (celesta): motivo original sobre las notas del acorde
+            motivo=[(0,ch[-1]+24),(1,ch[1]+24),(2,ch[0]+24),(3,ch[1]+24),(3.5,ch[-1]+24)]
+            for bt,m in motivo:
+                f=m2f(m); t=np.arange(int(1.2*SR))/SR
+                cel=(np.sin(2*np.pi*f*t)+0.35*np.sin(2*np.pi*f*2.76*t)*np.exp(-t*6)+0.15*np.sin(2*np.pi*f*5.4*t)*np.exp(-t*12))*np.exp(-t*2.6)
+                add(cel*np.minimum(1,t/0.002),t0+bt*beat,pan=0.35,gain=0.05)
+
+    L=lowpass(L,9000) if TEMA != "navidad" else lowpass(L,12000)
+    R=lowpass(R,9000) if TEMA != "navidad" else lowpass(R,12000)
     mix=np.stack([L,R],1); mix/=np.abs(mix).max()/0.8
     return mix
