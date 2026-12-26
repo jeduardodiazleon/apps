@@ -1,5 +1,5 @@
 {
- "fecha_hora": "2026-12-26 10:00",
+ "fecha_hora": "2026-12-26 11:00",
  "fallidas": [
   "Billex",
   "Cambio Mundial",
@@ -11,7 +11,7 @@
   "Billex": "título='Billex - Cotiza, Cambia y Transfiere' texto='Valoramos tu privacidad Usamos cookies para mejorar su experiencia de navegación, mostrarle anuncios o contenidos personalizados y analizar nuestro tráfico. Al ' | HTTP 200, 83312 bytes",
   "Firbid": "título='FIRBID | Plataforma empresarial de cambio de dólares' texto='Nosotros Blog Ingresar Regístrate El tipo de cambio siempre es mejor cuando hay competencia. En FIRBID, el tipo de cambio no lo define una sola entidad. Lo defi' | HTTP 200, 326341 bytes",
   "Securex": "título='Ups! estamos en mantenimiento' texto='' | HTTP 404, 1898590 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5314 bytes",
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5305 bytes",
   "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error SSLError"
  }
 }
