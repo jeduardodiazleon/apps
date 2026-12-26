@@ -1,19 +1,17 @@
 {
- "fecha_hora": "2026-12-25 18:54",
+ "fecha_hora": "2026-12-26 09:00",
  "fallidas": [
   "Billex",
   "Cambio Mundial",
   "Cocos y Lucas",
-  "Dolarex",
-  "Kambista",
+  "Firbid",
   "Securex"
  ],
  "detalle": {
-  "Billex": "título='www.billex.pe' texto='This site can’t be reached www.billex.pe refused to connect. Try: Checking the connection Checking the proxy and the firewall ERR_CONNECTION_REFUSED Reload Deta' | HTTP error ConnectionError",
-  "Kambista": "título='Casa de cambio online - Kambista - Cambia Dólares y Soles Online‎' texto='Ir al contenido años Iniciar sesión Regístrate Personas Empresas Casa de cambio online para comprar y vender dólares En vivo El dólar se mantiene estable Tenden' | respaldo HTTP desactivado (precio del HTML desactualizado)",
+  "Billex": "título='Billex - Cotiza, Cambia y Transfiere' texto='Valoramos tu privacidad Usamos cookies para mejorar su experiencia de navegación, mostrarle anuncios o contenidos personalizados y analizar nuestro tráfico. Al ' | HTTP 200, 83312 bytes",
+  "Firbid": "título='FIRBID | Plataforma empresarial de cambio de dólares' texto='Nosotros Blog Ingresar Regístrate El tipo de cambio siempre es mejor cuando hay competencia. En FIRBID, el tipo de cambio no lo define una sola entidad. Lo defi' | HTTP 200, 326341 bytes",
   "Securex": "título='Ups! estamos en mantenimiento' texto='' | HTTP 404, 1898590 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5314 bytes",
-  "Dolarex": "título='Dolarex | Compra o Vende tus dólares con una atención personalizada.' texto='Nosotros Ayuda Iniciar Sesión Regístrate Compra o Vende tus dólares con una atención personalizada. Estimado usuario En este momento nos encontramos fuera de nu' | HTTP 200, 7234 bytes",
-  "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error ConnectionError"
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5311 bytes",
+  "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error SSLError"
  }
 }
