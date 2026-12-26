@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25 07:00",
+ "actualizado": "2026-12-26 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,18 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-26",
+   "n": 3,
+   "panorama": "El mercado peruano proyecta un tipo de cambio entre S/ 3,40 y S/ 3,45 para el cierre de 2027. Asimismo, el sector automotriz crecería hasta 41% al finalizar 2026, año en que también vence el plazo para retirar el 100% de la CTS.",
+   "categorias": [
+    "credito",
+    "fondeo",
+    "innovacion",
+    "mercado",
+    "politica_monetaria"
+   ]
+  },
   {
    "fecha": "2026-12-25",
    "n": 5,
