@@ -1,0 +1,65 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "id": "2026-12-27-01",
+   "titulo": "Bancos en la Bolsa de Lima: provisiones por El Niño reducen ganancias",
+   "resumen": "El sistema financiero peruano muestra expansión del crédito y menor morosidad, pero las utilidades de los bancos se han reducido recientemente. Esto ocurre debido a provisiones voluntarias frente a posibles impactos climáticos y al encarecimiento del crédito por la tasa de referencia del BCRP, que subió a 4,5%.",
+   "categorias": [
+    "credito",
+    "calidad"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "bancos",
+    "credito",
+    "morosidad",
+    "BCRP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/bancos-en-la-bolsa-de-lima-cuanto-pueden-ganar-sus-accionistas-noticia/",
+   "publicado": "2026-12-27T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-27-02",
+   "titulo": "TAPP, nuevo sistema de pagos del BCRP, abrirá oportunidades de cobro",
+   "resumen": "La nueva plataforma minorista TAPP, impulsada por el BCRP, inició su piloto controlado con participación de siete entidades. Esta infraestructura facilitará a los negocios el envío directo de solicitudes de pago a celulares y la automatización de cobranzas recurrentes.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "TAPP",
+    "pagos digitales",
+    "BCRP",
+    "innovacion"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/tapp-nuevo-sistema-de-pagos-del-bcrp-que-oportunidades-abrira-para-los-duenos-de-negocios-noticia/",
+   "publicado": "2026-12-27T10:00:00+00:00"
+  },
+  {
+   "id": "2026-12-27-03",
+   "titulo": "Lista 23 del Fonavi se pagará en el primer trimestre de 2027 para nuevos beneficiarios",
+   "resumen": "La Asociación Federación Nacional de Fonavistas anunció que la Lista 23 se programará durante los primeros tres meses del 2027. Este grupo incluirá a exfonavistas sin distinción de edad que no han recibido devoluciones previas y acrediten aportes mínimos de S/ 40. La medida busca atender a más de 85 mil exaportantes incorporados recientemente tras gestiones de la Comisión Ad Hoc.",
+   "categorias": [
+    "inclusion"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "Fonavi",
+    "devolucion",
+    "aportantes"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/26/fonavi-lista-23-en-camino-para-pagarse-en-el-primer-trimestre-de-2027/",
+   "publicado": "2026-12-26T16:57:21+00:00"
+  }
+ ],
+ "fecha": "2026-12-27",
+ "generado": "2026-12-27 07:00"
+}
