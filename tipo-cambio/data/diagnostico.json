@@ -1,5 +1,5 @@
 {
- "fecha_hora": "2026-12-27 10:00",
+ "fecha_hora": "2026-12-27 11:01",
  "fallidas": [
   "Billex",
   "Cambio Mundial",
@@ -10,7 +10,7 @@
  "detalle": {
   "Billex": "título='Billex - Cotiza, Cambia y Transfiere' texto='Valoramos tu privacidad Usamos cookies para mejorar su experiencia de navegación, mostrarle anuncios o contenidos personalizados y analizar nuestro tráfico. Al ' | HTTP 200, 83312 bytes",
   "Securex": "título='Ups! estamos en mantenimiento' texto='' | HTTP 404, 1898590 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5329 bytes",
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5315 bytes",
   "Dolarex": "título='Dolarex | Compra o Vende tus dólares con una atención personalizada.' texto='Nosotros Ayuda Iniciar Sesión Regístrate Compra o Vende tus dólares con una atención personalizada. Estimado usuario En este momento nos encontramos fuera de nu' | HTTP 200, 7234 bytes",
   "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached The connection was reset. Try: Checking the connection Checking the proxy and the firewall ERR_CONNECTION_RESET Reload Details' | HTTP error SSLError"
  }
