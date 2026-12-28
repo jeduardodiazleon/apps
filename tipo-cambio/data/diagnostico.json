@@ -1,17 +1,11 @@
 {
- "fecha_hora": "2026-12-27 17:50",
+ "fecha_hora": "2026-12-28 09:00",
  "fallidas": [
-  "Billex",
   "Cambio Mundial",
-  "Cocos y Lucas",
-  "Dolarex",
-  "Securex"
+  "Cocos y Lucas"
  ],
  "detalle": {
-  "Billex": "título='Billex - Cotiza, Cambia y Transfiere' texto='Valoramos tu privacidad Usamos cookies para mejorar su experiencia de navegación, mostrarle anuncios o contenidos personalizados y analizar nuestro tráfico. Al ' | HTTP 200, 83312 bytes",
-  "Securex": "título='Ups! estamos en mantenimiento' texto='' | HTTP 404, 1898590 bytes",
-  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5329 bytes",
-  "Dolarex": "título='Dolarex | Compra o Vende tus dólares con una atención personalizada.' texto='Nosotros Ayuda Iniciar Sesión Regístrate Compra o Vende tus dólares con una atención personalizada. Estimado usuario En este momento nos encontramos fuera de nu' | HTTP 200, 7234 bytes",
-  "Cocos y Lucas": "título='' texto='cocosylucasbcp.com is parked free, courtesy of GoDaddy.com. Get This Domain Related Search Topics Bcp Banking Bcp Loans Bcp Savings Accounts Bcp Credit Cards On' | HTTP 200, 114 bytes"
+  "Cambio Mundial": "título='Un momento…' texto='www.cambiomundial.com Verificación de seguridad en curso Este sitio web utiliza un servicio de seguridad para protegerse contra bots maliciosos. Esta página se ' | HTTP 403, 5317 bytes",
+  "Cocos y Lucas": "título='www.cocosylucasbcp.com' texto='This site can’t be reached www.cocosylucasbcp.com unexpectedly closed the connection. Try: Checking the connection Checking the proxy and the firewall ERR_CONNE' | HTTP error SSLError"
  }
 }
