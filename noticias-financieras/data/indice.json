@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27 07:00",
+ "actualizado": "2026-12-28 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,20 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-28",
+   "n": 7,
+   "panorama": "El sector financiero peruano destaca por la histórica adquisición de Entel por Millicom y la cautela del TC ante el apoyo a Petroperú. Paralelamente, el mercado evalúa nuevas regulaciones laborales en plataformas digitales y estrategias para mejorar la evaluación crediticia, mientras la inflación mayorista muestra un traslado gradual a los consumidores.",
+   "categorias": [
+    "credito",
+    "innovacion",
+    "mercado",
+    "pensiones_seguros",
+    "politica_monetaria",
+    "regulacion",
+    "solvencia"
+   ]
+  },
   {
    "fecha": "2026-12-27",
    "n": 3,

@@ -1,0 +1,143 @@
+{
+ "panorama": "El sector financiero peruano destaca por la histórica adquisición de Entel por Millicom y la cautela del TC ante el apoyo a Petroperú. Paralelamente, el mercado evalúa nuevas regulaciones laborales en plataformas digitales y estrategias para mejorar la evaluación crediticia, mientras la inflación mayorista muestra un traslado gradual a los consumidores.",
+ "noticias": [
+  {
+   "id": "2026-12-28-01",
+   "titulo": "Solo 6,8% de viviendas en Lima cuenta con seguro ante riesgos climáticos",
+   "resumen": "Ante la amenaza del Fenómeno El Niño, Apeseg reporta que apenas 246 000 viviendas en Lima y Callao poseen cobertura, mayormente vinculada a créditos hipotecarios. Esta baja penetración de seguros domiciliarios expone a las familias a pérdidas patrimoniales significativas ante posibles inundaciones, dado que la mayoría de pólizas actuales priorizan la infraestructura sobre el contenido.",
+   "categorias": [
+    "pensiones_seguros",
+    "credito"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 5,
+   "etiquetas": [
+    "seguros",
+    "vivienda",
+    "El Niño",
+    "hipotecario"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fenomeno-el-nino-lluvias-amenazan-lima-pero-solo-hay-246000-viviendas-aseguradas-aun-se-pueden-proteger-noticia/",
+   "publicado": "2026-12-28T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-28-02",
+   "titulo": "TC condiciona futuros salvavidas financieros a Petroperú",
+   "resumen": "El Tribunal Constitucional validó la reorganización de Petroperú, pero impuso nuevas reglas estrictas para futuros apoyos estatales. Cualquier crédito o garantía requerirá estudios de viabilidad financiera y sostenibilidad fiscal previos, elaborados por el MEF. Esta medida busca asegurar la solvencia de la empresa estatal y proteger el erario público ante futuras intervenciones.",
+   "categorias": [
+    "regulacion",
+    "solvencia"
+   ],
+   "entidad": "Estado",
+   "importancia": 5,
+   "etiquetas": [
+    "Petroperú",
+    "fiscal",
+    "solvencia",
+    "regulación"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/petroperu-tc-defiende-decreto-de-urgencia-que-reorganizo-a-petrolera-pero-pone-condiciones-para-futuros-salvavidas-noticia/",
+   "publicado": "2026-12-27T21:54:00+00:00"
+  },
+  {
+   "id": "2026-12-28-03",
+   "titulo": "BCRP: Traslado de precios mayoristas a consumidores demora hasta un mes",
+   "resumen": "Un reporte del BCRP revela que el incremento en los precios mayoristas de alimentos no se refleja inmediatamente en los mercados de abastos. El ajuste suele ser gradual, completándose recién al mes, mientras que en supermercados la dinámica es distinta. Este comportamiento es clave para entender la transmisión de la política monetaria y la inflación subyacente.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "inflación",
+    "precios",
+    "BCRP",
+    "consumo"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/economia/precios-al-alza-asi-demora-en-pasar-de-los-mayoristas-al-bolsillo-de-los-hogares-noticia/",
+   "publicado": "2026-12-27T17:14:00+00:00"
+  },
+  {
+   "id": "2026-12-28-04",
+   "titulo": "Millicom adquiere Entel Perú por US$ 1 714 millones y marca hito en deuda corporativa",
+   "resumen": "La compra de las operaciones de Entel por parte de Millicom destaca como uno de los movimientos corporativos más relevantes del 2026, valorizada en US$ 1 714 millones. Esta transacción, junto a una emisión de deuda sin precedentes, reconfiguró el mercado local y subraya la capacidad de generación de caja del sector telecomunicaciones.",
+   "categorias": [
+    "mercado",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "M&A",
+    "deuda",
+    "telecomunicaciones",
+    "inversión"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/dia-1/los-hitos-de-negocio-del-2026-compras-inversiones-y-decisiones-que-marcaron-la-agenda-economica-hitos-empresariales-noticia/",
+   "publicado": "2026-12-28T11:00:01+00:00"
+  },
+  {
+   "id": "2026-12-28-05",
+   "titulo": "Bancos evalúan compartir motores de evaluación crediticia con retailers",
+   "resumen": "El sector financiero peruano explora la apertura de sus capacidades tecnológicas, como los motores de evaluación crediticia, para ofrecerlas a empresas de retail. Esta estrategia de innovación busca diversificar servicios y optimizar el uso de infraestructura propia, siguiendo modelos de colaboración ya observados en otros sectores como la logística y distribución.",
+   "categorias": [
+    "innovacion",
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 4,
+   "etiquetas": [
+    "innovación",
+    "crédito",
+    "banca",
+    "estrategia"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/dia-1/compartiendo-capacidades-la-ruta-de-amazon-por-alvaro-correa-opinion-noticia/",
+   "publicado": "2026-12-28T11:53:00+00:00"
+  },
+  {
+   "id": "2026-12-28-06",
+   "titulo": "Tipo de cambio interbancario cerró en S/ 3,4910 al 24 de diciembre",
+   "resumen": "El Banco Central de Reserva del Perú (BCRP) informó que el tipo de cambio interbancario cerró la jornada del 24 de diciembre en S/ 3,4910. Esta cotización refleja la dinámica de oferta y demanda del mercado cambiario local, siendo el valor oficial de referencia para las operaciones dentro del sistema financiero.",
+   "categorias": [
+    "politica_monetaria"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "dólar",
+    "tipo de cambio",
+    "BCRP"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-lunes-28-de-diciembre-tipo-de-cambio-compra-y-venta-segun-bcrp-sbs-cotizacion-lbposting-noticia/",
+   "publicado": "2026-12-28T06:32:45+00:00"
+  },
+  {
+   "id": "2026-12-28-07",
+   "titulo": "MTPE busca regular empleo en plataformas digitales tras alcanzar S/ 10 700 millones en actividad",
+   "resumen": "El Ministerio de Trabajo creó un grupo de trabajo para elaborar un anteproyecto de ley que regule las condiciones laborales en plataformas digitales de reparto y transporte. Esta medida surge tras reportarse que dicho sector generó S/ 10 700 millones en 2025, representando el 0,89% del PBI. La iniciativa busca definir criterios de subordinación laboral en un mercado de alto crecimiento.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "plataformas digitales",
+    "regulación laboral",
+    "economía digital"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/sube-el-precio-de-los-deliverys-ministerio-de-trabajo-prepara-una-ley-para-regular-el-empleo-en-plataformas-digitales/",
+   "publicado": "2026-12-27T16:13:08+00:00"
+  }
+ ],
+ "fecha": "2026-12-28",
+ "generado": "2026-12-28 07:00"
+}
