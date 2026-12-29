@@ -1,0 +1,58 @@
+name: "Pulso Financiero: feriados del Perú"
+
+# Revisa el calendario oficial de feriados y días no laborables para las ediciones especiales del video.
+#  - 30 de diciembre: el del año siguiente (antes de que empiece).
+#  - Día 1 de cada mes: el del año en curso (los días no laborables se decretan durante el año).
+# Si aparece una fecha nueva o falta una conocida, abre un aviso (issue) en el repositorio.
+on:
+  schedule:
+    - cron: "17 14 30 12 *"
+    - cron: "17 14 1 * *"
+  workflow_dispatch:
+    inputs:
+      anio:
+        description: "Año a revisar (vacío = el próximo si es diciembre, si no el actual)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  feriados:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Preparar
+        run: pip install -q requests feedparser
+
+      - name: Consultar el calendario oficial
+        id: revisar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python noticias-financieras/scripts/feriados_oficiales.py "${{ github.event.inputs.anio }}"
+          cat informe_feriados.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noticias-financieras/data/feriados
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -qm "Feriados ${{ steps.revisar.outputs.anio }}: calendario oficial actualizado"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
+
+      - name: Avisar si hay cambios
+        if: steps.revisar.outputs.aviso == 'si'
+        run: |
+          gh issue create --title "Feriados ${{ steps.revisar.outputs.anio }}: hay cambios en el calendario" \
+            --body-file informe_feriados.md || echo "::warning::No pude crear el aviso (¿issues desactivados?)"

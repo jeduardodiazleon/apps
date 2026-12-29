@@ -29,7 +29,8 @@ DATA = AQUI.parent / "data"
 sys.path.insert(0, str(AQUI))
 sys.stdout.reconfigure(line_buffering=True)
 
-import graficos  # noqa: E402
+import graficos
+import temas  # noqa: E402
 import guion  # noqa: E402
 import musica  # noqa: E402
 
@@ -145,11 +146,8 @@ def mezclar(voz: Path, total: float, ultima_voz: float, salida: Path):
 
 
 def tema_del_dia(fecha: str):
-    """Edición especial según la fecha (VIDEO_TEMA la fuerza; 'ninguno' la apaga)."""
-    t = os.environ.get("VIDEO_TEMA", "").strip().lower()
-    if t:
-        return None if t == "ninguno" else t
-    return "navidad" if fecha[5:] in ("12-24", "12-25") else None
+    """Edición especial según la fecha (temas.py). VIDEO_TEMA=<clave> la fuerza; 'ninguno' la apaga."""
+    return temas.tema_de(fecha, os.environ.get("VIDEO_TEMA", ""))
 
 
 def clip(png: Path, dur: float, salida: Path, capa=None):
@@ -196,9 +194,10 @@ def main():
     print(f"Video de {fecha}: {len(dia['noticias'])} noticias en el día")
 
     tema = tema_del_dia(fecha)
-    graficos.TEMA = musica.TEMA = tema
+    graficos.TEMA = tema
+    musica.TEMA = tema.get("musica") if tema else None
     if tema:
-        print(f"Edición especial: {tema}")
+        print(f"Edición especial: {tema['clave']}")
 
     print("1/5 Guion")
     g = guion.armar(dia, fecha, tema)
@@ -230,7 +229,7 @@ def main():
     print("4/5 Pantallas")
     fecha_corta = f"{int(fecha[8:])} {guion.MESES[int(fecha[5:7]) - 1][:3]}. {fecha[:4]}"
     clips = []
-    capa = graficos.nieve(trabajo / "nieve") if tema == "navidad" else None
+    capa = graficos.capa(tema, trabajo / "capa") if tema else None
     for e, d in zip(g["escenas"], duraciones):
         png = trabajo / f"{e['escena']}.png"
         if e["escena"] == "intro":

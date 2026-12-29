@@ -185,11 +185,10 @@ def armar(dia: dict, fecha: str, tema=None) -> dict:
     escenas.append({"escena": "cierre", "frases": [
         "Eso es todo por hoy. Recuerda que esta información es referencial y no es asesoría financiera.",
         "Si te gustó este resumen, suscríbete y nos vemos en el próximo. ¡Hasta pronto!"]})
-    if tema == "navidad":  # solo cambian el saludo y la despedida; las noticias quedan igual
-        escenas[0]["frases"][0] = ("Hola, ¿qué tal? ¡Feliz Navidad! Bienvenidos a esta edición navideña de "
-                                   "Pulso Financiero, el resumen de las noticias económicas del Perú.")
-        escenas[-1]["frases"][-1] = ("Si te gustó este resumen, suscríbete. ¡Feliz Navidad para ti y tu familia, "
-                                     "y nos vemos en el próximo!")
+    if tema:  # edición especial: solo cambian el saludo y la despedida; las noticias quedan igual
+        escenas[0]["frases"][0] = (f"Hola, ¿qué tal? {tema['saludo']} Bienvenidos a Pulso Financiero, "
+                                   "el resumen de las noticias económicas del Perú.")
+        escenas[-1]["frases"][-1] = f"Si te gustó este resumen, suscríbete. {tema['despedida']}"
     for e in escenas:
         e["texto_original"] = list(e["frases"])
         e["frases"] = [para_hablar(f) for f in e["frases"]]
