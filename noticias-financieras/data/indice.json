@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28 07:00",
+ "actualizado": "2026-12-29 07:01",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,16 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2026-12-29",
+   "n": 2,
+   "panorama": "La SBS emitió una nueva normativa para prevenir el lavado de activos en operaciones de factoring, leasing y custodia. En tanto, el precio del dólar alcanzó los S/ 3,50 al cierre de las operaciones en el mercado peruano.",
+   "categorias": [
+    "calidad",
+    "politica_monetaria",
+    "regulacion"
+   ]
+  },
   {
    "fecha": "2026-12-28",
    "n": 7,
