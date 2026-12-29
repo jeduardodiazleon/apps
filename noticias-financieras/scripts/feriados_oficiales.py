@@ -2,8 +2,11 @@
 
     python feriados_oficiales.py [AÑO]      (sin año: el próximo si es diciembre, si no el actual)
 
-Gemini busca en Google (El Peruano, gob.pe) y responde en JSON. Se le pregunta DOS veces y solo se aceptan
-las fechas que salen en ambas respuestas, para que un error de la IA no cambie el video.
+Fuentes:
+  1) La librería `holidays` (se actualiza en cada revisión): feriados nacionales del Perú, incluidos los nuevos por ley.
+  2) Gemini con búsqueda en Google (El Peruano, gob.pe), opcional: días no laborables y fechas que la librería aún no
+     tenga. Se le pregunta DOS veces y solo se aceptan las fechas que salen en ambas. Si la cuota de búsqueda no
+     alcanza, se sigue solo con la librería.
 Guarda data/feriados/AÑO.json y escribe en informe_feriados.md las diferencias con el calendario de
 video/temas.py (fechas nuevas → se usan solas con el tema genérico de feriado; fechas que faltan → aviso).
 """
@@ -65,33 +68,42 @@ def preguntar(modelo: str, clave: str, anio: int) -> list[dict]:
 def main():
     hoy = date.today()
     anio = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1] else (hoy.year + 1 if hoy.month == 12 else hoy.year)
-    clave = os.environ.get("GEMINI_API_KEY")
-    if not clave:
-        sys.exit("Falta el secreto GEMINI_API_KEY.")
-    respuestas = []
-    for modelo in modelos_disponibles(clave):
-        if len(respuestas) == 2:
-            break
-        try:
-            lista = preguntar(modelo, clave, anio)
-            if lista:
-                respuestas.append(lista)
-                print(f"  {modelo}: {len(lista)} fechas")
-        except Exception as e:
-            print(f"  {modelo} falló: {type(e).__name__}: {str(e)[:150]}")
-    if len(respuestas) < 2:
-        sys.exit("No obtuve dos respuestas válidas de Gemini; no cambio nada.")
-
-    a = {x["fecha"]: x for x in respuestas[0]}; b = {x["fecha"]: x for x in respuestas[1]}
-    comunes = sorted(set(a) & set(b))
-    dudosas = sorted(set(a) ^ set(b))
-    oficial = [{**a[f], "tipo": "no_laborable" if a[f]["tipo"] == b[f]["tipo"] == "no_laborable" else "feriado"}
-               for f in comunes]
-
-    # Control de cordura: estos feriados existen siempre
+    import holidays
+    base = {}
+    for d, nombre in sorted(holidays.country_holidays("PE", years=anio, language="es").items()):
+        if d.weekday() == 6 and "Resurrección" in nombre:
+            continue  # Domingo de Resurrección: domingo, no es feriado aparte
+        base[d.isoformat()] = {"fecha": d.isoformat(), "nombre": nombre, "tipo": "feriado", "fuente": f"holidays {holidays.__version__}"}
+    print(f"  Librería holidays {holidays.__version__}: {len(base)} feriados")
     fijos = {f"{anio}-01-01", f"{anio}-07-28", f"{anio}-07-29", f"{anio}-12-25"}
-    if not fijos <= set(comunes):
-        sys.exit(f"La respuesta no incluye los feriados fijos {sorted(fijos - set(comunes))}; no cambio nada.")
+    if not fijos <= set(base):
+        sys.exit(f"La librería no trae los feriados fijos {sorted(fijos - set(base))}; no cambio nada.")
+
+    # Gemini con búsqueda (opcional): dos respuestas que coincidan
+    respuestas, nota_ia = [], ""
+    clave = os.environ.get("GEMINI_API_KEY")
+    if clave:
+        for modelo in modelos_disponibles(clave):
+            if len(respuestas) == 2:
+                break
+            try:
+                lista = preguntar(modelo, clave, anio)
+                if lista:
+                    respuestas.append(lista)
+                    print(f"  {modelo}: {len(lista)} fechas")
+            except Exception as e:
+                print(f"  {modelo} falló: {type(e).__name__}: {str(e)[:400]}")
+    if len(respuestas) < 2:
+        nota_ia = ("No se pudo consultar a Gemini con búsqueda (cuota o error): esta revisión no incluye días "
+                   "no laborables decretados; se reintenta el día 1 de cada mes.")
+        print("  " + nota_ia)
+        a = b = {}
+    else:
+        a = {x["fecha"]: x for x in respuestas[0]}; b = {x["fecha"]: x for x in respuestas[1]}
+    extra = {f: {**a[f], "tipo": "no_laborable" if a[f]["tipo"] == b[f]["tipo"] == "no_laborable" else "feriado"}
+             for f in set(a) & set(b) if f not in base}
+    dudosas = sorted((set(a) ^ set(b)) - set(base))
+    oficial = sorted(list(base.values()) + list(extra.values()), key=lambda x: x["fecha"])
 
     # Comparación con el calendario del video (temas.py): qué fechas oficiales no tiene y cuáles sobran
     propias = temas.fechas_del_anio(anio)
@@ -110,7 +122,9 @@ def main():
     archivo.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     l = [f"## Feriados {anio} del Perú (revisado el {hoy.isoformat()})", "",
-         f"Calendario oficial: **{len(oficial)} fechas** confirmadas en dos consultas.", ""]
+         f"Calendario: **{len(oficial)} fechas** ({len(base)} feriados nacionales + {len(extra)} confirmadas por Gemini).", ""]
+    if nota_ia:
+        l += [f"> {nota_ia}", ""]
     l += [f"- {x['fecha']} · {x['nombre']}{' (día no laborable)' if x['tipo'] == 'no_laborable' else ''}" for x in oficial]
     if nuevas:
         l += ["", "### Fechas nuevas que el video no tenía", "Se usarán solas con el tema genérico de feriado:", ""]

@@ -1,0 +1,103 @@
+{
+ "anio": 2027,
+ "revisado": "2026-12-29",
+ "feriados": [
+  {
+   "fecha": "2027-01-01",
+   "nombre": "Año Nuevo",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-03-25",
+   "nombre": "Jueves Santo",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-03-26",
+   "nombre": "Viernes Santo",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-05-01",
+   "nombre": "Día del Trabajo",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-06-07",
+   "nombre": "Batalla de Arica y Día de la Bandera",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-06-29",
+   "nombre": "San Pedro y San Pablo",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-07-23",
+   "nombre": "Día de la Fuerza Aérea del Perú",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-07-28",
+   "nombre": "Día de la Independencia",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-07-29",
+   "nombre": "Día de la Gran Parada Militar",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-08-06",
+   "nombre": "Batalla de Junín",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-08-30",
+   "nombre": "Santa Rosa de Lima",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-10-08",
+   "nombre": "Combate de Angamos",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-11-01",
+   "nombre": "Todos Los Santos",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-12-08",
+   "nombre": "Inmaculada Concepción",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-12-09",
+   "nombre": "Batalla de Ayacucho",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  },
+  {
+   "fecha": "2027-12-25",
+   "nombre": "Navidad del Señor",
+   "tipo": "feriado",
+   "fuente": "holidays 0.111"
+  }
+ ],
+ "dudosas": []
+}
