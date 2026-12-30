@@ -31,6 +31,7 @@ sys.stdout.reconfigure(line_buffering=True)
 
 import graficos
 import temas  # noqa: E402
+import limpieza  # noqa: E402
 import guion  # noqa: E402
 import musica  # noqa: E402
 
@@ -92,8 +93,11 @@ def narrar(escenas, ref, carpeta: Path, acento=None):
                 if ok:
                     break
                 print(f"  ! Frase con duración rara ({d:.1f} s, esperado ~{esperado:.1f} s); repito")
-            torchaudio.save(str(salida), mejor[0], modelo.sr)
-            print(f"  {salida.name}: {mejor[1]:.1f} s ({time.time() - t0:.0f} s acumulados)")
+            # Quita el golpe o soplido suelto que el modelo deja a veces tras la última palabra
+            limpio, quitado = limpieza.limpiar(mejor[0].squeeze(0).numpy(), modelo.sr)
+            torchaudio.save(str(salida), torch.from_numpy(limpio).unsqueeze(0), modelo.sr)
+            nota = f", quitado ruido final de {quitado:.2f} s" if quitado else ""
+            print(f"  {salida.name}: {len(limpio) / modelo.sr:.1f} s ({time.time() - t0:.0f} s acumulados{nota})")
 
 
 def montar_escena(e, carpeta: Path, adelanto: float, cola: float) -> Path:
