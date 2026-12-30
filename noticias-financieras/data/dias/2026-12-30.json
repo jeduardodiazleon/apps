@@ -1,0 +1,101 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "id": "2026-12-30-01",
+   "titulo": "Andino Capital solicita a la SBS autorización para crear empresa de crédito enfocada en grandes empresas",
+   "resumen": "La empresa Andino Capital presentó una solicitud ante la Superintendencia de Banca, Seguros y AFP para constituir Andino Capital Empresa de Crédito. La nueva entidad tendrá como accionista mayoritario al Grupo Andino con el 99% de participación y buscará atender el financiamiento de capital de trabajo para grandes empresas. Esta iniciativa busca aprovechar la experiencia del grupo en infraestructura y logística para ofrecer soluciones financieras especializadas.",
+   "categorias": [
+    "credito",
+    "regulacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "Andino Capital",
+    "empresa de crédito",
+    "SBS"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/negocios/andino-capital-presenta-solicitud-a-la-sbs-para-conformar-una-empresa-de-credito-enfocada-en-las-grandes-empresas-noticia/",
+   "publicado": "2026-12-29T18:42:45+00:00"
+  },
+  {
+   "id": "2026-12-30-02",
+   "titulo": "Rentabilidad de fondos de AFP se debilita al cierre del año tras volatilidad internacional",
+   "resumen": "Los fondos de pensiones administrados por las AFP moderaron sus ganancias acumuladas al cierre del año debido a factores externos como la inflación global y la volatilidad en los mercados. Entre enero y septiembre, la rentabilidad promedio alcanzó niveles positivos con 5,6% en el fondo 1, 13,7% en el tipo 2 y 22,9% en el fondo 3. Sin embargo, el endurecimiento de la política monetaria internacional afectó el valor de los activos de riesgo en los últimos meses.",
+   "categorias": [
+    "rentabilidad",
+    "pensiones_seguros"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "fondos de AFP",
+    "rentabilidad",
+    "pensiones"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fondos-de-pensiones-rentabilidad-cayo-este-ano-que-afiliados-se-afectaron-mas-noticia/",
+   "publicado": "2026-12-30T10:35:00+00:00"
+  },
+  {
+   "id": "2026-12-30-03",
+   "titulo": "SBS reporta cientos de alertas por estafas digitales ante incremento de transacciones de fin de año",
+   "resumen": "La Superintendencia de Banca, Seguros y AFP recibió 418 correos con reportes sobre modalidades de estafa digital entre enero y noviembre. Las autoridades señalan que las denuncias se mantienen en el promedio anual habitual, pero tienden a repuntar en periodos de mayor disponibilidad de dinero como Fiestas Patrias y Navidad. Actualmente, los delincuentes utilizan inteligencia artificial y tiendas virtuales falsas para captar víctimas y vulnerar datos bancarios.",
+   "categorias": [
+    "regulacion",
+    "innovacion"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "estafas digitales",
+    "SBS",
+    "seguridad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/estafas-digitales-tiendas-falsas-e-ia-elevan-riesgo-de-compras-por-internet-informa-sbs-noticia/",
+   "publicado": "2026-12-30T09:58:00+00:00"
+  },
+  {
+   "id": "2026-12-30-04",
+   "titulo": "Financiamiento de vehículos electrificados alcanza una penetración superior al promedio del mercado",
+   "resumen": "El financiamiento de vehículos híbridos y eléctricos muestra un gran dinamismo durante el año, superando los niveles registrados en el periodo anterior. En marcas especializadas, la penetración del crédito vehicular oscila entre el 40% y 45%, superando el promedio del mercado peruano que se ubicó en el 26%. Las entidades financieras y bancarias reportan un incremento considerable en las colocaciones orientadas a este segmento de transporte sostenible.",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Banca",
+   "importancia": 3,
+   "etiquetas": [
+    "crédito vehicular",
+    "vehículos electrificados",
+    "financiamiento"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/dia-1/financiamiento-de-vehiculos-electrificados-gana-terreno-el-balance-que-arroja-en-el-2026-y-las-expectativas-para-el-2027-noticia/",
+   "publicado": "2026-12-30T11:30:00+00:00"
+  },
+  {
+   "id": "2026-12-30-05",
+   "titulo": "El euro cae a S/ 3,725 al cierre del 29 de diciembre según el BCRP",
+   "resumen": "El tipo de cambio del euro registró una disminución al cerrar en S/ 3,725 frente a los S/ 3,734 de la jornada previa, según el Banco Central de Reserva del Perú. Con este resultado, la divisa europea acumuló una depreciación interanual de 5,94% en los últimos doce meses. Esta tendencia a la baja refleja la evolución del mercado cambiario local y el comportamiento de las monedas extranjeras.",
+   "categorias": [
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 3,
+   "etiquetas": [
+    "tipo de cambio",
+    "euro",
+    "BCRP",
+    "divisas"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/28/precio-del-euro-hoy-en-peru-cotizacion-de-cierre-del-28-de-diciembre/",
+   "publicado": "2026-12-29T23:46:53+00:00"
+  }
+ ],
+ "fecha": "2026-12-30",
+ "generado": "2026-12-30 07:01"
+}
