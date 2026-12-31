@@ -1,0 +1,106 @@
+{
+ "panorama": "",
+ "noticias": [
+  {
+   "id": "2026-12-31-01",
+   "titulo": "Cajas municipales anuncian fin de afiliación de tarjetas de débito a Yape desde el 1 de enero",
+   "resumen": "A partir del 1 de enero, las Cajas Municipales informaron que sus tarjetas de débito ya no podrán afiliarse a Yape para pagos instantáneos. Entidades como Caja Huancayo mantendrán sus opciones propias de transferencia y el uso previo hasta febrero. Esta medida busca fomentar el uso de canales digitales propios de las microfinanzas.",
+   "categorias": [
+    "pagos",
+    "innovacion"
+   ],
+   "entidad": "Cajas municipales",
+   "importancia": 4,
+   "etiquetas": [
+    "Yape",
+    "Cajas Municipales",
+    "Tarjetas de débito",
+    "Pagos digitales"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/cajas-municipales-anuncian-que-a-partir-del-1-de-enero-sus-tarjetas-de-debito-ya-no-se-podran-afiliar-a-yape-l-ultimas-noticia/",
+   "publicado": "2026-12-30T19:29:45+00:00"
+  },
+  {
+   "id": "2026-12-31-02",
+   "titulo": "SBS fija reglas para cuentas de aportes por consumo de la reforma previsional",
+   "resumen": "La SBS estableció las normas para abrir y administrar las Cuentas Especiales de Aportes por Consumo del Sistema Integral Previsional Peruano. Estas cuentas recibirán fondos del Tesoro Público equivalentes al 1% de consumos con boletas electrónicas, con tope de 8 UIT anuales. La medida busca complementar los fondos previsionales de forma gradual y segura.",
+   "categorias": [
+    "regulacion",
+    "pensiones_seguros"
+   ],
+   "entidad": "SBS",
+   "importancia": 4,
+   "etiquetas": [
+    "SBS",
+    "Reforma previsional",
+    "Aportes por consumo",
+    "AFP"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fondos-de-pensiones-sbs-fija-reglas-para-aportes-por-consumo-que-pautas-seguiran-administradoras-noticia/",
+   "publicado": "2026-12-31T04:35:00+00:00"
+  },
+  {
+   "id": "2026-12-31-03",
+   "titulo": "Dólar en Perú registra en 2026 su mayor alza en cinco años al cerrar en S/ 3,494",
+   "resumen": "El tipo de cambio en el Perú avanzó 3,9% en 2026 y cerró en S/ 3,494, registrando su mayor incremento anual en cinco años. Este repunte estuvo influenciado por el contexto global, el conflicto en Irán y el ajuste de tasas de la Reserva Federal. La evolución cambiaria refleja un entorno internacional complejo para los mercados locales.",
+   "categorias": [
+    "internacional",
+    "mercado"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "Dólar",
+    "Tipo de cambio",
+    "BCRP",
+    "FED"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/dolar-marca-en-2026-mayor-alza-en-5-anos-se-acelerara-en-2027-noticia/",
+   "publicado": "2026-12-31T10:30:00+00:00"
+  },
+  {
+   "id": "2026-12-31-04",
+   "titulo": "El dólar se mantiene sobre S/ 3,50 a la espera de la FED",
+   "resumen": "El tipo de cambio en el mercado peruano cotiza alrededor de S/ 3,504, presionado por la fortaleza internacional del dólar. La atención de los inversionistas está centrada en las minutas de la Reserva Federal para evaluar futuras alzas de tasas. En el ámbito local, la inflación interanual de Lima Metropolitana alcanzó el 6,27%.",
+   "categorias": [
+    "politica_monetaria",
+    "internacional"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "dolar",
+    "inflacion",
+    "FED",
+    "tipo de cambio"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-se-mantiene-por-encima-de-los-s350-a-la-espera-de-las-minutas-de-la-reserva-federal-l-ultimas-noticia/",
+   "publicado": "2026-12-30T14:54:36+00:00"
+  },
+  {
+   "id": "2026-12-31-05",
+   "titulo": "UIT se incrementa a S/ 5 700 para el 2027: Impacto y efectos",
+   "resumen": "El Ministerio de Economía y Financieras oficializó el incremento de la Unidad Impositiva Tributaria a S/ 5 700 para el 2027. Este valor referencial se calcula principalmente en función de la inflación y determina el cobro de tributos y multas. El ajuste impacta directamente en las finanzas personales, laborales y judiciales de los ciudadanos.",
+   "categorias": [
+    "regulacion"
+   ],
+   "entidad": "Estado",
+   "importancia": 3,
+   "etiquetas": [
+    "UIT",
+    "tributos",
+    "economia",
+    "MEF"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/uit-se-incrementa-para-el-2027-cuales-seran-sus-efectos-l-ultimas-noticia/",
+   "publicado": "2026-12-30T17:53:53+00:00"
+  }
+ ],
+ "fecha": "2026-12-31",
+ "generado": "2026-12-31 07:00"
+}
