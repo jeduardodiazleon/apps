@@ -227,7 +227,8 @@ footer p{margin:6px 0}
         <select id="casa-sel"><option value="">+ Comparar una casa…</option></select>
       </div>
       <div class="chart-box"><canvas id="chart"></canvas></div>
-      <div class="legend-note"><b>Toca una línea en la leyenda para ocultarla o mostrarla</b> (por ejemplo, oculta las cuatro del mercado y deja solo la casa que elegiste). La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 4 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora de 9:00 a 17:00 (hora Lima). En las vistas de 7 y 30 días se omiten las noches.</div>
+      <div class="legend-note"><b>Toca una línea en la leyenda para ocultarla o mostrarla</b> (por ejemplo, oculta las cuatro del mercado y deja solo la casa que elegiste). La franja sombreada entre ambas líneas es el margen mínimo del mercado. Las líneas punteadas indican tramos sin datos (más de 6 días). Hasta noviembre de 2026 hay un dato por día; desde diciembre de 2026, uno por hora de 9:00 a 17:00 (hora Lima). En las vistas de 7 y 30 días se omiten las noches.</div>
+      <div class="legend-note"><b>¿Por qué no aparecen sábados, domingos ni feriados?</b> Esos días el mercado cambiario interbancario, donde las casas compran y venden sus dólares, está cerrado. Sin un precio de referencia que se mueva, la mayoría de casas fija un tipo de cambio y lo mantiene hasta el siguiente día hábil (en el gráfico se veía como una línea plana). Como asumen el riesgo de que el lunes el dólar abra distinto, suelen cobrar un margen algo mayor: en nuestros datos, menos de 1 céntimo más en fines de semana normales y entre 1 y 2 céntimos más en feriados como Navidad. La tabla de arriba sí muestra los precios de hoy, para que puedas compararlos si necesitas cambiar en esos días.</div>
     </div>
   </section>
 
@@ -473,13 +474,33 @@ function renderAlertas() {
 }
 
 /* ---------- Gráfico ---------- */
-const GAP = 4 * 864e5;
+const GAP = 6 * 864e5;
+/* Días sin mercado cambiario en Perú: sábados, domingos y feriados nacionales.
+   Esos días las casas fijan un precio hasta el siguiente día hábil, así que no se muestran en el gráfico. */
+const FERIADOS_FIJOS = ["01-01", "05-01", "06-07", "06-29", "07-23", "07-28", "07-29", "08-06", "08-30", "10-08", "11-01", "12-08", "12-09", "12-25"];
+const _pascua = {};
+function pascua(y) {  // domingo de Pascua (algoritmo de Meeus)
+  if (_pascua[y]) return _pascua[y];
+  const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25),
+        g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4,
+        l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+  return (_pascua[y] = new Date(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, (h + l - 7 * m + 114) % 31 + 1));
+}
+const _habil = {};
+function esHabil(s) {  // s = "AAAA-MM-DD ..." (hora Lima)
+  const f = s.slice(0, 10);
+  if (f in _habil) return _habil[f];
+  const [y, m, d] = f.split("-").map(Number), dt = new Date(y, m - 1, d), dow = dt.getDay();
+  let ok = dow !== 0 && dow !== 6 && !FERIADOS_FIJOS.includes(f.slice(5));
+  if (ok) { const dias = Math.round((dt - pascua(y)) / 864e5); if (dias === -3 || dias === -2) ok = false; }  // Jueves y Viernes Santo
+  return (_habil[f] = ok);
+}
 const ocultas = new Set();  // líneas que el usuario ocultó en la leyenda (se mantienen al cambiar de vista o de casa)
 const gapDash = ctx => (ctx.p1.parsed.x - ctx.p0.parsed.x > GAP ? [5, 5] : undefined);
 function renderChart() {
-  const ag = D.agregado.map(r => ({t: pared(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
+  const ag = D.agregado.filter(r => esHabil(r[0])).map(r => ({t: pared(r[0]).getTime(), mc: r[1], mv: r[2], pc: r[3], pv: r[4]}));
   const fin = ag[ag.length - 1].t;
-  // "Hoy": el último día con datos, solo en horario de mercado (8:30–17:30, hora Lima)
+  // "Hoy": el último día hábil con datos, solo en horario de mercado (8:30–17:30, hora Lima)
   const diaFin = new Date(fin); diaFin.setHours(0, 0, 0, 0);
   const ini = rangoDias === 1 ? diaFin.getTime() : rangoDias ? fin - rangoDias * 864e5 : -Infinity;
   // 7 y 30 días: se saltan las noches (espaciado por lectura, como en la bolsa)
@@ -492,7 +513,7 @@ function renderChart() {
     {key: "pc", label: "Promedio compra", data: f.map(r => ({x: r.t, y: r.pc})), borderColor: "rgba(15,122,85,.45)", borderWidth: 1.2, borderDash: [2, 3]},
   ];
   if (casaExtra && D.series[casaExtra]) {
-    const s = D.series[casaExtra].map(r => ({t: pared(r[0]).getTime(), c: r[1], v: r[2]})).filter(r => r.t >= ini);
+    const s = D.series[casaExtra].filter(r => esHabil(r[0])).map(r => ({t: pared(r[0]).getTime(), c: r[1], v: r[2]})).filter(r => r.t >= ini);
     ds.push({key: "cv", label: casaExtra + " · venta", data: s.map(r => ({x: r.t, y: r.v})), borderColor: "#2b5fab", borderWidth: 1.8});
     ds.push({key: "cc", label: casaExtra + " · compra", data: s.map(r => ({x: r.t, y: r.c})), borderColor: "#7aa2df", borderWidth: 1.8});
   }
