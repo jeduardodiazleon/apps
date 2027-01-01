@@ -1,0 +1,46 @@
+{
+ "panorama": "La SBS propuso implementar una pensión mínima en las AFP para febrero de 2027 en un contexto de volatilidad en los fondos. Por otro lado, el dólar cerraría el 2026 cotizando en S/ 3,48, impulsado por el repunte del precio del cobre y el fortalecimiento del sol.",
+ "noticias": [
+  {
+   "id": "2027-01-01-01",
+   "titulo": "SBS plantea pensión mínima en AFP desde febrero de 2027 y fondos sufren volatilidad",
+   "resumen": "La SBS implementará desde febrero de 2027 un esquema de pensión mínima en las AFP de hasta S/ 600 según los años de aportes. Sin embargo, los fondos de pensiones cerraron el año con rentabilidades moderadas entre 3% y 4,4% debido a la volatilidad internacional y el alza de tasas de la Fed. La medida busca dar predictibilidad a los afiliados cercanos a su jubilación frente a entornos financieros cambiantes.",
+   "categorias": [
+    "pensiones_seguros",
+    "rentabilidad"
+   ],
+   "entidad": "AFP y seguros",
+   "importancia": 4,
+   "etiquetas": [
+    "pensiones",
+    "AFP",
+    "SBS",
+    "rentabilidad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/fondos-de-pensiones-afiliados-de-afp-cerca-de-jubilarse-que-amenazas-enfrentan-ahora-noticia/",
+   "publicado": "2027-01-01T10:35:00+00:00"
+  },
+  {
+   "id": "2027-01-01-02",
+   "titulo": "El dólar cierra el 2026 en S/ 3,48 tras repunte del cobre y avance del sol",
+   "resumen": "El tipo de cambio finalizó la última jornada del año en S/ 3,484, reflejando una caída de 0,29%. Este comportamiento estuvo impulsado por un incremento del 9,21% en el precio internacional del cobre, lo que fortaleció a la moneda local frente al dólar y la posicionó favorablemente en la región.",
+   "categorias": [
+    "mercado"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 4,
+   "etiquetas": [
+    "tipo de cambio",
+    "dólar",
+    "sol",
+    "cobre"
+   ],
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-cierra-el-2026-en-s348-tras-fuerte-repunte-del-cobre-y-el-mejor-desempeno-del-sol-en-la-region-l-ultimas-noticia/",
+   "publicado": "2026-12-31T21:51:19+00:00"
+  }
+ ],
+ "fecha": "2027-01-01",
+ "generado": "2027-01-01 07:00"
+}
