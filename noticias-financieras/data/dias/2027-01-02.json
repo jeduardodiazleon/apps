@@ -1,0 +1,72 @@
+{
+ "panorama": "Interbank restableció sus servicios tras un ciberataque, mientras que el sol peruano cerró el año fortalecido frente al dólar gracias al impulso del cobre. Además, se estableció que los sueldos de hasta S/ 2 850 serán inembargables para el año 2027.",
+ "noticias": [
+  {
+   "id": "2027-01-02-01",
+   "titulo": "Interbank restablece servicios tras ciberataque con inteligencia artificial",
+   "resumen": "Interbank sufrió la interrupción temporal de sus canales físicos y digitales debido a un intento de ciberataque potenciado por inteligencia artificial. La entidad aseguró que los fondos y saldos de los clientes se mantuvieron íntegros y anunció la devolución de intereses moratorios generados durante el incidente. Esto importa porque demuestra la vulnerabilidad operativa de la banca ante amenazas tecnológicas avanzadas.",
+   "categorias": [
+    "calidad",
+    "innovacion"
+   ],
+   "entidad": "Banca",
+   "importancia": 5,
+   "etiquetas": [
+    "ciberataque",
+    "Interbank",
+    "canales digitales",
+    "seguridad"
+   ],
+   "fuente": "Diario Gestión",
+   "url": "https://gestion.pe/tu-dinero/finanzas-personales/interbank-que-paso-con-datos-y-cuentas-de-clientes-tras-ciberataque-que-paralizo-servicios-noticia/",
+   "publicado": "2027-01-02T10:10:00+00:00"
+  },
+  {
+   "id": "2027-01-02-02",
+   "titulo": "Sol peruano se fortaleció frente al dólar y cerró el año en S/ 3,484 impulsado por el cobre",
+   "resumen": "El sol peruano destacó como la divisa con mejor desempeño en la región al cerrar la última sesión cambiaria en S/ 3,484 por dólar. Este avance se debió a un mayor flujo de oferta local de dólares generado por el incremento del 9,21% en el precio internacional del cobre. La cotización local operó en un rango entre S/ 3,478 y S/ 3,490, con montos negociados por US$ 217 millones.",
+   "categorias": [
+    "internacional",
+    "mercado"
+   ],
+   "entidad": "BCRP",
+   "importancia": 4,
+   "etiquetas": [
+    "tipo de cambio",
+    "dólar",
+    "sol peruano",
+    "cobre"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/01/sol-peruano-recupero-terreno-frente-al-dolar-en-los-ultimos-dias-del-2026-a-que-se-debio/",
+   "publicado": "2027-01-01T14:55:24+00:00"
+  },
+  {
+   "id": "2027-01-02-03",
+   "titulo": "Sueldos de hasta S/ 2 850 inembargables en 2027",
+   "resumen": "La normativa peruana establece que los sueldos y pensiones de hasta S/ 2 850 mensuales son totalmente inembargables frente a deudas comunes durante el año 2027. Los ingresos que superen este límite solo podrán ser afectados hasta en una tercera parte del excedente, protegiendo así los recursos básicos de los ciudadanos.",
+   "categorias": [
+    "credito"
+   ],
+   "entidad": "Sistema financiero",
+   "importancia": 3,
+   "etiquetas": [
+    "embargo",
+    "sueldos",
+    "cuentas bancarias",
+    "deudas"
+   ],
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2027/01/02/deudas-judiciales-2027-cuanto-dinero-pueden-embargar-de-tus-cuentas-bancarias-y-tu-sueldo-por-orden-de-un-juez/",
+   "publicado": "2027-01-02T02:15:01+00:00",
+   "otras_fuentes": [
+    {
+     "fuente": "Infobae Perú",
+     "url": "https://www.infobae.com/peru/2027/01/02/embargo-de-sueldo-2027-hasta-s-2850-de-remuneracion-estaran-protegidos-que-pasa-si-ganas-mas/"
+    }
+   ]
+  }
+ ],
+ "fecha": "2027-01-02",
+ "generado": "2027-01-02 07:00"
+}

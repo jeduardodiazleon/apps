@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01 07:00",
+ "actualizado": "2027-01-02 07:00",
  "categorias": {
   "credito": "Crédito",
   "microfinanzas": "Microfinanzas",
@@ -17,6 +17,18 @@
   "internacional": "Internacional"
  },
  "dias": [
+  {
+   "fecha": "2027-01-02",
+   "n": 3,
+   "panorama": "Interbank restableció sus servicios tras un ciberataque, mientras que el sol peruano cerró el año fortalecido frente al dólar gracias al impulso del cobre. Además, se estableció que los sueldos de hasta S/ 2 850 serán inembargables para el año 2027.",
+   "categorias": [
+    "calidad",
+    "credito",
+    "innovacion",
+    "internacional",
+    "mercado"
+   ]
+  },
   {
    "fecha": "2027-01-01",
    "n": 2,
